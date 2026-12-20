@@ -1,0 +1,59 @@
+/* Q750   4 kyu   Harvest seasons · Winner and reserve
+   Winner and reserve in harvest seasons
+
+   Return the calendar quarter numbered 1 through 4 for each ISO harvest date. Call this result value. For
+   each crew return the IDs of the two largest values as winner and reserve. Break ties with lower id
+   first. The reserve must be a different record, even when the values tie.
+
+   Write work.sl_result with crew, winner, reserve.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Derek Morgan (2024)
+   PROC SORT (then and) NOW
+   PDF page 7   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=7
+   Order by both score and identifier before selecting positions. A distinct-value rank could erase an
+   eligible runner-up.
+   If two records tie for first, which one becomes reserve? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. harvest :$32.;
+  DATALINES;
+1 A 2024-03-31
+2 A 2025-10-01
+3 A 2023-12-31
+4 A 2024-06-30
+5 B 2024-01-01
+6 B 2024-07-01
+7 B 2024-04-01
+8 B 2024-09-30
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   crew | winner | reserve
+   A | 2 | 3
+   B | 6 | 8
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (crew CHAR(16), winner num, reserve num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=2) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'A' AND winner = 2 AND reserve = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'B' AND winner = 6 AND reserve = 8) */

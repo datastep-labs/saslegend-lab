@@ -1,0 +1,54 @@
+/* Q13   5 kyu   A dozen months
+   Arrays and indexing
+
+   Output one row for each recorded month, including zero sales. Keep shop, month_no and units.
+
+   Use work.sl_yearly. Create the following output.
+   work.sl_result   shop, month_no, units
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
+   Which months deserve an output row? */
+
+/* Prepared inputs */
+DATA work.sl_yearly;
+  INPUT shop :$4. m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 m12;
+  DATALINES;
+A 8 . 0 . . . . . . . . 6
+B . 3 . . . . . . . . . 5
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   shop | month_no | units
+   A | 1 | 8
+   A | 3 | 0
+   A | 12 | 6
+   B | 2 | 3
+   B | 12 | 5
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+DATA work.sl_result;
+  SET work.sl_yearly;
+  LENGTH month_no units 8;
+  /* Your code here */
+RUN;
+
+/* Test runner */
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=5) */
+/* @assert row_count(work.sl_result, equals=1, where=shop = 'A' AND month_no = 1 AND units = 8) */
+/* @assert row_count(work.sl_result, equals=1, where=shop = 'A' AND month_no = 3 AND units = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=shop = 'A' AND month_no = 12 AND units = 6) */
+/* @assert row_count(work.sl_result, equals=1, where=shop = 'B' AND month_no = 2 AND units = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=shop = 'B' AND month_no = 12 AND units = 5) */

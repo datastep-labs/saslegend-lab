@@ -1,0 +1,71 @@
+/* Q524   3 kyu   Year tracker · Sliding totals
+   Sliding totals in year tracker
+
+   Calculate the ordinal day of the year for each ISO date. January 1 has value 1. Call this result value.
+   Return id and rolling, the sum of this value and at most two immediately preceding values in the crew.
+   Use the rows available at the start. Use increasing id order within each crew.
+
+   Write work.sl_result with id, rolling.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Mark Keintz (2013)
+   Arrays Plus Data Step Plus Cramer's Rule = Fast Rolling Regressions
+   PDF page 6   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=6
+   Three retained slots are sufficient. Overwrite the oldest slot and clear the whole buffer at each new
+   group.
+   Which value leaves the window when the fourth row arrives? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. stamp :$32.;
+  DATALINES;
+1 A 2024-02-29
+2 A 2024-01-02
+3 A 2023-02-28
+4 A 2023-01-01
+5 B 2023-03-01
+6 B 2024-01-01
+7 B 2023-01-04
+8 B 2024-03-01
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | rolling
+   1 | 60
+   2 | 62
+   3 | 121
+   4 | 62
+   5 | 60
+   6 | 61
+   7 | 65
+   8 | 66
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, rolling num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND rolling = 60) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND rolling = 62) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND rolling = 121) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND rolling = 62) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND rolling = 60) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND rolling = 61) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND rolling = 65) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND rolling = 66) */

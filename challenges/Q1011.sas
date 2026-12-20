@@ -1,0 +1,60 @@
+/* Q1011   5 kyu   Partial pallets
+   Decimal arithmetic with SYSEVALF
+
+   Divide the supplied volume by capacity and round up to a whole pallet count. For each depot return its fee multiplied by that count. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Arthur Li (2019)
+   Creating In-line Style Macro Functions
+   PDF page 2   https://pharmasug.org/proceedings/2019/AP/PharmaSUG-2019-AP-191.pdf#page=2
+   When should the rounding happen if every pallet has a fixed handling fee? */
+
+/* Prepared inputs */
+DATA work.sl_input;
+  INPUT id fee;
+  DATALINES;
+1 5
+2 0
+3 12
+;
+RUN;
+
+DATA work.sl_first work.sl_second;
+  LENGTH id answer 8;
+  CALL MISSING(id, answer);
+  STOP;
+RUN;
+
+/* Expected output
+   work.sl_first
+   id | answer
+   1 | 15
+   2 | 0
+   3 | 36
+   work.sl_second
+   id | answer
+   1 | 20
+   2 | 0
+   3 | 48
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO pallets(volume=, capacity=, out=);
+  /* Your code here */
+%MEND pallets;
+
+/* Test runner */
+%pallets(volume=7.5, capacity=2.5, out=work.sl_first)
+%pallets(volume=7.6, capacity=2.5, out=work.sl_second)
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_first, equals=3) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 1 AND answer = 15) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 2 AND answer = 0) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 3 AND answer = 36) */
+/* @assert row_count(work.sl_second, equals=3) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 1 AND answer = 20) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 2 AND answer = 0) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 3 AND answer = 48) */

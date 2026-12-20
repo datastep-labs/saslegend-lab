@@ -1,0 +1,62 @@
+/* Q114   6 kyu   Judge panel · Above the floor
+   Above the floor in judge panel
+
+   Use the middle of the three integer scores after ordering them. Retain repeated scores. Call this result
+   value. For each record emit one row per complete block of 6 units in value. Number blocks from 1 within
+   each id. Omit records with no complete block.
+
+   Write work.sl_result with id, block.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
+   An explicit OUTPUT inside a loop can yield zero, one or several records from a single input.
+   How many complete blocks fit when there is a remainder? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. j1 j2 j3;
+  DATALINES;
+1 A 4 1 5
+2 A 8 9 7
+3 A 6 6 8
+4 A 0 2 0
+5 B 4 5 3
+6 B 8 8 3
+7 B 9 6 1
+8 B 0 1 9
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | block
+   2 | 1
+   3 | 1
+   6 | 1
+   7 | 1
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, block num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND block = 1) */

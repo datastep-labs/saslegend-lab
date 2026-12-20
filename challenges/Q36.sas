@@ -1,0 +1,51 @@
+/* Q36   5 kyu   Warehouse grid
+   Two-dimensional arrays
+
+   Each row holds two shelves of three bins. Return the total units on the requested shelf for each warehouse.
+
+   Use work.sl_bins. Create the following output.
+   work.sl_result   id, units
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 3   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=3
+   How do the two subscripts relate to the stored values? */
+
+/* Prepared inputs */
+DATA work.sl_bins;
+  INPUT id shelf a1 a2 a3 b1 b2 b3;
+  DATALINES;
+1 1 1 2 3 7 8 9
+2 2 1 2 3 4 5 6
+3 2 0 1 2 3 2 1
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | units
+   1 | 6
+   2 | 15
+   3 | 6
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+DATA work.sl_result;
+  SET work.sl_bins;
+  LENGTH units 8;
+  /* Your code here */
+RUN;
+
+/* Test runner */
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND units = 6) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND units = 15) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND units = 6) */

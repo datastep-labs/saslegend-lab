@@ -1,0 +1,62 @@
+/* Q294   6 kyu   Year tracker · Above the floor
+   Above the floor in year tracker
+
+   Calculate the ordinal day of the year for each ISO date. January 1 has value 1. Call this result value.
+   For each record emit one row per complete block of 59 units in value. Number blocks from 1 within each
+   id. Omit records with no complete block.
+
+   Write work.sl_result with id, block.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
+   An explicit OUTPUT inside a loop can yield zero, one or several records from a single input.
+   How many complete blocks fit when there is a remainder? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. stamp :$32.;
+  DATALINES;
+1 A 2024-01-01
+2 A 2023-01-01
+3 A 2023-03-01
+4 A 2024-03-01
+5 B 2023-02-28
+6 B 2024-01-02
+7 B 2024-02-29
+8 B 2023-01-04
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | block
+   3 | 1
+   4 | 1
+   5 | 1
+   7 | 1
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, block num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND block = 1) */

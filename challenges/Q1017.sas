@@ -1,0 +1,59 @@
+/* Q1017   3 kyu   The last open window
+   Parameterized snapshot dates and ties
+
+   For each id choose the most recent day at or before cutoff, breaking ties by greatest revision. If its amount is missing, drop that id entirely. Return the chosen amount. Input order is arbitrary. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Bill Parman (2013)
+   Report Dates: %Sysfunc vs. Data _Null_
+   PDF page 3   https://saslexicon.org/SESUG/2013/CC-05.pdf#page=3
+   Which boundary should include the cutoff and which revision wins a tie? */
+
+/* Prepared inputs */
+DATA work.sl_input;
+  INPUT id day revision amount;
+  DATALINES;
+1 4 2 .
+2 2 1 7
+1 1 1 6
+2 5 1 0
+1 4 1 9
+3 5 1 8
+;
+RUN;
+
+DATA work.sl_first work.sl_second;
+  LENGTH id answer 8;
+  CALL MISSING(id, answer);
+  STOP;
+RUN;
+
+/* Expected output
+   work.sl_first
+   id | answer
+   1 | 6
+   2 | 7
+   work.sl_second
+   id | answer
+   2 | 0
+   3 | 8
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO snapshot(cutoff=, out=);
+  /* Your code here */
+%MEND snapshot;
+
+/* Test runner */
+%snapshot(cutoff=3, out=work.sl_first)
+%snapshot(cutoff=5, out=work.sl_second)
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_first, equals=2) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 1 AND answer = 6) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 2 AND answer = 7) */
+/* @assert row_count(work.sl_second, equals=2) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 2 AND answer = 0) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 3 AND answer = 8) */

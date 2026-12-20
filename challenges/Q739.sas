@@ -1,0 +1,72 @@
+/* Q739   3 kyu   Night ferry · Against the crowd
+   Against the crowd in night ferry
+
+   Compute elapsed whole hours between the two clock times. A smaller arrival time means the following day.
+   Identical times mean zero. Call this result value. For each record sum the other values in its crew as
+   others. Set ahead to 1 if this value strictly exceeds the mean of the other three, otherwise 0. Return
+   id, others and ahead.
+
+   Write work.sl_result with id, others, ahead.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
+   Retain the individual row alongside its group total. Remove the current observation once when forming a
+   peer comparison.
+   Should another record with the same value still contribute? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. depart :$32. dock :$32.;
+  DATALINES;
+1 A 01:30 01:30
+2 A 00:10 04:10
+3 A 05:15 13:15
+4 A 23:00 00:00
+5 B 17:00 23:00
+6 B 22:00 04:00
+7 B 23:45 07:45
+8 B 09:30 14:15
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | others | ahead
+   1 | 13 | 0
+   2 | 9 | 1
+   3 | 5 | 1
+   4 | 12 | 0
+   5 | 18 | 0
+   6 | 18 | 0
+   7 | 16 | 1
+   8 | 20 | 0
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, others num, ahead num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND others = 13 AND ahead = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND others = 9 AND ahead = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND others = 5 AND ahead = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND others = 12 AND ahead = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND others = 18 AND ahead = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND others = 18 AND ahead = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND others = 16 AND ahead = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND others = 20 AND ahead = 0) */

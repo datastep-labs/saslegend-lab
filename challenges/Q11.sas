@@ -1,0 +1,53 @@
+/* Q11   7 kyu   One row per delivery
+   DO loops and OUTPUT
+
+   Expand each order into boxes numbered from 1 through boxes. A zero-box order produces no rows.
+
+   Use work.sl_deliveries. Create the following output.
+   work.sl_result   id, box_no
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
+   How many output records should one input produce? */
+
+/* Prepared inputs */
+DATA work.sl_deliveries;
+  INPUT id boxes;
+  DATALINES;
+1 3
+2 0
+3 1
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | box_no
+   1 | 1
+   1 | 2
+   1 | 3
+   3 | 1
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+DATA work.sl_result;
+  SET work.sl_deliveries;
+  LENGTH box_no 8;
+  /* Your code here */
+RUN;
+
+/* Test runner */
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND box_no = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND box_no = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND box_no = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND box_no = 1) */

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SASLegend · Draft sync</title>
+<style>
+body{background:#1b1d21;color:#f1f3f5;font:16px/1.55 system-ui;margin:0;padding:7vh 6vw}
+main{max-width:480px;margin:auto}b{color:#7edbc2}h1{font-size:23px;margin:12px 0}code{color:#ffb798;overflow-wrap:anywhere}
+button{color:#111c24;font:600 15px system-ui;background:#7edbc2;border:0;border-radius:5px;padding:12px;cursor:pointer}
+small{display:block;color:#bbc4d0;margin-top:16px}
+</style>
+<main><b>SASLegend / DataStep Studio</b>
+<h1 id="title">Connecting to your trainer…</h1><code id="file"></code>
+<p id="status" role="status">If this tab opened from GitHub without the trainer, return to SASLegend and select Send draft again.</p>
+<button hidden id="return">Return to SASLegend</button>
+<small>Only your solution travels between the two tabs. Keep this window open while you work. Save the file in Studio to send your changes back for review.</small></main>
+<script>
+const origin='TRAINER_ORIGIN', $=id=>document.getElementById(id);
+let key,task,file,prev,started=false,timer;
+function tell(type,info={}){
+ if(!window.opener||window.opener.closed){clearInterval(timer);$('status').textContent='Reopen the trainer to resume.';return}
+ window.opener.postMessage({type:'saslegend.'+type,task,...info},origin)
+}
+async function request(path,data){
+ const r=await fetch(path,{method:'POST',headers:{'X-Lab-Key':key,'Content-Type':'application/json'},body:JSON.stringify(data)});
+ const result=await r.json();
+ if(!r.ok)throw Error(result.error);
+ return result
+}
+function fail(error){
+ $('status').textContent=error.message;
+ tell('error',{message:error.message})
+}
+async function read(){
+ const {code}=await request('/read',{task,file});
+ if(code!==prev){prev=code;tell('saved',{file,code});$('status').textContent='Your saved code is ready to review in SASLegend. Select Attempt there for mastery points.'}
+}
+window.addEventListener('message',async event=>{
+ if(event.source!==window.opener||event.origin!==origin||!event.data)return;
+ const m=event.data;
+ try{
+  if(m.type==='saslegend.pair'&&!started){
+   started=true;task=m.task;key=m.key;
+   await request('/pair',{});tell('paired')
+  }else if(m.type==='saslegend.transfer'&&key&&m.task===task&&!file){
+   prev=m.code;
+   file=m.file||(await request('/open',{task,code:m.code})).file;
+   $('title').textContent=task+' is ready in Studio';
+   $('file').textContent='work/'+file;
+   $('status').textContent='Switch to your Codespace. If the file didn’t open, press Ctrl+P or Cmd+P and enter the filename above. Press F4 to run the full file.';
+   $('return').hidden=false;tell('opened',{file});
+   let reading=false;
+   timer=setInterval(async()=>{if(reading)return;reading=true;try{await read()}catch(e){fail(e);clearInterval(timer)}finally{reading=false}},2500)
+  }
+ }catch(e){fail(e)}
+});
+$('return').onclick=async()=>{try{await read();tell('review',{file,code:prev});window.opener.focus()}catch(e){fail(e)}};
+if(window.opener)tell('ready');
+</script></html>

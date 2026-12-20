@@ -1,0 +1,61 @@
+/* Q64   6 kyu   Ticket typography
+   PICTURE digit selectors
+
+   Create a character label for each whole ticket number from 0 to 999999. Print six digits in two groups of
+   three separated by a hyphen, including leading zeroes. A missing ticket prints VOID.
+
+   Write work.sl_result with id, label.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Jennifer Lindquist (2019)
+   You Ought To Be In Pictures! Dressing up output with the PICTURE format
+   PDF page 4   https://saslexicon.org/SESUG/2019/SESUG2019_Paper-178_Final_PDF.pdf#page=4
+   A numeric storage value can have a separate printed identity. Digit selectors decide which zeroes are
+   visible.
+   What must be printed to distinguish a six-digit ticket from the number on it? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id ticket;
+  DATALINES;
+1 0
+2 47
+3 12003
+4 999999
+5 .
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | label
+   1 | 000-000
+   2 | 000-047
+   3 | 012-003
+   4 | 999-999
+   5 | VOID
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, label CHAR(40));
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=5) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND label = '000-000') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND label = '000-047') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND label = '012-003') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND label = '999-999') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND label = 'VOID') */

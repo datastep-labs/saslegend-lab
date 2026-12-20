@@ -1,0 +1,63 @@
+/* Q1008   4 kyu   Month end on demand
+   Macro dates with SYSFUNC and INTNX
+
+   Move the supplied DATE9 anchor by the requested number of calendar months. Return the last day of the destination month as uppercase DATE9 text, then a slash and the batch number. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
+   Row 1 uses %close_label(anchor=15JAN2024, shift=1). Row 2 uses %close_label(anchor=01MAR2023, shift=-1). Row 3 uses %close_label(anchor=21DEC2024, shift=1).
+   work.sl_result   id, answer
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Bill Parman (2013)
+   Report Dates: %Sysfunc vs. Data _Null_
+   PDF page 3   https://saslexicon.org/SESUG/2013/CC-05.pdf#page=3
+   What happens when the same month offset crosses a leap day? */
+
+/* Prepared inputs */
+DATA work.sl_input;
+  INPUT id batch;
+  DATALINES;
+1 1
+2 2
+3 3
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | answer
+   1 | 29FEB2024/1
+   2 | 28FEB2023/2
+   3 | 31JAN2025/3
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO close_label(anchor=, shift=);
+  /* Your code here */
+%MEND close_label;
+
+/* Test runner */
+DATA work.sl_result(KEEP=id answer);
+  SET work.sl_input;
+  LENGTH answer $48;
+  CALL MISSING(answer);
+  IF id = 1 THEN DO;
+    %close_label(anchor=15JAN2024, shift=1)
+  END;
+  IF id = 2 THEN DO;
+    %close_label(anchor=01MAR2023, shift=-1)
+  END;
+  IF id = 3 THEN DO;
+    %close_label(anchor=21DEC2024, shift=1)
+  END;
+RUN;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND answer = '29FEB2024/1') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND answer = '28FEB2023/2') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND answer = '31JAN2025/3') */

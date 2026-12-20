@@ -1,0 +1,72 @@
+/* Q379   3 kyu   Loaded pallets · Sliding totals
+   Sliding totals in loaded pallets
+
+   Compute the percent filled. Round to the nearest whole percent, with halves rounded up. Capacity is
+   positive. Call this result value. Return id and rolling, the sum of this value and at most two
+   immediately preceding values in the crew. Use the rows available at the start. Use increasing id order
+   within each crew.
+
+   Write work.sl_result with id, rolling.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Mark Keintz (2013)
+   Arrays Plus Data Step Plus Cramer's Rule = Fast Rolling Regressions
+   PDF page 6   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=6
+   Three retained slots are sufficient. Overwrite the oldest slot and clear the whole buffer at each new
+   group.
+   Which value leaves the window when the fourth row arrives? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. used capacity;
+  DATALINES;
+1 A 0 8
+2 A 1 8
+3 A 6 10
+4 A 3 5
+5 B 8 10
+6 B 2 5
+7 B 4 10
+8 B 4 5
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | rolling
+   1 | 0
+   2 | 13
+   3 | 73
+   4 | 133
+   5 | 80
+   6 | 120
+   7 | 160
+   8 | 160
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, rolling num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND rolling = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND rolling = 13) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND rolling = 73) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND rolling = 133) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND rolling = 80) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND rolling = 120) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND rolling = 160) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND rolling = 160) */

@@ -1,0 +1,67 @@
+/* Q282   6 kyu   Market weeks · On the line
+   On the line in market weeks
+
+   Return the weekday number of an ISO date with Sunday numbered 1 and Saturday numbered 7. Call this result
+   value. Keep only records with value at least 2. Return id and value.
+
+   Write work.sl_result with id, value.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Michael A. Raithel (2005)
+   The Basics of Using SAS Indexes
+   PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/sugi30/247-30.pdf#page=5
+   A filter changes which rows survive. Check the exact cutoff separately from the rows above it.
+   Should a row exactly at the cutoff survive? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. stamp :$32.;
+  DATALINES;
+1 A 2024-01-13
+2 A 2024-01-01
+3 A 2024-01-03
+4 A 2024-01-02
+5 B 2024-01-07
+6 B 2024-01-04
+7 B 2024-01-06
+8 B 2024-01-05
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | value
+   1 | 7
+   2 | 2
+   3 | 4
+   4 | 3
+   6 | 5
+   7 | 7
+   8 | 6
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, value num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=7) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND value = 7) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND value = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND value = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND value = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND value = 5) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND value = 7) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND value = 6) */

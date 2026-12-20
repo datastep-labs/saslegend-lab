@@ -1,0 +1,71 @@
+/* Q749   4 kyu   Harvest seasons · Against the crowd
+   Against the crowd in harvest seasons
+
+   Return the calendar quarter numbered 1 through 4 for each ISO harvest date. Call this result value. For
+   each record sum the other values in its crew as others. Set ahead to 1 if this value strictly exceeds
+   the mean of the other three, otherwise 0. Return id, others and ahead.
+
+   Write work.sl_result with id, others, ahead.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
+   Retain the individual row alongside its group total. Remove the current observation once when forming a
+   peer comparison.
+   Should another record with the same value still contribute? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. harvest :$32.;
+  DATALINES;
+1 A 2024-01-01
+2 A 2023-12-31
+3 A 2024-03-31
+4 A 2024-07-01
+5 B 2024-09-30
+6 B 2025-10-01
+7 B 2024-04-01
+8 B 2024-06-30
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | others | ahead
+   1 | 8 | 0
+   2 | 5 | 1
+   3 | 8 | 0
+   4 | 6 | 1
+   5 | 8 | 1
+   6 | 7 | 1
+   7 | 9 | 0
+   8 | 9 | 0
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, others num, ahead num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND others = 8 AND ahead = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND others = 5 AND ahead = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND others = 8 AND ahead = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND others = 6 AND ahead = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND others = 8 AND ahead = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND others = 7 AND ahead = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND others = 9 AND ahead = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND others = 9 AND ahead = 0) */

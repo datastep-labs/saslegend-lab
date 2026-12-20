@@ -1,0 +1,61 @@
+/* Q28   5 kyu   Stuck on repeat
+   Macro loops and SCAN
+
+   Read the one-word track names in slot order and write one row per track with position and track. Preserve repeats.
+
+   Fill in the macro body. The calls are supplied below.
+   work.sl_playlist   position, track
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Joshua M. Horstman (2020)
+   Using SAS Macro Variable Lists to Create Dynamic Data-Driven Programs
+   PDF page 6   https://support.sas.com/resources/papers/proceedings20/4679-2020.pdf#page=6
+   What determines the order of the words in the macro variable? */
+
+/* Prepared inputs */
+DATA work.sl_tracks;
+  INPUT slot title :$32.;
+  DATALINES;
+1 Blue
+2 Gold
+3 Blue
+4 Red
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_playlist;
+QUIT;
+
+/* Expected output
+   work.sl_playlist
+   position | track
+   1 | Blue
+   2 | Gold
+   3 | Blue
+   4 | Red
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO playlist(data=work.sl_tracks);
+  /* Your code here */
+%MEND playlist;
+
+/* Test runner */
+%playlist()
+
+/* Leave checks runnable until your program creates the output. */
+%IF NOT %SYSFUNC(EXIST(work.sl_playlist)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_playlist (position num, track CHAR(64));
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_playlist, equals=4) */
+/* @assert row_count(work.sl_playlist, equals=1, where=position = 1 AND track = 'Blue') */
+/* @assert row_count(work.sl_playlist, equals=1, where=position = 2 AND track = 'Gold') */
+/* @assert row_count(work.sl_playlist, equals=1, where=position = 3 AND track = 'Blue') */
+/* @assert row_count(work.sl_playlist, equals=1, where=position = 4 AND track = 'Red') */

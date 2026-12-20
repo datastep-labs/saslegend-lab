@@ -1,0 +1,71 @@
+/* Q371   6 kyu   Clockwise dial · Previous record
+   Previous record in clockwise dial
+
+   Move a pointer by signed steps on a ring numbered 0 to 11. Report the landing position. Call this result
+   value. Return id and change from the previous value in the same crew, current minus previous. Leave the
+   first change in each crew missing. Use increasing id order within each crew.
+
+   Write work.sl_result with id, change.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Joshua M. Horstman (2024)
+   Advanced DATA Step Look-Back and Look-Ahead Techniques
+   PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
+   A queue advances only when called. Advance it on every record and ignore the previous crew at the
+   boundary.
+   What must happen to the first change in crew B? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. origin steps;
+  DATALINES;
+1 A 2 -8
+2 A 8 12
+3 A 1 -13
+4 A 0 -20
+5 B 8 -4
+6 B 6 -17
+7 B 4 14
+8 B 9 23
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | change
+   1 | .
+   2 | 2
+   3 | -8
+   4 | 4
+   5 | .
+   6 | -3
+   7 | 5
+   8 | 2
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, change num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND change = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND change = -8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND change = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND change = -3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND change = 5) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND change = 2) */

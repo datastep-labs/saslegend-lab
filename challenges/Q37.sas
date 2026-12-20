@@ -1,0 +1,55 @@
+/* Q37   6 kyu   Rotate the timetable
+   PROC TRANSPOSE
+
+   Create one row per route with seats in am and pm columns. Preserve missing slots.
+
+   Use work.sl_trips. Create the following output.
+   work.sl_result   route, am, pm
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Joshua M. Horstman (2017)
+   Five Ways to Flip-Flop Your Data
+   PDF page 2   https://www.wuss.org/proceedings/2017/wuss2017.091.dm.pdf#page=2
+   Which values should become column names? */
+
+/* Prepared inputs */
+DATA work.sl_trips;
+  INPUT route :$3. slot :$3. seats;
+  DATALINES;
+A pm 8
+A am 4
+B am 7
+C pm 2
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   route | am | pm
+   A | 4 | 8
+   B | 7 | .
+   C | . | 2
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+/* Leave checks runnable until your program creates the output. */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (route CHAR(64), am num, pm num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=route = 'A' AND am = 4 AND pm = 8) */
+/* @assert row_count(work.sl_result, equals=1, where=route = 'B' AND am = 7 AND MISSING(pm)) */
+/* @assert row_count(work.sl_result, equals=1, where=route = 'C' AND MISSING(am) AND pm = 2) */

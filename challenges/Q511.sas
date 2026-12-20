@@ -1,0 +1,71 @@
+/* Q511   6 kyu   Market weeks · Previous record
+   Previous record in market weeks
+
+   Return the weekday number of an ISO date with Sunday numbered 1 and Saturday numbered 7. Call this result
+   value. Return id and change from the previous value in the same crew, current minus previous. Leave the
+   first change in each crew missing. Use increasing id order within each crew.
+
+   Write work.sl_result with id, change.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Joshua M. Horstman (2024)
+   Advanced DATA Step Look-Back and Look-Ahead Techniques
+   PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
+   A queue advances only when called. Advance it on every record and ignore the previous crew at the
+   boundary.
+   What must happen to the first change in crew B? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. stamp :$32.;
+  DATALINES;
+1 A 2024-01-06
+2 A 2024-01-03
+3 A 2024-01-01
+4 A 2024-01-13
+5 B 2024-01-07
+6 B 2024-01-04
+7 B 2024-01-05
+8 B 2024-01-02
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | change
+   1 | .
+   2 | -3
+   3 | -2
+   4 | 5
+   5 | .
+   6 | 4
+   7 | 1
+   8 | -3
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, change num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND change = -3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND change = -2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND change = 5) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND change = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND change = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND change = -3) */

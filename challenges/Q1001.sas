@@ -1,0 +1,63 @@
+/* Q1001   8 kyu   Label the loading bays
+   Macro keyword parameters and defaults
+
+   Make a sign from the supplied zone, a hyphen and the bay number. Use the default zone when omitted. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
+   Row 1 uses %bay_sign(zone=EAST). Row 2 uses %bay_sign(). Row 3 uses %bay_sign(zone=NORTH).
+   work.sl_result   id, answer
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   John Myers (2011)
+   Introduction to SAS Macro Language
+   PDF page 5   https://saslexicon.org/SESUG/2011/SS09.Myers.pdf#page=5
+   Which argument does the second call leave out? */
+
+/* Prepared inputs */
+DATA work.sl_input;
+  INPUT id bay;
+  DATALINES;
+1 7
+2 3
+3 12
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | answer
+   1 | EAST-7
+   2 | WEST-3
+   3 | NORTH-12
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO bay_sign(zone=WEST);
+  /* Your code here */
+%MEND bay_sign;
+
+/* Test runner */
+DATA work.sl_result(KEEP=id answer);
+  SET work.sl_input;
+  LENGTH answer $48;
+  CALL MISSING(answer);
+  IF id = 1 THEN DO;
+    %bay_sign(zone=EAST)
+  END;
+  IF id = 2 THEN DO;
+    %bay_sign()
+  END;
+  IF id = 3 THEN DO;
+    %bay_sign(zone=NORTH)
+  END;
+RUN;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND answer = 'EAST-7') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND answer = 'WEST-3') */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND answer = 'NORTH-12') */

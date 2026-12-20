@@ -1,0 +1,59 @@
+/* Q590   4 kyu   Parcel batches · Winner and reserve
+   Winner and reserve in parcel batches
+
+   Find the minimum number of trucks needed. The last truck may be partially full. Call this result value.
+   For each crew return the IDs of the two largest values as winner and reserve. Break ties with lower id
+   first. The reserve must be a different record, even when the values tie.
+
+   Write work.sl_result with crew, winner, reserve.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Derek Morgan (2024)
+   PROC SORT (then and) NOW
+   PDF page 7   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=7
+   Order by both score and identifier before selecting positions. A distinct-value rank could erase an
+   eligible runner-up.
+   If two records tie for first, which one becomes reserve? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. boxes capacity;
+  DATALINES;
+1 A 1 6
+2 A 31 4
+3 A 24 3
+4 A 12 2
+5 B 0 4
+6 B 20 5
+7 B 16 3
+8 B 7 2
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   crew | winner | reserve
+   A | 2 | 3
+   B | 7 | 6
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (crew CHAR(16), winner num, reserve num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=2) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'A' AND winner = 2 AND reserve = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'B' AND winner = 7 AND reserve = 6) */

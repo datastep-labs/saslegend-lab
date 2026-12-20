@@ -1,0 +1,72 @@
+/* Q60   1 kyu   The last bike
+   Corrections and uninterrupted runs
+
+   The city awards each station its longest uninterrupted run of days with zero bikes. Inputs are unsorted.
+   For each station and day use the highest rev, even if its reading is missing. A gap, positive value or missing reading
+   breaks a run. Keep the earliest start on a tie. Report every station. For none, return span 0 and missing start_day.
+   Each station, day and revision combination is unique. Return one row per station.
+
+   Write work.sl_result with station, start_day, span.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
+   What is one observation after corrections? Which boundary resets the current run and which resets the record? */
+
+/* Prepared inputs */
+DATA work.sl_updates;
+  INPUT station :$8. day rev bikes;
+  DATALINES;
+A 5 1 0
+B 1 1 0
+A 1 1 0
+C 4 1 0
+A 2 1 2
+B 2 1 0
+C 4 2 .
+A 4 1 0
+B 2 2 4
+A 2 2 0
+B 4 1 0
+B 5 1 0
+D 2 1 0
+C 3 1 1
+B 6 1 0
+D 4 1 0
+A 3 1 .
+D 5 1 0
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   station | start_day | span
+   A | 1 | 2
+   B | 4 | 3
+   C | . | 0
+   D | 4 | 2
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (station CHAR(8), start_day num, span num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=station = 'A' AND start_day = 1 AND span = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=station = 'B' AND start_day = 4 AND span = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=station = 'C' AND MISSING(start_day) AND span = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=station = 'D' AND start_day = 4 AND span = 2) */

@@ -1,0 +1,63 @@
+/* Q310   4 kyu   Signal quorum · Nearest mark
+   Nearest mark in signal quorum
+
+   Count receivers whose reading meets or exceeds the positive limit. Ignore missing readings. Call this
+   result value. Within each crew keep all records nearest to 1. Return crew, id and gap as the absolute
+   distance. Retain every tie.
+
+   Write work.sl_result with crew, id, gap.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
+   Distance is defined per row, but the winning distance belongs to the group. Compare with the minimum
+   rather than taking an arbitrary first match.
+   Can two different values be equally close? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. r1 r2 r3 limit;
+  DATALINES;
+1 A 9 8 7 7
+2 A 9 9 9 7
+3 A 1 1 1 3
+4 A 5 6 7 6
+5 B 4 . 9 4
+6 B 4 . 6 5
+7 B . 1 5 5
+8 B 3 3 3 3
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   crew | id | gap
+   A | 3 | 1
+   A | 4 | 1
+   B | 6 | 0
+   B | 7 | 0
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (crew CHAR(16), id num, gap num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'A' AND id = 3 AND gap = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'A' AND id = 4 AND gap = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'B' AND id = 6 AND gap = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=crew = 'B' AND id = 7 AND gap = 0) */

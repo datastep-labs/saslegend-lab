@@ -1,0 +1,61 @@
+/* Q1016   3 kyu   Queue the dispatches
+   CALL EXECUTE and the DATA step boundary
+
+   Use CALL EXECUTE to queue one output row per enabled dispatch. Return units times the supplied multiplier plus its route fee. Include enabled zero-unit dispatches. Each invocation must start from a fresh output. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Dylan L. Holt and Wilhelmina Ross (2016)
+   Divide & Conquer: Simple Sub-Data Sets Creation with Call Execute
+   PDF page 5   https://saslexicon.org/SESUG/2016/BB-165_Final_PDF.pdf#page=5
+   When do statements queued by a running DATA step actually execute? */
+
+/* Prepared inputs */
+DATA work.sl_input;
+  INPUT id enabled units fee;
+  DATALINES;
+1 1 4 2
+2 0 7 9
+3 1 0 5
+4 1 3 0
+;
+RUN;
+
+DATA work.sl_first work.sl_second;
+  LENGTH id answer 8;
+  CALL MISSING(id, answer);
+  STOP;
+RUN;
+
+/* Expected output
+   work.sl_first
+   id | answer
+   1 | 10
+   3 | 5
+   4 | 6
+   work.sl_second
+   id | answer
+   1 | 22
+   3 | 5
+   4 | 15
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO dispatches(multiplier=, out=);
+  /* Your code here */
+%MEND dispatches;
+
+/* Test runner */
+%dispatches(multiplier=2, out=work.sl_first)
+%dispatches(multiplier=5, out=work.sl_second)
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_first, equals=3) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 1 AND answer = 10) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 3 AND answer = 5) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 4 AND answer = 6) */
+/* @assert row_count(work.sl_second, equals=3) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 1 AND answer = 22) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 3 AND answer = 5) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 4 AND answer = 15) */

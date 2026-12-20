@@ -1,0 +1,72 @@
+/* Q376   6 kyu   Loaded pallets · Previous record
+   Previous record in loaded pallets
+
+   Compute the percent filled. Round to the nearest whole percent, with halves rounded up. Capacity is
+   positive. Call this result value. Return id and change from the previous value in the same crew,
+   current minus previous. Leave the first change in each crew missing. Use increasing id order within
+   each crew.
+
+   Write work.sl_result with id, change.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Joshua M. Horstman (2024)
+   Advanced DATA Step Look-Back and Look-Ahead Techniques
+   PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
+   A queue advances only when called. Advance it on every record and ignore the previous crew at the
+   boundary.
+   What must happen to the first change in crew B? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. used capacity;
+  DATALINES;
+1 A 4 5
+2 A 2 5
+3 A 0 8
+4 A 4 10
+5 B 8 10
+6 B 6 10
+7 B 1 8
+8 B 3 5
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | change
+   1 | .
+   2 | -40
+   3 | -40
+   4 | 40
+   5 | .
+   6 | -20
+   7 | -47
+   8 | 47
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, change num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND change = -40) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND change = -40) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND change = 40) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND change = -20) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND change = -47) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND change = 47) */

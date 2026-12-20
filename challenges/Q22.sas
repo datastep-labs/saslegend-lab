@@ -1,0 +1,66 @@
+/* Q22   5 kyu   Quiet branches
+   Left joins
+
+   Report open tickets as pending for every branch. A branch without open tickets gets zero.
+
+   Use work.sl_branches and work.sl_tickets. Create the following output.
+   work.sl_result   branch, pending
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
+   The Battle of the Titans: DATA Step versus PROC SQL
+   PDF page 17   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=17
+   Which side of the join must survive a missing match? */
+
+/* Prepared inputs */
+DATA work.sl_branches;
+  INPUT branch :$4.;
+  DATALINES;
+A
+B
+C
+;
+RUN;
+
+DATA work.sl_tickets;
+  INPUT ticket branch :$4. state :$8.;
+  DATALINES;
+1 A Open
+2 A Closed
+3 B Closed
+4 A Open
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   branch | pending
+   A | 2
+   B | 0
+   C | 0
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+PROC SQL;
+  /* Your code here. Create work.sl_result. */
+QUIT;
+
+/* Test runner */
+/* Leave checks runnable until your program creates the output. */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (branch CHAR(64), pending num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=branch = 'A' AND pending = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=branch = 'B' AND pending = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=branch = 'C' AND pending = 0) */

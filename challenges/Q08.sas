@@ -1,0 +1,56 @@
+/* Q08   6 kyu   The last order wins
+   Sorting and FIRST.
+
+   Keep the latest order for each account. Higher day_no is later. For a tie, keep the larger order_id.
+
+   Use work.sl_orders. Create the following output.
+   work.sl_result   acct, day_no, order_id
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Derek Morgan (2024)
+   PROC SORT (then and) NOW
+   PDF page 8   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=8
+   What determines the surviving record when two keys compare equal? */
+
+/* Prepared inputs */
+DATA work.sl_orders;
+  INPUT acct :$4. day_no order_id;
+  DATALINES;
+B 2 3
+A 4 7
+A 3 8
+B 2 9
+C 1 4
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   acct | day_no | order_id
+   A | 4 | 7
+   B | 2 | 9
+   C | 1 | 4
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+/* Leave checks runnable until your program creates the output. */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (acct CHAR(64), day_no num, order_id num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=acct = 'A' AND day_no = 4 AND order_id = 7) */
+/* @assert row_count(work.sl_result, equals=1, where=acct = 'B' AND day_no = 2 AND order_id = 9) */
+/* @assert row_count(work.sl_result, equals=1, where=acct = 'C' AND day_no = 1 AND order_id = 4) */

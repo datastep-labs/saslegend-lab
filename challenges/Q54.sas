@@ -1,0 +1,55 @@
+/* Q54   4 kyu   Ghost on the leaderboard
+   Summaries and ties
+
+   An arcade ghost copies exact score submissions. Ignore repeated player-game scores. Return the sum of each player's personal best from each game as total. Count two different games even if their best scores match.
+
+   Use work.sl_arcade. Create the following output.
+   work.sl_result   player, total
+   Choose Test or Attempt in SASLegend. */
+
+/* Prepared inputs */
+DATA work.sl_arcade;
+  INPUT player :$5. game :$8. score;
+  DATALINES;
+Mira Maze 40
+Mira Maze 40
+Mira Dash 40
+Noor Dash 20
+Noor Dash 45
+Noor Maze 31
+Pax Dash 10
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   player | total
+   Mira | 80
+   Noor | 76
+   Pax | 10
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+PROC SQL;
+  /* Your code here. Create work.sl_result. */
+QUIT;
+
+/* Test runner */
+/* Leave checks runnable until your program creates the output. */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (player CHAR(64), total num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=player = 'Mira' AND total = 80) */
+/* @assert row_count(work.sl_result, equals=1, where=player = 'Noor' AND total = 76) */
+/* @assert row_count(work.sl_result, equals=1, where=player = 'Pax' AND total = 10) */

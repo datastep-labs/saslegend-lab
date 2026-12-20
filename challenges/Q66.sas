@@ -1,0 +1,63 @@
+/* Q66   6 kyu   The returning color
+   Consecutive groups with NOTSORTED
+
+   The belt records paint colors in arrival order. Return each uninterrupted run with its starting sequence
+   number as start_seq, its color and its length as cans. A later return to a color starts another run.
+
+   Write work.sl_result with start_seq, color, cans.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Karuna Samudral and Gregory M. Giddings (2006)
+   By's Notsorted Option
+   PDF page 2   https://saslexicon.org/NESUG/2006/po14.pdf#page=2
+   A group can mean one uninterrupted run. Sorting by the label changes that definition.
+   How many separate red runs occur on the belt? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT seq color :$8.;
+  DATALINES;
+1 red
+2 red
+3 blue
+4 red
+5 gold
+6 gold
+7 red
+8 red
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   start_seq | color | cans
+   1 | red | 2
+   3 | blue | 1
+   4 | red | 1
+   5 | gold | 2
+   7 | red | 2
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (start_seq num, color CHAR(40), cans num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=5) */
+/* @assert row_count(work.sl_result, equals=1, where=start_seq = 1 AND color = 'red' AND cans = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=start_seq = 3 AND color = 'blue' AND cans = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=start_seq = 4 AND color = 'red' AND cans = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=start_seq = 5 AND color = 'gold' AND cans = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=start_seq = 7 AND color = 'red' AND cans = 2) */

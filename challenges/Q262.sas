@@ -1,0 +1,65 @@
+/* Q262   6 kyu   Member milestones · On the line
+   On the line in member milestones
+
+   Count completed full years as of today_iso. Both dates are ISO strings. Call this result value. Keep only
+   records with value at least 4. Return id and value.
+
+   Write work.sl_result with id, value.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Michael A. Raithel (2005)
+   The Basics of Using SAS Indexes
+   PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/sugi30/247-30.pdf#page=5
+   A filter changes which rows survive. Check the exact cutoff separately from the rows above it.
+   Should a row exactly at the cutoff survive? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. joined :$32. today_iso :$32.;
+  DATALINES;
+1 A 2017-05-04 2023-05-04
+2 A 2019-08-01 2023-08-01
+3 A 2015-03-10 2024-03-09
+4 A 2018-06-04 2024-06-04
+5 B 2020-03-01 2024-03-15
+6 B 2016-12-12 2024-12-12
+7 B 2023-12-31 2024-01-01
+8 B 2024-01-01 2025-01-01
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | value
+   1 | 6
+   2 | 4
+   3 | 8
+   4 | 6
+   5 | 4
+   6 | 8
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, value num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=6) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND value = 6) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND value = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND value = 8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND value = 6) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND value = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND value = 8) */

@@ -1,0 +1,70 @@
+/* Q698   5 kyu   Padded codes · Dense ladder
+   Dense ladder in padded codes
+
+   Count significant digits after removing leading zeroes. An all-zero code has no significant digits. Call
+   this result value. Within each crew assign descending dense ranks. The highest value takes place 1 and
+   ties share a place without leaving gaps. Return id and place.
+
+   Write work.sl_result with id, place.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Jonas V. Bilenas (2010)
+   Using PROC RANK and PROC UNIVARIATE to Rank or Decile Variables
+   PDF page 3   https://saslexicon.org/NESUG/2010/sa12.pdf#page=3
+   A dense rank is one plus the number of distinct larger values within the group.
+   What happens to the next rank after two identical values? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. code :$32.;
+  DATALINES;
+1 A 12345678
+2 A 8000
+3 A 01234
+4 A 00123456
+5 B 00087654321
+6 B 05
+7 B 0123456
+8 B 000
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | place
+   1 | 1
+   2 | 3
+   3 | 3
+   4 | 2
+   5 | 1
+   6 | 3
+   7 | 2
+   8 | 4
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, place num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND place = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND place = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND place = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND place = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND place = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND place = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND place = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND place = 4) */

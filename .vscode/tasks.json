@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SASLegend: Start draft sync",
+      "type": "process",
+      "command": "python3",
+      "args": [".devcontainer/bridge.py","serve"],
+      "problemMatcher": [],
+      "isBackground": true
+    }
+  ]
+}

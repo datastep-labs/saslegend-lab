@@ -1,0 +1,62 @@
+/* Q79   3 kyu   Keep the winning packet
+   Duplicate detection by record position
+
+   For each sensor and tick retain only the highest revision, breaking ties by earliest physical input row.
+   Return sensor, tick, rev, value and original one-based row number as rid. Preserve the input table.
+
+   Write work.sl_result with sensor, tick, rev, value, rid.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Paul M. Dorfman (2018)
+   Efficient Elimination of Duplicate Data Using the MODIFY Statement
+   PDF page 4   https://saslexicon.org/SUGI_SGF/2018/2426-2018.pdf#page=4
+   Deciding which records lose a tie can be separated from moving their full payload. Carry a row identifier
+   through the decision.
+   If two packets share the highest revision, which original row survives? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT sensor :$4. tick rev value;
+  DATALINES;
+B 1 2 8
+A 1 1 3
+A 1 4 5
+B 1 2 9
+A 1 4 7
+A 2 1 0
+B 2 3 6
+B 2 2 4
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   sensor | tick | rev | value | rid
+   B | 1 | 2 | 8 | 1
+   A | 1 | 4 | 5 | 3
+   A | 2 | 1 | 0 | 6
+   B | 2 | 3 | 6 | 7
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (sensor CHAR(40), tick num, rev num, value num, rid num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=sensor = 'B' AND tick = 1 AND rev = 2 AND value = 8 AND rid = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=sensor = 'A' AND tick = 1 AND rev = 4 AND value = 5 AND rid = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=sensor = 'A' AND tick = 2 AND rev = 1 AND value = 0 AND rid = 6) */
+/* @assert row_count(work.sl_result, equals=1, where=sensor = 'B' AND tick = 2 AND rev = 3 AND value = 6 AND rid = 7) */

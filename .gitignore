@@ -1,0 +1,6 @@
+/work/
+/START-HERE.md
+__pycache__/
+*.log
+.env*
+*.sas7bdat

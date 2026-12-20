@@ -1,0 +1,69 @@
+/* Q276   6 kyu   Night ferry · Raw readings
+   Raw readings in night ferry
+
+   Compute elapsed whole hours between the two clock times. A smaller arrival time means the following day.
+   Identical times mean zero. Return id and the result as value for every record.
+
+   Write work.sl_result with id, value.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Derek Morgan (2024)
+   The Essentials of SAS Dates and Times
+   PDF page 16   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-143.pdf#page=16
+   Compute the value at the original row level before changing the shape of the table.
+   Which input is most likely to expose a boundary error? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. depart :$32. dock :$32.;
+  DATALINES;
+1 A 23:00 00:00
+2 A 09:30 14:15
+3 A 01:30 01:30
+4 A 05:15 13:15
+5 B 17:00 23:00
+6 B 00:10 04:10
+7 B 23:45 07:45
+8 B 22:00 04:00
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | value
+   1 | 1
+   2 | 4
+   3 | 0
+   4 | 8
+   5 | 6
+   6 | 4
+   7 | 8
+   8 | 6
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, value num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND value = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND value = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND value = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND value = 8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND value = 6) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND value = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND value = 8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND value = 6) */

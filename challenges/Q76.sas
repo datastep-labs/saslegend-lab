@@ -1,0 +1,54 @@
+/* Q76   5 kyu   The print queue
+   Ordered SQL macro lists
+
+   From the manifest select rows where active is 1. In ascending sequence concatenate the item codes with a
+   single slash between adjacent codes. Return a single character variable queue in one row. Retain
+   repeated codes.
+
+   Write work.sl_result with queue.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Ronald J. Fehd (2024)
+   List Processing using SQL Select Into to Replace Call Symputx Creating Indexed Arrays of Macro Variables
+   PDF page 8   https://saslexicon.org/MWSUG/2024/MWSUG-2024-BB-022.pdf#page=8
+   An ordered query can generate the list consumed by the next step. The list order is part of the output
+   contract.
+   Does the source order tell you which field should be printed first? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT seq item :$8. active;
+  DATALINES;
+4 ink 1
+2 foil 0
+5 wax 1
+1 wax 1
+3 dye 1
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   queue
+   wax/dye/ink/wax
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (queue CHAR(40));
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=1) */
+/* @assert row_count(work.sl_result, equals=1, where=queue = 'wax/dye/ink/wax') */

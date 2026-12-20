@@ -1,0 +1,63 @@
+/* Q493   4 kyu   Member milestones · New records
+   New records in member milestones
+
+   Count completed full years as of today_iso. Both dates are ISO strings. Call this result value. Return
+   only the first value of each crew and subsequent values strictly greater than every earlier value in
+   that crew. Keep id and value. Use increasing id order within each crew.
+
+   Write work.sl_result with id, value.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Ron Cody (2018)
+   A Survey of Some of the Most Useful SAS Functions
+   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
+   An all-time peak differs from the preceding observation. Replace the retained peak only on strict
+   improvement.
+   Should a tie with an existing record create a new record? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. joined :$32. today_iso :$32.;
+  DATALINES;
+1 A 2023-12-31 2024-01-01
+2 A 2015-03-10 2024-03-09
+3 A 2016-12-12 2024-12-12
+4 A 2020-03-01 2024-03-15
+5 B 2019-08-01 2023-08-01
+6 B 2017-05-04 2023-05-04
+7 B 2024-01-01 2025-01-01
+8 B 2018-06-04 2024-06-04
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | value
+   1 | 0
+   2 | 8
+   5 | 4
+   6 | 6
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, value num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND value = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND value = 8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND value = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND value = 6) */

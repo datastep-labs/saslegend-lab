@@ -1,0 +1,60 @@
+/* Q1019   2 kyu   Reserve the remaining seats
+   Generated allocation order and row state
+
+   For each venue visit the requested columns in priority order, serving up to the remaining capacity. Treat missing demand as zero. Return the units given to the final priority. The list can contain two or three distinct names. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Joe Matise (2019)
+   Writing Code With Your Data: Basics of Data-Driven Programming Techniques
+   PDF page 5   https://www.wuss.org/proceedings/2019/wuss2019.113.bt.pdf#page=5
+   What must reset for each row, and what should stay fixed for a whole call? */
+
+/* Prepared inputs */
+DATA work.sl_input;
+  INPUT id capacity walkup member guest;
+  DATALINES;
+1 10 7 4 2
+2 6 1 . 8
+3 12 3 4 2
+;
+RUN;
+
+DATA work.sl_first work.sl_second;
+  LENGTH id answer 8;
+  CALL MISSING(id, answer);
+  STOP;
+RUN;
+
+/* Expected output
+   work.sl_first
+   id | answer
+   1 | 0
+   2 | 5
+   3 | 2
+   work.sl_second
+   id | answer
+   1 | 4
+   2 | 0
+   3 | 4
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO seats(priority=, out=);
+  /* Your code here */
+%MEND seats;
+
+/* Test runner */
+%seats(priority=member walkup guest, out=work.sl_first)
+%seats(priority=guest member, out=work.sl_second)
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_first, equals=3) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 1 AND answer = 0) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 2 AND answer = 5) */
+/* @assert row_count(work.sl_first, equals=1, where=id = 3 AND answer = 2) */
+/* @assert row_count(work.sl_second, equals=3) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 1 AND answer = 4) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 2 AND answer = 0) */
+/* @assert row_count(work.sl_second, equals=1, where=id = 3 AND answer = 4) */

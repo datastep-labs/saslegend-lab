@@ -1,0 +1,73 @@
+/* Q65   4 kyu   The misprinted atlas
+   Candidate blocking and edit distance
+
+   Match each search to places in its region only. Compare uppercase names with the default SAS COMPGED
+   distance. Keep all candidates tied for the smallest distance at or below 100. Omit a search when no
+   place qualifies. Return id and place_id.
+
+   Write work.sl_result with id, place_id.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   S. Bianca Salas, Alexandra Varga, and Elizabeth Shuster (2018)
+   Fun with Address Matching: Use of the COMPGED Function and the SQL Procedure
+   PDF page 5   https://support.sas.com/resources/papers/proceedings18/2487-2018.pdf#page=5
+   An approximate match needs a defensible candidate pool. A perfect spelling in the wrong region is still
+   the wrong place.
+   Which candidate should be excluded before you compare spelling? */
+
+/* Prepared inputs */
+DATA work.sl_search;
+  INPUT id region :$2. term :$12.;
+  DATALINES;
+1 W LMIa
+2 E roma
+3 N ALFA
+4 W XYZXYZ
+5 S PARIS
+;
+RUN;
+
+DATA work.sl_places;
+  INPUT place_id region :$2. town :$12.;
+  DATALINES;
+10 W LIMA
+11 E LMIA
+12 E ROMA
+13 E ROME
+14 N ALFA
+15 N alfa
+16 W LAMPS
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | place_id
+   1 | 10
+   2 | 12
+   3 | 15
+   3 | 14
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, place_id num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND place_id = 10) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND place_id = 12) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND place_id = 14) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND place_id = 15) */

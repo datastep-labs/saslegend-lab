@@ -1,0 +1,70 @@
+/* Q34   4 kyu   Weekly scoreboard
+   Macro dates and SQL
+
+   Given an ISO Monday, sum points by team for seven calendar days beginning that day. Report the next week in a separate table.
+
+   Fill in the macro body. The calls are supplied below.
+   work.sl_result   team, total
+   work.sl_nextweek   team, total
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Derek Morgan (2024)
+   The Essentials of SAS Dates and Times
+   PDF page 16   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-143.pdf#page=16
+   Which boundary belongs to the following reporting period? */
+
+/* Prepared inputs */
+DATA work.sl_matches;
+  INPUT team :$4. played :$10. points;
+  DATALINES;
+A 2025-01-05 2
+A 2025-01-06 5
+B 2025-01-07 7
+A 2025-01-12 3
+B 2025-01-13 9
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result sl_nextweek;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   team | total
+   A | 8
+   B | 7
+   work.sl_nextweek
+   team | total
+   B | 9
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+%MACRO board(monday=2025-01-06,out=work.sl_result);
+  /* Your code here */
+%MEND board;
+
+/* Test runner */
+%board()
+%board(monday=2025-01-13,out=work.sl_nextweek)
+
+/* Leave checks runnable until your program creates the output. */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (team CHAR(64), total num);
+  QUIT;
+%END;
+%IF NOT %SYSFUNC(EXIST(work.sl_nextweek)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_nextweek (team CHAR(64), total num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=2) */
+/* @assert row_count(work.sl_result, equals=1, where=team = 'A' AND total = 8) */
+/* @assert row_count(work.sl_result, equals=1, where=team = 'B' AND total = 7) */
+/* @assert row_count(work.sl_nextweek, equals=1) */
+/* @assert row_count(work.sl_nextweek, equals=1, where=team = 'B' AND total = 9) */

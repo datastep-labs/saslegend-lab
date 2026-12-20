@@ -1,0 +1,62 @@
+/* Q73   4 kyu   The invisible shift
+   Completing category grids
+
+   Return counts for all combinations of observed ports and shifts D, E and N. Each input record is one
+   departure. Create a row with an actual numeric zero for every unused combination.
+
+   Write work.sl_result with port, shift, departures.
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Christopher J. Boniface and Janet L. Wysocki (2016)
+   You Can Bet On It, The Missing Rows are Preserved with PRELOADFMT and COMPLETETYPES
+   PDF page 6   https://support.sas.com/resources/papers/proceedings16/10600-2016.pdf#page=6
+   A category missing from the source can still belong to the reporting universe. A displayed zero must
+   correspond to an actual output row.
+   Which shift is absent everywhere, and how many rows must it add? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT port :$4. shift :$2.;
+  DATALINES;
+A D
+B E
+A D
+A E
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   port | shift | departures
+   A | D | 2
+   A | E | 1
+   A | N | 0
+   B | D | 0
+   B | E | 1
+   B | N | 0
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (port CHAR(40), shift CHAR(40), departures num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=6) */
+/* @assert row_count(work.sl_result, equals=1, where=port = 'A' AND shift = 'D' AND departures = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=port = 'A' AND shift = 'E' AND departures = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=port = 'A' AND shift = 'N' AND departures = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=port = 'B' AND shift = 'D' AND departures = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=port = 'B' AND shift = 'E' AND departures = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=port = 'B' AND shift = 'N' AND departures = 0) */

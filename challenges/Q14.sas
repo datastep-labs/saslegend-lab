@@ -1,0 +1,56 @@
+/* Q14   7 kyu   The queue report
+   PROC FREQ
+
+   Count calls per queue. Include the missing queue as a separate category. Use the COUNT column.
+
+   Use work.sl_calls. Create the following output.
+   work.sl_result   queue, count
+   Choose Test or Attempt in SASLegend. */
+
+/* Read first   Ian Whitlock (2008)
+   The Art of Debugging
+   PDF page 2   https://support.sas.com/resources/papers/proceedings/pdfs/sgf2008/165-2008.pdf#page=2
+   What can you check independently before trusting the frequency table? */
+
+/* Prepared inputs */
+DATA work.sl_calls;
+  INPUT id queue :$6.;
+  DATALINES;
+1 East
+2 East
+3 .
+4 West
+5 East
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   queue | count
+   (blank) | 1
+   East | 3
+   West | 1
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+/* Leave checks runnable until your program creates the output. */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (queue CHAR(64), count num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=3) */
+/* @assert row_count(work.sl_result, equals=1, where=queue = 'East' AND count = 3) */
+/* @assert row_count(work.sl_result, equals=1, where=queue = 'West' AND count = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=MISSING(queue) AND count = 1) */

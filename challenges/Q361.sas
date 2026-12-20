@@ -1,0 +1,71 @@
+/* Q361   6 kyu   Bakery trays · Previous record
+   Previous record in bakery trays
+
+   Count fully filled trays only. Discard any final partial tray. Call this result value. Return id and
+   change from the previous value in the same crew, current minus previous. Leave the first change in each
+   crew missing. Use increasing id order within each crew.
+
+   Write work.sl_result with id, change.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Joshua M. Horstman (2024)
+   Advanced DATA Step Look-Back and Look-Ahead Techniques
+   PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
+   A queue advances only when called. Advance it on every record and ignore the previous crew at the
+   boundary.
+   What must happen to the first change in crew B? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. pieces tray;
+  DATALINES;
+1 A 2 3
+2 A 9 2
+3 A 20 5
+4 A 7 6
+5 B 24 3
+6 B 12 2
+7 B 33 4
+8 B 19 3
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | change
+   1 | .
+   2 | 4
+   3 | 0
+   4 | -3
+   5 | .
+   6 | -2
+   7 | 2
+   8 | -2
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, change num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=8) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 1 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND change = 4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 3 AND change = 0) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND change = -3) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND MISSING(change)) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND change = -2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 7 AND change = 2) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 8 AND change = -2) */

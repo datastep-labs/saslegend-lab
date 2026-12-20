@@ -1,0 +1,62 @@
+/* Q279   6 kyu   Night ferry · Above the floor
+   Above the floor in night ferry
+
+   Compute elapsed whole hours between the two clock times. A smaller arrival time means the following day.
+   Identical times mean zero. Call this result value. For each record emit one row per complete block of 6
+   units in value. Number blocks from 1 within each id. Omit records with no complete block.
+
+   Write work.sl_result with id, block.
+   Choose Test or Attempt in SASLegend. */
+
+/* Related reading   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
+   An explicit OUTPUT inside a loop can yield zero, one or several records from a single input.
+   How many complete blocks fit when there is a remainder? */
+
+/* Prepared inputs */
+DATA work.sl_feed;
+  INPUT id crew :$2. depart :$32. dock :$32.;
+  DATALINES;
+1 A 01:30 01:30
+2 A 22:00 04:00
+3 A 09:30 14:15
+4 A 23:45 07:45
+5 B 17:00 23:00
+6 B 05:15 13:15
+7 B 23:00 00:00
+8 B 00:10 04:10
+;
+RUN;
+
+PROC DATASETS LIBRARY=work NOLIST NOWARN;
+  DELETE sl_result;
+QUIT;
+
+/* Expected output
+   work.sl_result
+   id | block
+   2 | 1
+   4 | 1
+   5 | 1
+   6 | 1
+*/
+
+/* F4 runs the entire file. Edit only between Your program and Test runner. */
+/* Your program */
+/* Your code here. Create work.sl_result. */
+
+/* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, block num);
+  QUIT;
+%END;
+
+/* SASLegend checks */
+/* @assert clean_log */
+/* @assert row_count(work.sl_result, equals=4) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 2 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 4 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 5 AND block = 1) */
+/* @assert row_count(work.sl_result, equals=1, where=id = 6 AND block = 1) */
