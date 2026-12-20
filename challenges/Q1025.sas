@@ -45,6 +45,16 @@ RUN;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Can an empty tariff erase a previous match?
+   Watch the requested zone, the current row and your saved rate. When East has a
+   missing tariff, step through your decision and see whether the saved rate changes.
+   Optional pause: add this on its own line after reading the row. Use your own variable
+   names for region and amount.
+   %pry(when=&region. = East AND &amount. = . AND &zone. = East)
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO tariff(zone=, out=);
   /* Your code here */

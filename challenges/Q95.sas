@@ -43,6 +43,13 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   What happens to id 2 in your program?
+   If you use a DATA step, pause after SET with the condition id = 2. Watch dawn=.,
+   noon=., dusk=.. Step through the calculation and compare with the expected output.
+   For a procedure, inspect the intermediate table in Libraries.
+*/
 /* Your program */
 /* Your code here. Create work.sl_result. */
 

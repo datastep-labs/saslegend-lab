@@ -38,6 +38,12 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Who owns the phase variable?
+   Debug publish and break on the first statement after preview returns. Inspect PHASE
+   in the caller. Did the nested macro change it?
+*/
 /* Your program */
 %MACRO preview();
   /* Your code here */

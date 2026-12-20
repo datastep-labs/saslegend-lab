@@ -44,6 +44,14 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   What happens to id 1 in your program?
+   If you use a DATA step, pause after SET with the condition id = 1. Watch
+   joined=2017-05-04, today_iso=2023-05-04. Step through the calculation and compare
+   with the expected output. For a procedure, inspect the intermediate table in
+   Libraries.
+*/
 /* Your program */
 /* Your code here. Create work.sl_result. */
 

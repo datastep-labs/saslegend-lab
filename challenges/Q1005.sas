@@ -34,6 +34,16 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Inspect ROUTE before splitting it. Are both stops still in one parameter?
+   This macro writes part of a DATA step. Keep the supplied calls in place and use F4 to
+   run the full file.
+   Optional pause: add this on its own line on its own line inside the macro before the
+   decision you want to inspect.
+   %pry
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO stop_tag(route=, slot=);
   /* Your code here */

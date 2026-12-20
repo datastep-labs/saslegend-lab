@@ -37,6 +37,12 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   What changes after you read the first row of sl_places?
+   If you use a DATA step, stop just after reading the first observation. Watch id, code
+   as you step to the next row. If you use a procedure, inspect its output in Libraries.
+*/
 /* Your program */
 DATA work.sl_result;
   SET work.sl_places;

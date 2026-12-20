@@ -39,6 +39,13 @@ RUN;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Are you counting from the right column?
+   Debug the call with back=3. Pause after resolving the column name and before using
+   it. Compare the width, position and chosen name with the input header. Count from the
+   right by hand.
+*/
 /* Your program */
 %MACRO from_right(back=, out=);
   /* Your code here */

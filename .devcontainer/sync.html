@@ -31,7 +31,7 @@ function fail(error){
 }
 async function read(){
  const {code}=await request('/read',{task,file});
- if(code!==prev){prev=code;tell('saved',{file,code});$('status').textContent='Your saved code is ready to review in SASLegend. Select Attempt there for mastery points.'}
+ if(code!==prev){prev=code;tell('saved',{file,code});$('status').textContent='Your saved code is ready to review in SASLegend. Select Attempt there to check your work.'}
 }
 window.addEventListener('message',async event=>{
  if(event.source!==window.opener||event.origin!==origin||!event.data)return;
@@ -48,7 +48,7 @@ window.addEventListener('message',async event=>{
    $('status').textContent='Switch to your Codespace. If the file didn’t open, press Ctrl+P or Cmd+P and enter the filename above. Press F4 to run the full file.';
    $('return').hidden=false;tell('opened',{file});
    let reading=false;
-   timer=setInterval(async()=>{if(reading)return;reading=true;try{await read()}catch(e){fail(e);clearInterval(timer)}finally{reading=false}},2500)
+   timer=setInterval(async()=>{if(!window.opener||window.opener.closed){clearInterval(timer);return}if(reading)return;reading=true;try{await read()}catch(e){fail(e);clearInterval(timer)}finally{reading=false}},2500)
   }
  }catch(e){fail(e)}
 });

@@ -38,6 +38,15 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   Does a missing price pass your filter?
+   Pause on your filter when sku = 'Box'. Inspect price before the comparison. Step
+   through it and compare with Mug. Which row reaches the output?
+   Optional pause: add this on its own line after SET, just before your filter.
+   %pry(when=sku = 'Box')
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 DATA work.sl_result;
   SET work.sl_prices;

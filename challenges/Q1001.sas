@@ -34,6 +34,16 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   When does the default zone take effect?
+   Compare the first two calls. Check ZONE before the macro writes each statement. Which
+   call supplied its own value?
+   Optional pause: add this on its own line inside bay_sign before it generates a
+   statement.
+   %pry
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO bay_sign(zone=WEST);
   /* Your code here */

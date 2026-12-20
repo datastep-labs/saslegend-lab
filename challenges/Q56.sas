@@ -43,6 +43,17 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   What crosses the boundary between stations?
+   Pause on the first observation where station = 'B'. Watch bikes, FIRST.station and
+   your carried value. Step until the whole conditional statement finishes. Does
+   anything still belong to A?
+   Optional pause: add this on its own line after reading a row and before handling the
+   new station.
+   %pry(when=station = 'B')
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 /* Your code here. Create work.sl_result. */
 

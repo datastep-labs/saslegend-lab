@@ -37,6 +37,16 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Inspect the assembled list before the first repeat. Does its order match the input?
+   Choose Debug Macro and use the supplied arguments. Set a breakpoint on a macro
+   statement before the value is used, then choose Start Debug.
+   Optional pause: add this on its own line on its own line inside the macro before the
+   decision you want to inspect.
+   %pry
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO playlist(data=work.sl_tracks);
   /* Your code here */

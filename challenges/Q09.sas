@@ -39,6 +39,13 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   What changes after you read the first row of sl_sales?
+   If you use a DATA step, stop just after reading the first observation. Watch sale_id,
+   store, amount as you step to the next row. If you use a procedure, inspect its output
+   in Libraries.
+*/
 /* Your program */
 DATA work.sl_running;
   SET work.sl_sales;

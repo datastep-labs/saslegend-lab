@@ -34,6 +34,17 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Compare FIRST with your final loop index on the last call. Does the last column get
+   visited?
+   This macro writes part of a DATA step. Keep the supplied calls in place and use F4 to
+   run the full file.
+   Optional pause: add this on its own line on its own line inside the macro before the
+   decision you want to inspect.
+   %pry
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO tail_sum(data=work.sl_input, first=);
   /* Your code here */

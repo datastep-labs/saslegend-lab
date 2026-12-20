@@ -21,3 +21,7 @@ Use Ctrl+P or Cmd+P in Studio to find any challenge by ID. Every file contains i
 Keep port 8765 private. Your trainer tab exchanges solution text with your own Codespace through the sync window. Pairing never requires SAS credentials. Never enter private data in practice programs. Your personal drafts in work/ and the generated guide are ignored by Git. Never commit credentials or changes containing personal data.
 
 If the setup command fails, run `bash .devcontainer/setup.sh` in the Codespace terminal, then use **Tasks: Run Task** and **SASLegend: Start draft sync**. For a fresh pairing code, remove only your private ~/.saslegend/pair file and restart the Codespace.
+
+## Learn to pause a run
+
+[Follow the illustrated %pry tutorial](https://saslegend.vercel.app/pry/). Run [row.sas](tutorial/row.sas) or [loop.sas](tutorial/loop.sas) with F4 after connecting to SAS OnDemand.

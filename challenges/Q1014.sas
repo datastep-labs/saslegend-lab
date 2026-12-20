@@ -39,6 +39,16 @@ RUN;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Does the third weight still have its sign?
+   Pause after extracting the field and weight. Compare the third pair with the first.
+   They share a field, but do they make the same contribution?
+   Optional pause: add this on its own line inside the loop after reading both tokens.
+   Replace i with your loop variable.
+   %pry(when=&i. = 3)
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO mix(fields=, weights=, out=);
   /* Your code here */

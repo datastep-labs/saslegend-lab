@@ -39,6 +39,17 @@ RUN;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   Which call changes the rule?
+   Debug the second ledger call. Break on the DATA statement inside the macro. Inspect
+   POSITIVE and OUT before any rows are read. Compare the generated statement with the
+   first call.
+   Optional pause: add this on its own line inside ledger immediately before its DATA
+   statement.
+   %pry(when=&positive. = 0)
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO ledger(positive=, out=);
   /* Your code here */

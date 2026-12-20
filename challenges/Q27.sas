@@ -28,6 +28,13 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Table viewer
+   Which rows explain the first difference?
+   Run the program with F4. Open WORK.sl_routes in Libraries and compare the rows with
+   the expected table. Inspect the SAS log for warnings. A PROC statement cannot be
+   stepped through with the DATA step debugger.
+*/
 /* Your program */
 PROC SQL;
   /* Your code here. Create work.sl_result. */

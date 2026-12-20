@@ -48,6 +48,13 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   What happens to id 5 in your program?
+   If you use a DATA step, pause after SET with the condition id = 5. Watch serial=z9.
+   Step through the calculation and compare with the expected output. For a procedure,
+   inspect the intermediate table in Libraries.
+*/
 /* Your program */
 /* Your code here. Create work.sl_result. */
 

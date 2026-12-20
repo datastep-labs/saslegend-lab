@@ -39,6 +39,12 @@ RUN;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   What survives an empty lookup?
+   Debug the call with benchmark=99. Break on the first statement after the lookup.
+   Compare the local reference value with FALLBACK before generating the output.
+*/
 /* Your program */
 %MACRO delta(benchmark=, fallback=0, out=);
   /* Your code here */

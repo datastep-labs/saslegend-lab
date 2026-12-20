@@ -34,6 +34,16 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | Macro debugger
+   What happens when the sensor is absent?
+   Inspect FIELD and the lookup result before deciding what code to emit. Should a
+   missing column ever appear in the generated statement?
+   Optional pause: add this on its own line after looking up the field, before choosing
+   a branch.
+   %pry(when=&field. = reserve)
+   Press F4 and inspect the variables. Remove the pause before Attempt.
+*/
 /* Your program */
 %MACRO read_sensor(data=work.sl_input, field=);
   /* Your code here */

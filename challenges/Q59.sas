@@ -44,6 +44,12 @@ QUIT;
 */
 
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
+
+/* Studio tip | DATA step debugger
+   What changes when station B starts?
+   If you use a DATA step, pause after reading the first B row. Compare day and bikes
+   with the last A row. Which values belong to the new station?
+*/
 /* Your program */
 /* Your code here. Create work.sl_result. */
 

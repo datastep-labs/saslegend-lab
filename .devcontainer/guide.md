@@ -26,9 +26,15 @@ Write your answer between the two markers in your work file. Keep the prepared i
 * **Macro** · Place the cursor inside your macro and select **Debug Macro**. Copy argument values from a supplied test call into the call pane. Add a breakpoint and select **Start Debug**. Try the second call too.
 * **PROC or SQL** · Run the program and inspect the log and output tables in Libraries. The two debuggers apply to DATA steps and macros.
 
+### Try a %pry pause
+
+[Open the illustrated tutorial](https://saslegend.vercel.app/pry/) and run **tutorial/row.sas** or **tutorial/loop.sas** with F4. In a DATA step, type `ls` in the Debug Console to see the row, `n` to step and `c` to continue. For a macro, type `ls` at the SAS Pry prompt to see the local variables, then `c` to resume.
+
+Try `%pry(when=sku = 'Box')` after SET and before your filter in Q01. In Q1022, put `%pry(when=&positive. = 0)` before the DATA statement in your macro. Place each pause on its own line. Remove it before the final save.
+
 ## 4. Finish in SASLegend
 
-Save your file. In the trainer choose **Review Studio draft**, check the changes and use **Attempt**. SASLegend runs the original tests again for mastery. Only the code inside the markers returns. Keep SAS credentials out of your code.
+Debugging costs no points. Revealing the worked answer before passing means zero XP and zero mastery points for this challenge. Save your file. In the trainer choose **Review Studio draft**, check the changes and use **Attempt**. SASLegend runs the original tests again for mastery. Only the code inside the markers returns. Keep SAS credentials out of your code.
 
 ## If you need help
 
