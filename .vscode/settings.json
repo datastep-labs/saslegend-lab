@@ -7,5 +7,6 @@
   "chat.disableAIFeatures": true,
   "files.exclude": {
     "**/.devcontainer": true
-  }
+  },
+  "datastepStudio.connectOnOpen": false
 }

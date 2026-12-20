@@ -1,22 +1,18 @@
 # SASLegend in DataStep Studio
 
-**Keep the SASLegend trainer open.** Use only your own Codespace and practice data.
+[**Connect this workspace**](STUDIO_LINK) &nbsp; · &nbsp; [**Set up SAS OnDemand**](STUDIO_LINKsetup) &nbsp; · &nbsp; [Find my SAS home region](https://welcome.oda.sas.com/)
 
-## 1. Bring your draft into Studio
+## 1. Open your challenge
 
-Copy this private pairing code into **DataStep Studio** beside Solution in [SASLegend](https://saslegend.vercel.app/). Choose **Send draft**. Keep the sync window open.
+Leave your SASLegend challenge open in this browser. Your Codespace announces itself when it starts. Return to **SASLegend** and choose **Open in Studio** for your challenge. If the workspace hasn’t appeared yet, choose **Connect this workspace** above.
 
-```text
-PAIR_CODE
-```
+Your draft opens in the **work** folder. Keep the small Studio window open to send saved edits back for review. If the editor stays on this page, press **Ctrl+P** or **Cmd+P** and enter the filename shown in that window.
 
-Treat this code like a password. Keep the forwarded port private. Never publish this file or send the code to someone else. The trainer remembers it for this tab.
+## 2. Sign in to SAS
 
-If prompted, sign in to GitHub. If sync loses its connection during sign in, send again. If the editor doesn't open your draft, use **Ctrl+P** or **Cmd+P** and type the filename from the sync window. Look under **work**.
+On your first visit, choose **Set up SAS OnDemand** above or use the form in the Studio window. Enter your **SAS home region** and **SAS user ID**. Choose **Create Studio profile**, then **Connect Now** in the editor. Enter your password only in DataStep Studio’s password prompt. Check that **WORK** appears in Libraries.
 
-## 2. Connect SAS OnDemand for Academics
-
-Press **F1** and choose **DataStep Studio: Add New Connection Profile**. Select **SAS OnDemand for Academics**, your home region and your SAS user ID. Select **Connect Now** and enter your password in DataStep Studio. [Register or check your region on the SAS website](https://welcome.oda.sas.com/). Your Studio session is separate from the trainer.
+**“No SAS Config name provided”** means Studio needs a connection profile. The form above creates one. You can also press **F1**, select **DataStep Studio: Add New Connection Profile**, choose **SAS OnDemand for Academics**, enter your region and user ID, accept the profile name and choose **Connect Now**. If you already have a profile, use **DataStep Studio: Switch Connection Profile**.
 
 ## 3. Run and debug
 
@@ -38,7 +34,8 @@ Debugging costs no points. Revealing the worked answer before passing means zero
 
 ## If you need help
 
-* **No Studio controls** · Run **Developer: Reload Window** once, then **DataStep Studio: Check Setup**.
-* **No sync** · Check port 8765 under Ports. Run **Tasks: Run Task** then **SASLegend: Start draft sync** if the port is missing. Reconnect from the trainer.
-* **No pairing needed** · Open a file under **challenges** with Ctrl+P or Cmd+P, for example [Q01](challenges/Q01.sas) or [Q1022](challenges/Q1022.sas). You can also drag a downloaded challenge into Studio and import the saved .sas file in the trainer.
-* [Stop your Codespace](https://github.com/codespaces) when you finish to conserve your included compute time. Delete it when you no longer need its storage.
+* **No Studio controls** · Run **Developer: Reload Window**, then **DataStep Studio: Check Setup**.
+* **No connection to the trainer** · Look for private port **8766** under **Ports**. If missing, run **Tasks: Run Task** and choose **SASLegend: Start Studio**. Click the link printed in the terminal.
+* **Already editing a file under challenges?** Save your changes. In the trainer, open **DataStep Studio** and use **Download or import a .sas file**. Only files opened from the trainer in **work** sync automatically.
+* **Practicing here** · Open [Q01](challenges/Q01.sas), [Q991](challenges/Q991.sas) or [Q1022](challenges/Q1022.sas) and press F4 after setup. Any challenge is available through Ctrl+P or Cmd+P.
+* [Stop your Codespace](https://github.com/codespaces) when you finish to conserve your included compute time.

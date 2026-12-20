@@ -44,14 +44,14 @@
       ]
     }
   },
-  "postAttachCommand": "bash .devcontainer/attach.sh",
+  "postAttachCommand": "bash .devcontainer/attach.sh auto",
   "forwardPorts": [
-    8765
+    8766
   ],
   "portsAttributes": {
-    "8765": {
-      "label": "SASLegend draft sync",
-      "onAutoForward": "silent"
+    "8766": {
+      "label": "SASLegend · Set up Studio",
+      "onAutoForward": "openBrowserOnce"
     }
   },
   "waitFor": "postCreateCommand"

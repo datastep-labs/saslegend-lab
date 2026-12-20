@@ -1,57 +1,133 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SASLegend · Draft sync</title>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataStep Studio · SASLegend</title><link rel="icon" href="data:,">
 <style>
-body{background:#1b1d21;color:#f1f3f5;font:16px/1.55 system-ui;margin:0;padding:7vh 6vw}
-main{max-width:480px;margin:auto}b{color:#7edbc2}h1{font-size:23px;margin:12px 0}code{color:#ffb798;overflow-wrap:anywhere}
-button{color:#111c24;font:600 15px system-ui;background:#7edbc2;border:0;border-radius:5px;padding:12px;cursor:pointer}
-small{display:block;color:#bbc4d0;margin-top:16px}
+*{box-sizing:border-box}body{margin:0;background:#1a1c20;color:#f2f4f8;font:15px/1.5 system-ui,sans-serif;color-scheme:dark}
+main{width:min(460px,90vw);margin:24px auto}header{font-size:15px;font-weight:650;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#8ee4c8;padding-bottom:13px;border-bottom:1px solid #424852}
+header span{font-size:12px;font-weight:500;color:#b9c3cf;max-width:60%;overflow-wrap:anywhere;text-align:right}
+p,small{color:#c2cbd8;margin:.7em 0;display:block}small{font-size:13px}a{color:#9cc8ff;text-underline-offset:3px}
+button,input,select{font:inherit;border:1px solid #535b68;padding:10px;border-radius:5px}
+button{color:#101f1b;background:#89e1c4;border-color:#89e1c4;cursor:pointer;font-weight:650;padding:9px 14px}
+button:hover{background:#a9f6dc}button:disabled{opacity:.6;cursor:wait}input,select{width:100%;margin:5px 0 14px;background:#141519;color:#f2f5fc}
+h1,h2{letter-spacing:-.03em;line-height:1.25;font-size:22px;margin:18px 0 8px}h2{font-size:18px}
+details{border-block-start:1px solid #434850;margin:18px 0 10px;padding-top:12px}
+summary{font-weight:650;cursor:pointer}form{margin-top:12px}#file{color:#95e4cd;font-family:monospace;overflow-wrap:anywhere}
+:focus-visible{outline:2px solid #87e3c5;outline-offset:3px}.warn{color:#ffbf91}#result{color:#97e6c6}strong{color:#f3f5f7}[hidden]{display:none!important}
 </style>
-<main><b>SASLegend / DataStep Studio</b>
-<h1 id="title">Connecting to your trainer…</h1><code id="file"></code>
-<p id="status" role="status">If this tab opened from GitHub without the trainer, return to SASLegend and select Send draft again.</p>
-<button hidden id="return">Return to SASLegend</button>
-<small>Only your solution travels between the two tabs. Keep this window open while you work. Save the file in Studio to send your changes back for review.</small></main>
+<main>
+<header>SASLegend <span>LAB_NAME</span></header>
+<h1 id="title">Connect DataStep Studio</h1>
+<div id="file"></div>
+<p id="status" role="status">Checking your workspace…</p>
+<button hidden id="review">Review in SASLegend</button>
+<details id="setup" open><summary>Set up SAS OnDemand</summary>
+<form id="profile">
+<label for="region">Home region</label>
+<select id="region" required><option value="">Select your SAS home region</option>
+<option value="usw2">United States 1</option><option value="usw2-2">United States 2</option><option value="euw1">Europe 1</option><option value="apse1">Asia Pacific 1</option><option value="apse1-2">Asia Pacific 2</option></select>
+<label for="user">SAS user ID or email</label>
+<input id="user" required maxlength="254" autocomplete="username" autocapitalize="off" spellcheck="false">
+<button id="create">Create Studio profile</button>
+<small>Only your private Codespace receives these details. Enter your SAS password in DataStep Studio.</small>
+<a href="https://welcome.oda.sas.com/" target="_blank" rel="noopener">Find my region or register with SAS ↗</a>
+</form>
+<p id="result" role="status"></p><p id="issue" role="alert" class="warn"></p>
+</details>
+<div id="run" hidden><h2>Run your program</h2><p>In Studio, look for <strong>WORK</strong> under Libraries. Press <strong>F4</strong> with no selection to run the whole file. Save your changes and review them in SASLegend.</p></div>
+<details><summary>Can’t connect to SAS?</summary>
+<p>If Studio says “No SAS Config name provided”, create your profile above. Or press <strong>F1</strong>, select <strong>DataStep Studio: Add New Connection Profile</strong> and choose <strong>SAS OnDemand for Academics</strong>. Select your home region, enter your SAS ID, then choose <strong>Connect Now</strong>.</p>
+<p>Already set up? Use <strong>DataStep Studio: Switch Connection Profile</strong> to select your OnDemand account. Run <strong>DataStep Studio: Check Setup</strong> to check Java and SASPy.</p></details>
+<p id="fallback" hidden><a href="/">Find my SASLegend tab</a></p>
+<small id="foot">Keep this window open while you edit. Only code between the two markers returns for review.</small>
+</main>
 <script>
-const origin='TRAINER_ORIGIN', $=id=>document.getElementById(id);
-let key,task,file,prev,started=false,timer;
-function tell(type,info={}){
- if(!window.opener||window.opener.closed){clearInterval(timer);$('status').textContent='Reopen the trainer to resume.';return}
- window.opener.postMessage({type:'saslegend.'+type,task,...info},origin)
+const trainer='TRAINER_ORIGIN', nameOfLab='LAB_NAME', $=id=>document.getElementById(id);
+let file,task,previous,watch,receiving=false,reading=false,profileWatch;
+function tell(type,fields={}){
+ if(!window.opener||window.opener.closed){clearInterval(watch);return false}
+ window.opener.postMessage({type:'saslegend.'+type,task,...fields},trainer);return true
 }
-async function request(path,data){
- const r=await fetch(path,{method:'POST',headers:{'X-Lab-Key':key,'Content-Type':'application/json'},body:JSON.stringify(data)});
- const result=await r.json();
- if(!r.ok)throw Error(result.error);
+function note(text,warn=false){
+ $('status').textContent=text;$('status').classList.toggle('warn',warn)
+}
+async function request(path,data={}){
+ const response=await fetch(path,{method:'POST',headers:{'X-Studio-CSRF':'CSRF_TOKEN','Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(12000)});
+ const result=await response.json();
+ if(!response.ok)throw Error(result.error||'Try opening this Codespace again.');
  return result
 }
-function fail(error){
- $('status').textContent=error.message;
- tell('error',{message:error.message})
+function readable(error){
+ return error instanceof SyntaxError||error instanceof TypeError||error.name==='TimeoutError'?'Connection interrupted. Resume the Codespace, then reopen this file in SASLegend.':error.message
 }
-async function read(){
- const {code}=await request('/read',{task,file});
- if(code!==prev){prev=code;tell('saved',{file,code});$('status').textContent='Your saved code is ready to review in SASLegend. Select Attempt there to check your work.'}
+async function checkProfile(after=false){
+ try{
+  const {status}=await request('/status');
+  if(status==='new')return;
+  $('issue').textContent='';
+  clearTimeout(profileWatch);
+  if(after&&file&&$('review').hidden)note('Finish connecting in the editor, then open the file in your work folder.');
+  if(status==='waiting'){
+   $('profile').hidden=true;
+   $('result').textContent='Waiting for Studio to pick up the profile. Open a .sas file in the Codespace. If the prompt is missing, press F1 and run DataStep Studio: Check Setup.';
+   profileWatch=setTimeout(()=>checkProfile(true),2000);return
+  }
+  $('run').hidden=false;
+  $('setup').open=after;
+  $('setup').querySelector('summary').textContent=after?'Profile sent to Studio':'Set up a different SAS profile';
+  $('result').textContent=after?'In DataStep Studio, choose Connect Now and enter your SAS password. If you missed the notification, use Connect to SAS in Libraries.':'';
+  if(!after&&file)note('Open the file in Studio. If needed, use Connect to SAS in Libraries.')
+ }catch(error){$('issue').textContent=readable(error)}
+}
+$('profile').onsubmit=async event=>{
+ event.preventDefault();
+ $('create').disabled=true;$('issue').textContent='';
+ try{
+  await request('/profile',{region:$('region').value,user:$('user').value.trim()});
+  $('user').value='';$('profile').hidden=true;await checkProfile(true)
+ }catch(error){$('issue').textContent=readable(error)}finally{$('create').disabled=false}
+};
+async function read(review=false){
+ if(!file||reading)return;
+ reading=true;
+ try{
+  const {code}=await request('/read',{task,file});
+  if(review||code!==previous){
+   $('review').hidden=false;previous=code;tell(review?'review':'saved',{file,code});note('Saved. Check your changes in SASLegend before you run Test or Attempt.');
+   if(review)window.opener?.focus()
+  }
+ }catch(error){note(readable(error),true)}finally{reading=false}
+}
+function noTrainer(){
+ clearInterval(watch);$('fallback').hidden=false;$('foot').hidden=true;$('review').hidden=true;
+ note('Return to the trainer and choose Open in Studio again. Your saved files are still in the work folder.')
 }
 window.addEventListener('message',async event=>{
- if(event.source!==window.opener||event.origin!==origin||!event.data)return;
+ if(location.pathname!=='/draft'||!window.opener||event.source!==window.opener||event.origin!==trainer||receiving)return;
  const m=event.data;
+ if(!m||m.type!=='saslegend.transfer'||!/^Q\d{2,4}$/.test(m.task))return;
+ receiving=true;task=m.task;
  try{
-  if(m.type==='saslegend.pair'&&!started){
-   started=true;task=m.task;key=m.key;
-   await request('/pair',{});tell('paired')
-  }else if(m.type==='saslegend.transfer'&&key&&m.task===task&&!file){
-   prev=m.code;
-   file=m.file||(await request('/open',{task,code:m.code})).file;
-   $('title').textContent=task+' is ready in Studio';
-   $('file').textContent='work/'+file;
-   $('status').textContent='Switch to your Codespace. If the file didn’t open, press Ctrl+P or Cmd+P and enter the filename above. Press F4 to run the full file.';
-   $('return').hidden=false;tell('opened',{file});
-   let reading=false;
-   timer=setInterval(async()=>{if(!window.opener||window.opener.closed){clearInterval(timer);return}if(reading)return;reading=true;try{await read()}catch(e){fail(e);clearInterval(timer)}finally{reading=false}},2500)
-  }
- }catch(e){fail(e)}
+  previous=m.code;
+  if(m.region&&[...$('region').options].some(o=>o.value===m.region))$('region').value=m.region;
+  const opened=m.file?await request('/resume',{task,file:m.file}):await request('/open',{task,code:m.code});
+  file=opened.file;
+  $('title').textContent=task+' is ready in Studio';$('file').textContent='work/'+file;
+  note('Create your SAS profile below, or use Connect to SAS in Studio if you already have one.');
+  $('run').hidden=false;
+  tell('opened',{file});await checkProfile();
+  if(m.file)await read();
+  watch=setInterval(()=>{if(!window.opener||window.opener.closed)noTrainer();else read()},2800)
+ }catch(error){note(readable(error),true);tell('error',{message:readable(error)})}
 });
-$('return').onclick=async()=>{try{await read();tell('review',{file,code:prev});window.opener.focus()}catch(e){fail(e)}};
-if(window.opener)tell('ready');
+$('review').onclick=()=>read(true);
+if(location.origin!=='LAB_ORIGIN'){
+ note('Use the private forwarded address in START-HERE.md to open Studio.',true);$('setup').hidden=true
+}else if(location.pathname==='/draft'){
+ if(tell('ready'))setTimeout(()=>{if(!receiving)noTrainer()},7000);else noTrainer()
+}else if(location.pathname==='/setup'){
+ note('Create your profile here, then finish signing in inside DataStep Studio.');
+ $('fallback').hidden=false;$('foot').hidden=true;checkProfile()
+}else{
+ location.replace(trainer+'/studio/#'+nameOfLab)
+}
 </script></html>
