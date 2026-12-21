@@ -1,6 +1,9 @@
 /* Q773   4 kyu   Freight desk · Paired rounds
    Pairing by position · freight desk
 
+   Two crews have challenged each other to a loading contest. The referee needs to pair their runs
+   in order, even though their shipment numbers differ.
+
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.
    Number records within each crew by increasing id, starting at 1. Pair the two first records, the

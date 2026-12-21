@@ -1,6 +1,9 @@
 /* Q771   5 kyu   Freight desk · Local targets
    Many-to-one merge · freight desk
 
+   A dispatcher is deciding which shipments need more parcels before the drivers leave. Damaged
+   goods cannot help a crew fill its quota.
+
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.
    Find the target for each row’s crew in work.sl_rules. Set shortfall to the extra amount needed to

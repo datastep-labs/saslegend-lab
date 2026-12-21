@@ -1,6 +1,9 @@
 /* Q774   3 kyu   Freight desk · All close pairs
    Self-joins without duplicates · freight desk
 
+   Two pallets ride on each lift. To keep the load balanced, the dispatcher needs to know which
+   shipments from the same crew could travel together.
+
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.
    Form every pair of different records from the same crew whose values differ by at most 4. Include

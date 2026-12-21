@@ -1,6 +1,9 @@
 /* Q772   4 kyu   Freight desk · Silent crews
    Outer joins with zero counts · freight desk
 
+   After a storm, one loading crew has sent no paperwork. Its supervisor still expects a line in the
+   day’s performance report.
+
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.
    Start with all crews in work.sl_rules. For each crew, count the records meeting or exceeding its
