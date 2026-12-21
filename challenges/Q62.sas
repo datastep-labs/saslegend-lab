@@ -1,16 +1,16 @@
 /* Q62   7 kyu   The last echo
    Directional character searches
 
-   For each signal return the one-based starting position of its last ANA, ignoring case. Count overlapping
-   matches. Return zero if absent.
+   Find the last occurrence of ANA in each signal, ignoring case. Matches may overlap.
+   Return its one-based starting position from the left as pos. Use 0 when there is no match.
 
-   Write work.sl_result with id, pos.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), pos (number) */
 
 /* Read first   Peter Eberhardt and Lucheng Shao (2014)
    Functioning at a Higher Level: Using SAS Functions to Improve Your Code
    PDF page 11   https://pharmasug.org/proceedings/2014/TT/PharmaSUG-2014-TT06.pdf#page=11
-   Search direction and case sensitivity are independent choices. The position still counts from the left.
+   Search direction and case sensitivity are independent choices. The position still counts from the
+   left.
    If two occurrences overlap, where does the last one start? */
 
 /* Prepared inputs */

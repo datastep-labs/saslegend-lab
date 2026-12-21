@@ -1,14 +1,21 @@
 /* Q1003   6 kyu   Whose column is it
    Macro code generation and MPRINT
 
-   Generate an assignment that doubles whichever numeric column the field parameter names. The same field can be selected twice. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %double_reading(field=east). Row 2 uses %double_reading(field=west). Row 3 uses %double_reading(field=west).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the double_reading macro body. Its field parameter names a numeric input column.
+   Generate a statement that assigns twice that column’s value to answer. Consecutive calls can
+   request the same column.
+
+   Id 1 uses %double_reading(field=east)
+   Id 2 uses %double_reading(field=west)
+   Id 3 uses %double_reading(field=west)
+
+   Output work.sl_result   id (number), answer (number) */
 
 /* Read first   Kevin Russell and Russ Tyndall (2010)
    SAS System Options: The True Heroes of Macro Debugging
    PDF page 8   https://support.sas.com/resources/papers/proceedings10/147-2010.pdf#page=8
+   Look at the code printed by MPRINT. Identify the column name that SAS eventually reads after
+   macro resolution.
    If you enable MPRINT, which variable name should appear in each generated assignment? */
 
 /* Prepared inputs */

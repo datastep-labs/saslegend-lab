@@ -1,19 +1,20 @@
 /* Q313   5 kyu   Freight desk · New records
-   New records in freight desk
+   Retained maxima · freight desk
 
-   Count intact parcels by subtracting damaged from parcels. Call this result value. Return only the first
-   value of each crew and subsequent values strictly greater than every earlier value in that crew. Keep
-   id and value. Use increasing id order within each crew.
+   For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
+   the total parcels.
+   In increasing id order within each crew, keep its first record and any later record strictly
+   above every earlier value in that crew.
+   Return id and value for those records. A tie sets no new record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   An all-time peak differs from the preceding observation. Replace the retained peak only on strict
-   improvement.
-   Should a tie with an existing record create a new record? */
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 2   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=2
+   Trace one subject in time order. Identify the value carried forward and decide when a new group
+   must forget the old history.
+   Which value should you remember during a group if you need to recognize a new record? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

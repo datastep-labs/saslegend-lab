@@ -1,17 +1,18 @@
 /* Q306   6 kyu   Signal quorum · Raw readings
-   Raw readings in signal quorum
+   Row calculation · signal quorum
 
-   Count receivers whose reading meets or exceeds the positive limit. Ignore missing readings. Return id and
-   the result as value for every record.
+   Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
+   limit. Ignore missing readings.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 11   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=11
+   Follow the expression that evaluates a condition. The result can be stored, counted or used to
+   decide whether to write the row.
+   What numeric values do true and false comparisons contribute to a sum? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,14 +1,22 @@
 /* Q1009   4 kyu   The spare sensor
    Macro metadata and VARNUM
 
-   Read the requested field when it exists in the source dataset. Use backup only when the field is absent. An existing field with a missing value must stay missing. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %read_sensor(field=primary). Row 2 uses %read_sensor(field=reserve). Row 3 uses %read_sensor(field=primary).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the read_sensor macro body. Inspect the input table named by data. Use the requested
+   field if the column exists, otherwise use backup.
+   Generate an assignment to answer for the current row. Keep zero or missing when that is the value
+   of an existing field.
+
+   Id 1 uses %read_sensor(field=primary)
+   Id 2 uses %read_sensor(field=reserve)
+   Id 3 uses %read_sensor(field=primary)
+
+   Output work.sl_result   id (number), answer (number) */
 
 /* Read first   Kaushal Raj Chaudhary and Deanna Naomi Schreiber-Gregory (2015)
    %SYSFUNC Is Your Friend
    PDF page 3   https://saslexicon.org/MWSUG/2015/MWSUG-2015-RF-09.pdf#page=3
+   Study the information available from a table descriptor. A column can exist even if no value is
+   recorded on the current row.
    How can the macro inspect a column without generating a reference to an absent variable? */
 
 /* Prepared inputs */

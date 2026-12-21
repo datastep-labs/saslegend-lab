@@ -1,16 +1,17 @@
 /* Q72   5 kyu   A slice of the bill
    Group summaries on detail rows
 
-   For each line return its invoice total and its integer share of the total in percent, rounded to the
-   nearest whole percent. If the total is zero, return a missing percentage. All amounts are nonnegative.
+   For each invoice line, return its bill’s total and that line’s share as pct. Round the percentage
+   to the nearest whole number.
+   If the entire bill is zero, leave pct missing. A zero line on a positive bill gets 0 percent.
 
-   Write work.sl_result with id, total, pct.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), total (number), pct (number) */
 
 /* Read first   Christianna Williams (2016)
    Mastering Data Summarization with PROC SQL
    PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
-   An aggregate can describe a whole group while each output row still represents an individual item.
+   An aggregate can describe a whole group while each output row still represents an individual
+   item.
    Which subtotal should be attached to a zero-value item? */
 
 /* Prepared inputs */

@@ -1,11 +1,19 @@
 /* Q54   4 kyu   Ghost on the leaderboard
    Summaries and ties
 
-   An arcade ghost copies exact score submissions. Ignore repeated player-game scores. Return the sum of each player's personal best from each game as total. Count two different games even if their best scores match.
+   For each player and game, keep just that player’s best score. An exact repeated submission adds
+   nothing.
+   Sum the game bests into total for each player. Equal bests in different games both count.
 
-   Use work.sl_arcade. Create the following output.
-   work.sl_result   player, total
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   player (text), total (number) */
+
+/* Related reading   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
+   The Battle of the Titans: DATA Step versus PROC SQL
+   PDF page 16   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=16
+   Count the matches for one key in each input before joining. Multiple occurrences on both sides
+   can multiply the rows.
+   Before aggregating, identify a key that distinguishes a repeated entry from two equally good
+   games. */
 
 /* Prepared inputs */
 DATA work.sl_arcade;

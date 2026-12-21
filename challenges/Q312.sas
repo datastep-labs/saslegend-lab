@@ -1,18 +1,19 @@
 /* Q312   6 kyu   Freight desk · Running line
-   Running line in freight desk
+   Running totals by group · freight desk
 
-   Count intact parcels by subtracting damaged from parcels. Call this result value. Return id and the
-   cumulative sum as balance through that record. Start a new total in each crew. Use increasing id order
-   within each crew.
+   For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
+   the total parcels.
+   In increasing id order within each crew, add each value to a running balance. Start at zero for
+   each new crew. Return id and balance after every addition.
 
-   Write work.sl_result with id, balance.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), balance (number) */
 
-/* Related reading   Paul M. Dorfman and Lessia S. Shajenko (2012)
-   HOW to DOW
-   PDF page 2   https://support.sas.com/resources/papers/proceedings12/156-2012.pdf#page=2
-   A sum statement carries state. Reset before adding the first observation of each group.
-   Does the first row have a zero balance or its own value? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 7   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=7
+   Watch the same variable at the top and bottom of successive DATA step iterations. Which
+   statements make its previous value survive?
+   When does a sum statement retain its previous value, and when should you reset it? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

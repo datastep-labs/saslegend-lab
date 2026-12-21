@@ -1,12 +1,18 @@
 /* Q20   5 kyu   Weekend box office
    Base capstone
 
-   Stack the two files, remove cancelled sales, then report one row per venue. Show ticket count as sold and net revenue as net.
-   Each row covers qty tickets at the listed unit price. Subtract the fee once per order.
+   Combine both days of sales. Exclude every order with voided equal to 1.
+   For each venue, sum ticket quantities as sold. Compute net by charging the unit price for each
+   ticket and subtracting the fee once per order. Omit venues with no valid sales.
 
-   Use work.sl_friday and work.sl_saturday. Create the following output.
-   work.sl_result   venue, sold, net
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   venue (text), sold (number), net (number) */
+
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 13   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=13
+   Sketch the program data vector as the next observation arrives. Track which fields come from each
+   input table.
+   As the input source changes, what does one pass through the DATA step represent? */
 
 /* Prepared inputs */
 DATA work.sl_friday;

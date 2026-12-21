@@ -1,17 +1,18 @@
 /* Q226   7 kyu   Badge suffixes · Raw readings
-   Raw readings in badge suffixes
+   Row calculation · badge suffixes
 
-   Read the final hyphen-separated token as an integer. Leading zeroes carry no numeric weight. Return id and
-   the result as value for every record.
+   Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
+   zeros in that part.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 11   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=11
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2007)
+   An Introduction to SAS Character Functions
+   PDF page 8   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=8
+   Read the word numbers from both ends of a string. Decide exactly which characters can separate
+   two parts.
+   How could you select the same relative piece of a badge at several different depths? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

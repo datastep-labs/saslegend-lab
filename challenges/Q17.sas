@@ -1,11 +1,17 @@
 /* Q17   6 kyu   Column detective
    PROC CONTENTS and metadata
 
-   List only character variables in the inventory table. Report lowercase field and its byte width as bytes.
+   Read the column definitions of the inventory table. Return one row per character column.
+   Put its lowercase name in field and its allocated width in bytes. Ignore numeric columns.
 
-   Use work.sl_inventory. Create the following output.
-   work.sl_result   field, bytes
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   field (text), bytes (number) */
+
+/* Related reading   Arthur L. Carpenter (2017)
+   Building Intelligent Macros: Using Metadata Functions with the SAS Macro Language
+   PDF page 5   https://support.sas.com/resources/papers/proceedings17/0835-2017.pdf#page=5
+   Look at what the table descriptor reveals before the first observation is read. An absent field
+   and a field containing a missing value require different decisions.
+   Which attributes of an empty table would still be available? */
 
 /* Prepared inputs */
 DATA work.sl_inventory;

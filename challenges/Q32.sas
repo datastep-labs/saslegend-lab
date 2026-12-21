@@ -1,15 +1,17 @@
 /* Q32   4 kyu   From rows to names
    CALL SYMPUTX and indirection
 
-   Load zone names by numeric slot into local macro variables. Generate one output row per slot in slot order.
+   Complete arrange by loading each zone into a local macro variable named for its slot. Slots are
+   consecutive from 1.
+   Generate one row per slot in ascending order, regardless of the order in the input.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_result   slot, zone
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   slot (number), zone (text) */
 
 /* Read first   Joshua M. Horstman (2020)
    Using SAS Macro Variable Lists to Create Dynamic Data-Driven Programs
    PDF page 5   https://support.sas.com/resources/papers/proceedings20/4679-2020.pdf#page=5
+   Compare individual numbered macro variables with a single list. Think about how to preserve a
+   source position that differs from row order.
    What gives each macro variable its identity? */
 
 /* Prepared inputs */

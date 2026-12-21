@@ -1,18 +1,20 @@
 /* Q886   5 kyu   Street signs · Local targets
-   Local targets in street signs
+   Many-to-one merge · street signs
 
-   Count English letters, ignoring digits and punctuation. All signs use ASCII. Call this result value. Match
-   each record to its own crew in work.sl_rules. Return id and shortfall, the extra amount needed to reach
-   target. Use zero for records already at or above target.
+   Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
+   punctuation and digits.
+   Find the target for each row’s crew in work.sl_rules. Set shortfall to the extra amount needed to
+   reach that target.
+   Use zero if the target is already reached. Return id and shortfall for every record.
 
-   Write work.sl_result with id, shortfall.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), shortfall (number) */
 
 /* Related reading   Arthur L. Carpenter (2015)
    DATA Step Merging Techniques: From Basic to Innovative
    PDF page 2   https://www.wuss.org/proceedings/2015/wuss2015.087.at.pdf#page=2
-   A sorted many-to-one merge carries a single rule through every detail row with the same key.
-   Should excess above a target produce a negative shortfall? */
+   Draw the two input columns side by side for a single key. Decide what to keep when only one table
+   contributes a row.
+   How many detail records can use the same matching rule? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

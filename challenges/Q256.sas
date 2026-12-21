@@ -1,17 +1,18 @@
 /* Q256   6 kyu   Billing boundaries · Raw readings
-   Raw readings in billing boundaries
+   Row calculation · billing boundaries
 
-   Count calendar month boundaries crossed, even when less than a full month elapsed. Dates are ISO strings.
-   Return id and the result as value for every record.
+   Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
+   closed. A full month need not have elapsed.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Derek Morgan (2015)
    Demystifying Date and Time Intervals
    PDF page 2   https://support.sas.com/resources/papers/proceedings15/2460-2015.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Sketch the interval boundaries between the two dates. A short elapsed time can still cross a
+   calendar boundary.
+   Can a short interval cross a month boundary without lasting a full month? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

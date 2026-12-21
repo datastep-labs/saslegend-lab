@@ -1,17 +1,17 @@
 /* Q64   6 kyu   Ticket typography
    PICTURE digit selectors
 
-   Create a character label for each whole ticket number from 0 to 999999. Print six digits in two groups of
-   three separated by a hyphen, including leading zeroes. A missing ticket prints VOID.
+   Format each whole ticket number from 0 to 999999 as six digits, including leading zeros. Put a
+   hyphen between the two groups of three.
+   Return the result in a character column named label. A missing ticket gets VOID.
 
-   Write work.sl_result with id, label.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), label (text) */
 
 /* Read first   Jennifer Lindquist (2019)
    You Ought To Be In Pictures! Dressing up output with the PICTURE format
    PDF page 4   https://saslexicon.org/SESUG/2019/SESUG2019_Paper-178_Final_PDF.pdf#page=4
-   A numeric storage value can have a separate printed identity. Digit selectors decide which zeroes are
-   visible.
+   A numeric storage value can have a separate printed identity. Digit selectors decide which zeroes
+   are visible.
    What must be printed to distinguish a six-digit ticket from the number on it? */
 
 /* Prepared inputs */

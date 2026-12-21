@@ -1,17 +1,18 @@
 /* Q231   7 kyu   Mixed counters · Raw readings
-   Raw readings in mixed counters
+   Row calculation · mixed counters
 
-   Keep all digits in their original order and read them as one integer. Every label contains a digit. Return
-   id and the result as value for every record.
+   Extract every digit from label in its original order, then read the result as one integer named
+   value. Every label contains a digit.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 6   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=6
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Follow the two stages in the weight example. First extract the digits, then decide whether the
+   result should become a number.
+   What information do you retain if you extract the digits before numeric conversion? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

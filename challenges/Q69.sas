@@ -1,19 +1,19 @@
 /* Q69   4 kyu   Three beats behind
    Bounded rolling windows
 
-   For every sensor and beat calculate the total of the current and previous two rows. A missing reading
-   occupies its slot but contributes no value. Return missing if all active slots are empty. Input is
-   sorted by sensor and beat.
+   Within each sensor, sum the current reading and up to two preceding rows. Input is ordered by
+   sensor and beat.
+   A missing reading uses a slot but contributes nothing. Return missing if all active slots are
+   empty. Start a fresh window for each sensor.
 
-   Write work.sl_result with sensor, beat, total.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   sensor (text), beat (number), total (number) */
 
 /* Read first   Mark Keintz (2013)
    Arrays Plus Data Step Plus Cramer's Rule = Fast Rolling Regressions
-   PDF page 6   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=6
-   An observation leaving a moving window matters just as much as the one entering it. A small retained
-   buffer can track both.
-   Which reading expires when beat 4 arrives? */
+   PDF page 5   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=5
+   An observation leaving a moving window matters just as much as the one entering it. A small
+   retained buffer can track both.
+   What must leave a rolling window when a new observation arrives? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,15 +1,16 @@
 /* Q11   7 kyu   One row per delivery
    DO loops and OUTPUT
 
-   Expand each order into boxes numbered from 1 through boxes. A zero-box order produces no rows.
+   Write one row per box in each delivery. Number box_no from 1 through boxes within each id. Omit
+   deliveries with zero boxes.
 
-   Use work.sl_deliveries. Create the following output.
-   work.sl_result   id, box_no
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), box_no (number) */
 
 /* Read first   Arthur L. Carpenter (2012)
    Innovative Techniques: Doing More with Loops and Arrays
    PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
+   Watch a single observation expand into several output rows. Pay attention to which values change
+   on successive loop iterations.
    How many output records should one input produce? */
 
 /* Prepared inputs */
@@ -44,9 +45,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id box_no);
   SET work.sl_deliveries;
   LENGTH box_no 8;
+  CALL MISSING(box_no);
   /* Your code here */
 RUN;
 

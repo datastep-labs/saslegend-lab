@@ -1,18 +1,19 @@
 /* Q75   3 kyu   Two channels per tower
    Mixed-type transposition
 
-   Produce one row per tower. For each channel 1 or 2 place the numeric power and the character mode into
-   matching columns. Clear absent channels. Input is grouped by tower but channels can arrive in either
-   order. Keys are unique.
+   Create one row per tower. Put each channel’s numeric power and character mode into the columns
+   numbered 1 or 2 for that channel.
+   Towers are grouped, but channel order can vary. Leave absent powers missing and absent modes
+   blank. Preserve measured zero.
 
-   Write work.sl_result with tower, power1, power2, mode1, mode2.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   tower (text), power1 (number), power2 (number), mode1 (text), mode2
+   (text) */
 
 /* Read first   Arthur S. Tabachneck, Xia Ke Shan, Robert Virgile, and Joe Whitehurst (2013)
    A Better Way to Flip (Transpose) a SAS Dataset
    PDF page 14   https://saslexicon.org/MWSUG/2013/MWSUG-2013-BB07.pdf#page=14
-   A pivot can preserve measurements and labels together if each value has a stable slot. Empty slots must
-   belong to the current group.
+   A pivot can preserve measurements and labels together if each value has a stable slot. Empty
+   slots must belong to the current group.
    What would tower B inherit if the previous tower’s slots were left in memory? */
 
 /* Prepared inputs */

@@ -1,12 +1,19 @@
 /* Q1018   2 kyu   Sensor pairs without a partner
    Metadata joins and generated comparisons
 
-   For each id count complete numeric pairs vN and limN with the same suffix. Ignore orphan columns and pairs with a missing value. In strict mode count vN greater than limN. In inclusive mode count ties as well. Discover the pairs from metadata. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   In crossings, discover numeric column pairs named vN and limN with the same digit suffix N.
+   Ignore unpaired columns and pairs missing either reading.
+   For each id count pairs where vN exceeds limN. Include equality when inclusive is 1. Save the
+   count as answer for each call. If no pair qualifies, use zero.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Kirk Paul Lafler (2018)
    Introduction to Data-driven Programming Using SAS
    PDF page 11   https://saslexicon.org/WUSS/2018/6_Final_Paper_PDF.pdf#page=11
+   Look at how a metadata query drives the next piece of code. Compare the names of candidate
+   columns with their actual data types.
    How can two columns be paired even when they are far apart in the descriptor? */
 
 /* Prepared inputs */
@@ -41,7 +48,7 @@ RUN;
 /* F4 runs the entire file. Edit only between Your program and Test runner. */
 
 /* Studio tip | Macro debugger
-   Compare INCLUSIVE across calls. What happens to a pair touching at just one endpoint?
+   Compare INCLUSIVE across calls. What happens when a reading exactly equals its limit?
    Choose Debug Macro and use the supplied arguments. Set a breakpoint on a macro
    statement before the value is used, then choose Start Debug.
    Optional pause: add this on its own line on its own line inside the macro before the

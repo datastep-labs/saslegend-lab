@@ -1,17 +1,18 @@
 /* Q161   7 kyu   Return policy · Raw readings
-   Raw readings in return policy
+   Row calculation · return policy
 
-   Count days beyond the grace period. Early returns incur zero days. Return id and the result as value for
-   every record.
+   Set value to the number of late days beyond the grace period. A return on time or early has zero
+   late days.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   Which extreme would prevent an early return from creating a negative penalty? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

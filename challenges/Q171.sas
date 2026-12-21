@@ -1,17 +1,18 @@
 /* Q171   7 kyu   Solar panels · Raw readings
-   Raw readings in solar panels
+   Row calculation · solar panels
 
-   Compute the average of available readings, rounded to the closest integer. Round exact halves up. Return
-   id and the result as value for every record.
+   Set value to the average of the available morning and evening readings. Round to the nearest
+   integer, with exact halves rounded up.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   How many observations should contribute to the average when there is just one measurement? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

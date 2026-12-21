@@ -1,17 +1,19 @@
 /* Q141   6 kyu   Clockwise dial · Raw readings
-   Raw readings in clockwise dial
+   Row calculation · clockwise dial
 
-   Move a pointer by signed steps on a ring numbered 0 to 11. Report the landing position. Return id and the
-   result as value for every record.
+   Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
+   final slot as value.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ian Whitlock (2008)
-   The Art of Debugging
-   PDF page 2   https://support.sas.com/resources/papers/proceedings/pdfs/sgf2008/165-2008.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 8   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=8
+   Track a rotating index as it reaches the last position and begins again. The same arithmetic
+   describes complete cycles and remainders.
+   A rotating buffer reuses positions. How do you adapt that idea for a dial that can move
+   backwards? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

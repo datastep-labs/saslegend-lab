@@ -1,17 +1,17 @@
 /* Q67   6 kyu   A year or a day
    Continuous versus discrete intervals
 
-   For each membership compute how many January 1 boundaries were crossed as boundaries and how many full
-   membership years elapsed as years. The dates are ISO strings.
+   Read joined and asof as ISO dates. Count the January 1 boundaries crossed as boundaries.
+   Count completed membership anniversaries as years. A partial year does not count as a full year.
 
-   Write work.sl_result with id, boundaries, years.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), boundaries (number), years (number) */
 
 /* Read first   Derek Morgan (2015)
    Demystifying Date and Time Intervals
-   PDF page 2   https://support.sas.com/resources/papers/proceedings15/2460-2015.pdf#page=2
-   A boundary count and a count of completed anniversaries answer different questions about the same dates.
-   Does crossing midnight on New Year’s Eve earn a full year? */
+   PDF page 3   https://support.sas.com/resources/papers/proceedings15/2460-2015.pdf#page=3
+   A boundary count and a count of completed anniversaries answer different questions about the same
+   dates.
+   Which interval method measures an anniversary from the original start date? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

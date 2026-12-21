@@ -1,16 +1,17 @@
 /* Q50   2 kyu   Last train home
    Multidata hash capstone
 
-   For every rider return the largest departure at their station no later than cutoff. Times are minutes after midnight.
-   Keep riders without a qualifying departure and set chosen to missing. Departures are unsorted.
+   For every rider, choose the latest departure at their own station at or before cutoff. Times are
+   minutes after midnight and departures are unsorted.
+   Keep all riders. Leave chosen missing if no departure qualifies.
 
-   Use work.sl_departures and work.sl_riders. Create the following output.
-   work.sl_result   id, chosen
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), chosen (number) */
 
 /* Read first   Paul M. Dorfman (2016)
    Using the SAS Hash Object with Duplicate Key Entries
    PDF page 5   https://support.sas.com/resources/papers/proceedings16/10200-2016.pdf#page=5
+   Look at how the search continues after the first matching key. In this challenge, a match is only
+   a candidate until it meets the time rule.
    How can you tell when you have exhausted all candidates for one key? */
 
 /* Prepared inputs */

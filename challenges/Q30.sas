@@ -1,16 +1,19 @@
 /* Q30   4 kyu   The disappearing parameter
    Nested macro scope
 
-   The outer label is Final. The inner helper must produce Draft without changing the outer label. Keep both result tables.
+   Make publish call preview before writing its own table. For every document, preview must write
+   Draft in work.sl_preview.
+   Keep the outer phase parameter unchanged. Use it for label_text in work.sl_result, where the
+   supplied call defaults to Final.
 
-   Write both macro bodies. Have publish call preview.
-   work.sl_preview   id, label_text
-   work.sl_result   id, label_text
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_preview   id (number), label_text (text)
+   Output work.sl_result   id (number), label_text (text) */
 
 /* Read first   Ian Whitlock (2007)
    Macro Bugs: How to Create, Avoid, and Destroy Them
    PDF page 10   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/238-2007.pdf#page=10
+   Trace the ownership of a macro variable as control moves between routines. A helper can change
+   its caller’s result through an unintended assignment.
    Which macro should own each symbol? */
 
 /* Prepared inputs */

@@ -1,16 +1,18 @@
 /* Q40   4 kyu   Monthly champions
    Advanced capstone
 
-   Generate a leaderboard for each supplied month. Sum points per player then keep every player tied for the highest total.
+   Complete champs for the two supplied months. Within the requested period, sum all rounds for each
+   player.
+   Write every player tied for the largest monthly total to that call’s destination.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_result   player, total
-   work.sl_feb   player, total
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   player (text), total (number)
+   Output work.sl_feb   player (text), total (number) */
 
 /* Read first   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
    The Battle of the Titans: DATA Step versus PROC SQL
    PDF page 10   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=10
+   Find the comparison between each detail value and the maximum for its group. Consider what
+   happens when two rows reach that maximum.
    How many players can tie at the maximum? */
 
 /* Prepared inputs */

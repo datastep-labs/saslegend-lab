@@ -1,11 +1,11 @@
 /* Q71   6 kyu   No gaps on the podium
    Dense ranking
 
-   Within each league rank scores from highest to lowest. Equal scores share a place and there are no gaps
-   between distinct places. Keep missing scores with missing place.
+   Rank scores from highest to lowest within each league. Equal scores share a place and the next
+   distinct score takes the next integer.
+   Keep ids with missing scores and leave their place missing.
 
-   Write work.sl_result with id, place.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), place (number) */
 
 /* Read first   Jonas V. Bilenas (2010)
    Using PROC RANK and PROC UNIVARIATE to Rank or Decile Variables

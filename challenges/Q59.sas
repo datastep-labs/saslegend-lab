@@ -1,15 +1,18 @@
 /* Q59   3 kyu   Time until empty
    Looking ahead across gaps
 
-   For every positive count, find the next strictly later zero at the same station, skipping missing and positive rows.
-   Return days until that zero as wait_days. Keep a missing wait if the station never empties again. Input is unsorted.
+   For each positive bike count, find the next strictly later zero at the same station. The input is
+   unsorted. Skip missing counts and intervening positive readings.
+   Return the original day and the number of calendar days until that zero as wait_days. Keep a
+   missing wait if there is no later zero.
 
-   Write work.sl_result with station, day, wait_days.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   station (text), day (number), wait_days (number) */
 
 /* Read first   Ronald Cody (2010)
    Longitudinal Data Techniques: Looking Across Observations
    PDF page 6   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=6
+   Follow a second reading of the same table as it looks ahead. Here the next useful event may be
+   several observations away.
    Cody reads a future observation. What if the relevant observation is several rows ahead? */
 
 /* Prepared inputs */

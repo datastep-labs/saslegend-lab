@@ -1,15 +1,17 @@
 /* Q05   6 kyu   The last day
    SAS dates and INTNX
 
-   Convert the ISO string booked to a SAS date. Set closes to the last day of the same month. Display it with DATE9.
+   Read booked as an ISO date in YYYY-MM-DD form.
+   Set closes to the last day of that same month. Store a numeric SAS date and display it with
+   DATE9.
 
-   Use work.sl_bookings. Create the following output.
-   work.sl_result   id, closes
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), closes (number) */
 
 /* Read first   Joshua M. Horstman (2018)
    Dating for SAS Programmers
    PDF page 11   https://www.wuss.org/proceedings/2018/wuss2018.080.bt.pdf#page=11
+   Compare counting interval boundaries with finding a particular point inside an interval. Focus on
+   the alignment argument.
    Which interval contains the booking date? */
 
 /* Prepared inputs */
@@ -45,9 +47,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id closes);
   SET work.sl_bookings;
   LENGTH closes 8;
+  CALL MISSING(closes);
   /* Your code here */
 RUN;
 

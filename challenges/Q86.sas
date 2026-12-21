@@ -1,17 +1,19 @@
 /* Q86   7 kyu   Ticket booth · Raw readings
-   Raw readings in ticket booth
+   Row calculation · ticket booth
 
-   Calculate the price of all seats after one voucher per purchase. Never charge less than zero. Return id
-   and the result as value for every record.
+   Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
+   purchase and never charge less than zero.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Michael A. Raithel (2005)
-   The Basics of Using SAS Indexes
-   PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/sugi30/247-30.pdf#page=5
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2018)
+   A Survey of Some of the Most Useful SAS Functions
+   PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   Look at how a function selects an extreme. Which of the two amounts should win when the voucher
+   exceeds the gross charge? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

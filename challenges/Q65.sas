@@ -1,18 +1,18 @@
 /* Q65   4 kyu   The misprinted atlas
    Candidate blocking and edit distance
 
-   Match each search to places in its region only. Compare uppercase names with the default SAS COMPGED
-   distance. Keep all candidates tied for the smallest distance at or below 100. Omit a search when no
-   place qualifies. Return id and place_id.
+   For each search, consider only places in its region. Convert term and town to uppercase before
+   calculating the default SAS COMPGED distance.
+   Keep every candidate tied for the smallest distance, provided that distance is at most 100. Omit
+   searches with no qualifying place.
 
-   Write work.sl_result with id, place_id.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), place_id (number) */
 
 /* Read first   S. Bianca Salas, Alexandra Varga, and Elizabeth Shuster (2018)
    Fun with Address Matching: Use of the COMPGED Function and the SQL Procedure
    PDF page 5   https://support.sas.com/resources/papers/proceedings18/2487-2018.pdf#page=5
-   An approximate match needs a defensible candidate pool. A perfect spelling in the wrong region is still
-   the wrong place.
+   An approximate match needs a defensible candidate pool. A perfect spelling in the wrong region is
+   still the wrong place.
    Which candidate should be excluded before you compare spelling? */
 
 /* Prepared inputs */

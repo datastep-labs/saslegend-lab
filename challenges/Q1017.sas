@@ -1,12 +1,19 @@
 /* Q1017   3 kyu   The last open window
    Parameterized snapshot dates and ties
 
-   For each id choose the most recent day at or before cutoff, breaking ties by greatest revision. If its amount is missing, drop that id entirely. Return the chosen amount. Input order is arbitrary. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   In the snapshot macro, consider only rows from work.sl_input on or before cutoff for each id.
+   Take the latest eligible day and then the highest revision on that day.
+   A missing amount on that winning row withdraws the id. Otherwise return id and the amount as
+   answer. Create separate outputs for both calls.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Bill Parman (2013)
    Report Dates: %Sysfunc vs. Data _Null_
    PDF page 3   https://saslexicon.org/SESUG/2013/CC-05.pdf#page=3
+   Trace a date from macro text to a numeric comparison. Here the cutoff is already a day number, so
+   consider what each macro call contributes to the filter.
    Which boundary should include the cutoff and which revision wins a tie? */
 
 /* Prepared inputs */

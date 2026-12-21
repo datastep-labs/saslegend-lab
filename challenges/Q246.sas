@@ -1,17 +1,18 @@
 /* Q246   7 kyu   Token stacks · Raw readings
-   Raw readings in token stacks
+   Row calculation · token stacks
 
-   Repeat the token the indicated number of times with no separators, then measure its length. Zero copies
-   produce zero. Return id and the result as value for every record.
+   Repeat token the number of times specified by copies. Use no separators. Set value to the total
+   character count. Zero copies give zero characters.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 11   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=11
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2007)
+   An Introduction to SAS Character Functions
+   PDF page 15   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=15
+   Look at how the length functions handle empty text and storage padding. A field’s capacity can
+   exceed the length of its contents.
+   Which length measurement excludes padding and treats an empty result as zero? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

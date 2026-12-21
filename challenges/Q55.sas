@@ -1,11 +1,18 @@
 /* Q55   3 kyu   One second to midnight
    Final tournament
 
-   Keep rounds finished by second 60 inclusive. Add each player's two best scores, counting tied rounds separately. Players need two qualifying rounds. Return every player tied for the highest total, with total and player.
+   Keep rounds completed in 60 seconds or less. A player needs at least two qualifying rounds.
+   Add each player’s two highest qualifying scores. Equal scores from separate rounds both count.
+   Return every player tied for the largest total.
 
-   Use work.sl_finals. Create the following output.
-   work.sl_result   player, total
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   player (text), total (number) */
+
+/* Related reading   Derek Morgan (2024)
+   PROC SORT (then and) NOW
+   PDF page 7   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=7
+   Read what the sort does with repeated keys. Decide whether an equal value means a duplicate
+   submission or another valid observation.
+   How does ranking change when identical scores represent separate rounds? */
 
 /* Prepared inputs */
 DATA work.sl_finals;

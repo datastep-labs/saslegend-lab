@@ -1,19 +1,20 @@
 /* Q356   6 kyu   Parcel batches · Previous record
-   Previous record in parcel batches
+   Previous observations and group boundaries · parcel batches
 
-   Find the minimum number of trucks needed. The last truck may be partially full. Call this result value.
-   Return id and change from the previous value in the same crew, current minus previous. Leave the first
-   change in each crew missing. Use increasing id order within each crew.
+   Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
+   needs a truck. An empty shipment needs none.
+   Read each crew in increasing id order. Return id and change, the current value minus the previous
+   value in that crew.
+   Leave change missing on the first row of each crew.
 
-   Write work.sl_result with id, change.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), change (number) */
 
-/* Related reading   Joshua M. Horstman (2024)
-   Advanced DATA Step Look-Back and Look-Ahead Techniques
-   PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
-   A queue advances only when called. Advance it on every record and ignore the previous crew at the
-   boundary.
-   What must happen to the first change in crew B? */
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
+   Draw the queue before and after each observation. Notice how skipping a function call changes
+   what will be available on the following row.
+   What happens to the queue if you call the look-back function only on selected rows? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

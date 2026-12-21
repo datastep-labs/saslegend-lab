@@ -1,17 +1,18 @@
 /* Q127   7 kyu   Parcel batches · On the line
-   On the line in parcel batches
+   Filtering a calculated value · parcel batches
 
-   Find the minimum number of trucks needed. The last truck may be partially full. Call this result value.
-   Keep only records with value at least 6. Return id and value.
+   Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
+   needs a truck. An empty shipment needs none.
+   Keep each id and value at or above 6. Include the exact cutoff.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Michael A. Raithel (2005)
-   The Basics of Using SAS Indexes
-   PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/sugi30/247-30.pdf#page=5
-   A filter changes which rows survive. Check the exact cutoff separately from the rows above it.
-   Should a row exactly at the cutoff survive? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 11   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=11
+   Follow the expression that evaluates a condition. The result can be stored, counted or used to
+   decide whether to write the row.
+   When does a subsetting condition evaluate a value calculated on the current row? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

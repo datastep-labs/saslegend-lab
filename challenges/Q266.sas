@@ -1,17 +1,18 @@
 /* Q266   6 kyu   Days left · Raw readings
-   Raw readings in days left
+   Row calculation · days left
 
-   Count the days still to come in the same calendar month, excluding the ISO date stamp itself. Return id
-   and the result as value for every record.
+   Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
+   itself.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Joshua M. Horstman (2018)
    Dating for SAS Programmers
    PDF page 11   https://www.wuss.org/proceedings/2018/wuss2018.080.bt.pdf#page=11
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Compare counting interval boundaries with finding a particular point inside an interval. Focus on
+   the alignment argument.
+   What alignment chooses a month’s last day without hard-coding the number of days? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

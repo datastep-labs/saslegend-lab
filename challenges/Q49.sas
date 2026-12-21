@@ -1,15 +1,17 @@
 /* Q49   3 kyu   Live inventory
    Hash aggregation
 
-   The movements arrive out of order. Produce a final balance for every sku. Returns are negative. Keep zero balances.
+   Inventory movements for different SKUs are interleaved. Start each sku at zero and add its signed
+   qty on every occurrence.
+   Return one final balance per sku, including balances that end at zero.
 
-   Use work.sl_moves. Create the following output.
-   work.sl_result   sku, balance
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   sku (text), balance (number) */
 
 /* Read first   Paul M. Dorfman and Don Henderson (2015)
    Data Aggregation Using the SAS Hash Object
    PDF page 4   https://support.sas.com/resources/papers/proceedings15/2000-2015.pdf#page=4
+   Follow a key that returns after several other keys. Each key needs its own accumulated state,
+   even in an interleaved input.
    What state must survive when a key returns after several other keys? */
 
 /* Prepared inputs */

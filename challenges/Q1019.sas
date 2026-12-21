@@ -1,12 +1,19 @@
 /* Q1019   2 kyu   Reserve the remaining seats
    Generated allocation order and row state
 
-   For each venue visit the requested columns in priority order, serving up to the remaining capacity. Treat missing demand as zero. Return the units given to the final priority. The list can contain two or three distinct names. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Complete seats for each priority list. Start each venue with its own capacity. Serve each named
+   group in order, giving at most its demand and the seats left. Missing demand is zero.
+   Return id and only the number of seats given to the final named group as answer. The calls use
+   different lists and output tables.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Joe Matise (2019)
    Writing Code With Your Data: Basics of Data-Driven Programming Techniques
    PDF page 5   https://www.wuss.org/proceedings/2019/wuss2019.113.bt.pdf#page=5
+   Follow the order of text generated from a list. Decide how the position of an item controls the
+   expression built for it.
    What must reset for each row, and what should stay fixed for a whole call? */
 
 /* Prepared inputs */

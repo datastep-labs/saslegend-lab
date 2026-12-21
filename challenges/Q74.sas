@@ -1,17 +1,17 @@
 /* Q74   4 kyu   A sale in two seasons
    Overlapping reporting periods
 
-   Report revenue in three inclusive windows. Early covers days 1 to 3, Late covers days 3 to 5 and All
-   covers days 1 to 5. A sale contributes once to every applicable period.
+   Report three inclusive revenue totals. Early covers days 1 through 3, Late covers 3 through 5,
+   and All covers 1 through 5.
+   Count each sale once in every period it belongs to.
 
-   Write work.sl_result with period, total.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   period (text), total (number) */
 
 /* Read first   John Schmitz (2018)
    Using Multilabel Formats with PROC SUMMARY to Generate Report Data with Overlapping Time Segments
    PDF page 3   https://saslexicon.org/MWSUG/2018/MWSUG-2018-SP-48.pdf#page=3
-   One transaction can belong to multiple reporting periods. The totals answer separate questions and cannot
-   simply be added.
+   One transaction can belong to multiple reporting periods. The totals answer separate questions
+   and cannot simply be added.
    Which periods should receive the sale on day 3? */
 
 /* Prepared inputs */

@@ -1,16 +1,17 @@
 /* Q02   8 kyu   Postcodes in transit
    Character length and conversion
 
-   Write a five-character postcode named zip_text for each numeric code. Keep id and preserve leading zeros.
+   Turn each numeric code into a five-character postcode named zip_text. Pad on the left with zeros
+   and keep the original id.
 
-   Use work.sl_places. Create the following output.
-   work.sl_result   id, zip_text
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), zip_text (text) */
 
-/* Read first   Ron Cody (2007)
+/* Related reading   Ron Cody (2007)
    An Introduction to SAS Character Functions
-   PDF page 1   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=1
-   When is the length of a new character variable determined? */
+   PDF page 6   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=6
+   Watch the conversion from a numeric value into a fixed-width string. This challenge needs the
+   padding to become part of the saved text.
+   Which part of a number’s appearance will survive once you store it as text? */
 
 /* Prepared inputs */
 DATA work.sl_places;
@@ -44,9 +45,10 @@ QUIT;
    as you step to the next row. If you use a procedure, inspect its output in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id zip_text);
   SET work.sl_places;
   LENGTH zip_text $5;
+  CALL MISSING(zip_text);
   /* Your code here */
 RUN;
 

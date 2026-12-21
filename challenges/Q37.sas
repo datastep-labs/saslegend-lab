@@ -1,15 +1,17 @@
 /* Q37   6 kyu   Rotate the timetable
    PROC TRANSPOSE
 
-   Create one row per route with seats in am and pm columns. Preserve missing slots.
+   Reshape the timetable to one row per route. Put the seat count for each slot in the corresponding
+   am or pm column.
+   Leave the other column missing if that trip is absent.
 
-   Use work.sl_trips. Create the following output.
-   work.sl_result   route, am, pm
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   route (text), am (number), pm (number) */
 
 /* Read first   Joshua M. Horstman (2017)
    Five Ways to Flip-Flop Your Data
    PDF page 2   https://www.wuss.org/proceedings/2017/wuss2017.091.dm.pdf#page=2
+   Identify the source variable that supplies column names and the source variable that fills the
+   new cells. A missing combination leaves a gap.
    Which values should become column names? */
 
 /* Prepared inputs */

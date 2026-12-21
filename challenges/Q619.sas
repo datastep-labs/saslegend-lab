@@ -1,19 +1,21 @@
 /* Q619   4 kyu   Tide changes · Against the crowd
-   Against the crowd in tide changes
+   Comparing a row with its peers · tide changes
 
-   Measure the absolute change from before to after. Direction is irrelevant. Call this result value. For
-   each record sum the other values in its crew as others. Set ahead to 1 if this value strictly exceeds
-   the mean of the other three, otherwise 0. Return id, others and ahead.
+   Measure the size of the change from before to after. Store its absolute magnitude as value,
+   regardless of direction.
+   For each id, sum the other three values in its crew as others. Set ahead to 1 if this value is
+   strictly above the mean of those three, otherwise 0.
+   Return id, others and ahead. Exclude only the current row, even if another row has the same
+   value.
 
-   Write work.sl_result with id, others, ahead.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), others (number), ahead (number) */
 
 /* Related reading   Christianna Williams (2016)
    Mastering Data Summarization with PROC SQL
    PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
-   Retain the individual row alongside its group total. Remove the current observation once when forming a
-   peer comparison.
-   Should another record with the same value still contribute? */
+   Watch a group summary appear beside the detail observations. Decide which part of the total
+   belongs to the current observation.
+   How can a query keep a row’s own value available beside its group summary? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,21 +1,24 @@
 /* Q905   3 kyu   Radio bursts · Limited capacity
-   Limited capacity in radio bursts
+   Greedy allocation within groups · radio bursts
 
-   Count non-overlapping occurrences of AB ignoring case. Other letters are noise. Call this result value.
-   Each crew has a budget of twice its target from work.sl_rules. Try records by decreasing value, lower
-   id first on ties. Accept a record if its value fits, subtract its value and continue even after a
-   rejection. Zero fits. Report crew, first_id accepted (missing if none), accepted count and remaining
-   budget as balance. A target is supplied for every crew.
+   Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
+   and B characters in that order.
+   Give each crew a budget of twice its target from work.sl_rules. Try records by decreasing value,
+   lower id first on ties.
+   Accept each record that fits and subtract its value. A zero always fits. After a rejection, keep
+   testing the remaining records.
+   Report crew, the first accepted id as first_id, the number accepted as accepted and the unspent
+   amount as balance. Leave first_id missing if none fit.
 
-   Write work.sl_result with crew, first_id, accepted, balance.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), first_id (number), accepted (number), balance (number) */
 
 /* Related reading   Richard D. Langston (2019)
-   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash Objects
+   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash
+   Objects
    PDF page 5   https://support.sas.com/resources/papers/proceedings19/2975-2019.pdf#page=5
-   A rejection consumes no budget. Perform decisions in priority order, change the remaining balance only on
-   acceptance and continue examining smaller candidates.
-   Can a record still qualify after a more expensive one was rejected? */
+   Trace what changes after each selection. A lookup can depend on decisions already made, so
+   processing order can change the winner.
+   What information must survive one decision so it can affect the next candidate? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

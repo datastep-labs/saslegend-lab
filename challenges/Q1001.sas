@@ -1,14 +1,22 @@
 /* Q1001   8 kyu   Label the loading bays
    Macro keyword parameters and defaults
 
-   Make a sign from the supplied zone, a hyphen and the bay number. Use the default zone when omitted. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %bay_sign(zone=EAST). Row 2 uses %bay_sign(). Row 3 uses %bay_sign(zone=NORTH).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the bay_sign macro body. Generate a statement that assigns answer inside the supplied
+   DATA step.
+   Join the zone, a hyphen and the row’s bay number. If the call omits zone, use the default in the
+   macro header.
+
+   Id 1 uses %bay_sign(zone=EAST)
+   Id 2 uses %bay_sign()
+   Id 3 uses %bay_sign(zone=NORTH)
+
+   Output work.sl_result   id (number), answer (text) */
 
 /* Read first   John Myers (2011)
    Introduction to SAS Macro Language
    PDF page 5   https://saslexicon.org/SESUG/2011/SS09.Myers.pdf#page=5
+   Compare the macro definition with two different calls. Mark which part of the generated text
+   comes from the caller.
    Which argument does the second call leave out? */
 
 /* Prepared inputs */

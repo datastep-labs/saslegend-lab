@@ -1,15 +1,16 @@
 /* Q42   8 kyu   Last stop
    Reverse SCAN
 
-   Extract the leaf of each slash-delimited path. A single filename is already a leaf. Repeated slashes count as one delimiter.
+   Extract the final nonempty component of each slash-separated path into leaf. Treat repeated
+   slashes as one separator. A filename by itself is already a leaf.
 
-   Use work.sl_paths. Create the following output.
-   work.sl_result   id, leaf
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), leaf (text) */
 
 /* Read first   Ron Cody (2007)
    An Introduction to SAS Character Functions
    PDF page 8   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=8
+   Read the word numbers from both ends of a string. Decide exactly which characters can separate
+   two parts.
    How does the direction of a scan change which delimiter matters? */
 
 /* Prepared inputs */
@@ -44,9 +45,10 @@ QUIT;
    as you step to the next row. If you use a procedure, inspect its output in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id leaf);
   SET work.sl_paths;
   LENGTH leaf $42;
+  CALL MISSING(leaf);
   /* Your code here */
 RUN;
 

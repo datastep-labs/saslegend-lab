@@ -1,14 +1,22 @@
 /* Q1006   5 kyu   Keep the ampersand
    Macro quoting with SUPERQ
 
-   Keep the brand exactly as passed, including periods and ampersands. Add a slash and the edition number. Do not define extra macro variables for pieces of the brand. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %brand_tag(brand=%NRSTR(R&D.Co)). Row 2 uses %brand_tag(brand=%NRSTR(A&B.Lab)). Row 3 uses %brand_tag(brand=Studio).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the brand_tag macro body. Preserve the brand exactly as passed, including ampersands and
+   periods.
+   Generate an assignment to answer that adds a slash and the row’s edition. Do not define extra
+   macro variables for pieces of a brand.
+
+   Id 1 uses %brand_tag(brand=%NRSTR(R&D.Co))
+   Id 2 uses %brand_tag(brand=%NRSTR(A&B.Lab))
+   Id 3 uses %brand_tag(brand=Studio)
+
+   Output work.sl_result   id (number), answer (text) */
 
 /* Read first   Michelle Buchecker (2017)
    Protecting Your Programs from Unwanted Text Using Macro Quoting Functions
    PDF page 3   https://support.sas.com/resources/papers/proceedings17/1130-2017.pdf#page=3
+   Watch which characters trigger another scan for macro references. The punctuation in a brand name
+   must survive as literal text.
    When can a symbol inside a label trigger a second lookup? */
 
 /* Prepared inputs */

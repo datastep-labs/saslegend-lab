@@ -1,16 +1,19 @@
 /* Q29   6 kyu   Dispatch by region
    Macro parameters and filtering
 
-   Use one macro for both calls. Copy order ids from the requested region to the specified output.
+   Complete dispatch once for both calls. Copy each matching order’s id and region to the table
+   named by out.
+   Use North and the default destination when no arguments are supplied. The second call requests
+   South.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_north   id, region
-   work.sl_south   id, region
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_north   id (number), region (text)
+   Output work.sl_south   id (number), region (text) */
 
 /* Read first   Kirk Paul Lafler (2024)
    SAS Macro Programming Tips and Techniques
    PDF page 6   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-104.pdf#page=6
+   Look at the discussion of macro parameters. Decide which inputs must vary on each call and which
+   defaults make a common call short.
    What information belongs in the interface of a reusable macro? */
 
 /* Prepared inputs */

@@ -1,17 +1,18 @@
 /* Q146   6 kyu   Loaded pallets · Raw readings
-   Raw readings in loaded pallets
+   Row calculation · loaded pallets
 
-   Compute the percent filled. Round to the nearest whole percent, with halves rounded up. Capacity is
-   positive. Return id and the result as value for every record.
+   Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
+   percent, with exact halves rounded up.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Christianna Williams (2016)
-   Mastering Data Summarization with PROC SQL
-   PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Jonas V. Bilenas (2010)
+   Using PROC RANK and PROC UNIVARIATE to Rank or Decile Variables
+   PDF page 10   https://saslexicon.org/NESUG/2010/sa12.pdf#page=10
+   Look at how rounding can change the number of distinct scores. Decide when to round in a sequence
+   of calculations.
+   How can rounding change whether two measurements tie? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

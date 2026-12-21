@@ -1,20 +1,20 @@
 /* Q476   6 kyu   Token stacks · Previous record
-   Previous record in token stacks
+   Previous observations and group boundaries · token stacks
 
-   Repeat the token the indicated number of times with no separators, then measure its length. Zero copies
-   produce zero. Call this result value. Return id and change from the previous value in the same crew,
-   current minus previous. Leave the first change in each crew missing. Use increasing id order within
-   each crew.
+   Repeat token the number of times specified by copies. Use no separators. Set value to the total
+   character count. Zero copies give zero characters.
+   Read each crew in increasing id order. Return id and change, the current value minus the previous
+   value in that crew.
+   Leave change missing on the first row of each crew.
 
-   Write work.sl_result with id, change.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), change (number) */
 
-/* Related reading   Joshua M. Horstman (2024)
-   Advanced DATA Step Look-Back and Look-Ahead Techniques
-   PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
-   A queue advances only when called. Advance it on every record and ignore the previous crew at the
-   boundary.
-   What must happen to the first change in crew B? */
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
+   Draw the queue before and after each observation. Notice how skipping a function call changes
+   what will be available on the following row.
+   What happens to the queue if you call the look-back function only on selected rows? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

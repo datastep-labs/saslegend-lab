@@ -1,19 +1,18 @@
 /* Q248   7 kyu   Token stacks · Three bands
-   Three bands in token stacks
+   Character length and categories · token stacks
 
-   Repeat the token the indicated number of times with no separators, then measure its length. Zero copies
-   produce zero. Call this result value. Classify each value as LOW below 4, AT for exactly 4, or HIGH
-   above 4. Return id and band.
+   Repeat token the number of times specified by copies. Use no separators. Set value to the total
+   character count. Zero copies give zero characters.
+   Give each id a band of LOW below 4, AT for exactly 4 and HIGH above 4. Keep only id and band.
 
-   Write work.sl_result with id, band.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), band (text) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Partition the range so the three conditions are mutually exclusive. Allocate enough space for the longest
-   label.
-   Which branch handles the exact boundary? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 11   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=11
+   Follow the expression that evaluates a condition. The result can be stored, counted or used to
+   decide whether to write the row.
+   How can a comparison distinguish equality from values on either side of the boundary? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

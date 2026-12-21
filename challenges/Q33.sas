@@ -1,16 +1,18 @@
 /* Q33   6 kyu   Half a point
    Conditional macro logic
 
-   Use the macro switch to keep scores above the decimal pass mark. Include equality only in the inclusive call.
+   Complete rate for the two supplied calls. Keep the id when rating exceeds mark. Include equality
+   only when inclusive is Y.
+   Write each set of ids to its requested output. The pass mark can be fractional.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_result   id
-   work.sl_strict   id
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number)
+   Output work.sl_strict   id (number) */
 
 /* Read first   Kirk Paul Lafler (2024)
    SAS Macro Programming Tips and Techniques
    PDF page 3   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-104.pdf#page=3
+   Inspect the text resolved inside a macro. Distinguish a choice made while generating code from a
+   comparison made for each SAS observation.
    Which parts of the program can be decided before the DATA step runs? */
 
 /* Prepared inputs */

@@ -1,11 +1,18 @@
 /* Q52   7 kyu   One more credit
    Modular arithmetic
 
-   A circular dial has 12 slots numbered 0 through 11. Move from slot by signed steps. Return the landing slot even after multiple backwards turns.
+   A dial has 12 slots numbered 0 through 11. Move from slot by the signed number of steps. Negative
+   steps turn backwards.
+   Return landing after all turns, even when the movement covers multiple revolutions.
 
-   Use work.sl_dial. Create the following output.
-   work.sl_result   id, landing
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), landing (number) */
+
+/* Related reading   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 8   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=8
+   Track a rotating index as it reaches the last position and begins again. The same arithmetic
+   describes complete cycles and remainders.
+   How does a cyclic subscript wrap around, and what changes when the step is negative? */
 
 /* Prepared inputs */
 DATA work.sl_dial;
@@ -42,9 +49,10 @@ QUIT;
    in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id landing);
   SET work.sl_dial;
   LENGTH landing 8;
+  CALL MISSING(landing);
   /* Your code here */
 RUN;
 

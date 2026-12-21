@@ -1,19 +1,20 @@
 /* Q730   3 kyu   Days left · Winner and reserve
-   Winner and reserve in days left
+   Stable tie-breaking and selection · days left
 
-   Count the days still to come in the same calendar month, excluding the ISO date stamp itself. Call this
-   result value. For each crew return the IDs of the two largest values as winner and reserve. Break ties
-   with lower id first. The reserve must be a different record, even when the values tie.
+   Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
+   itself.
+   Select two different records per crew. Order by decreasing value, then smaller id first on ties.
+   Return crew, the first id as winner and the second id as reserve. Tied values can take both
+   places.
 
-   Write work.sl_result with crew, winner, reserve.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), winner (number), reserve (number) */
 
 /* Related reading   Derek Morgan (2024)
    PROC SORT (then and) NOW
-   PDF page 7   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=7
-   Order by both score and identifier before selecting positions. A distinct-value rank could erase an
-   eligible runner-up.
-   If two records tie for first, which one becomes reserve? */
+   PDF page 8   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=8
+   Follow one group through the sort. Try reversing the order of the final key and see which
+   observation would come first.
+   Which sort key decides the order of tied observations? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

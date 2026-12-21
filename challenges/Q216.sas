@@ -1,17 +1,18 @@
 /* Q216   6 kyu   Abandoned bins · Raw readings
-   Raw readings in abandoned bins
+   Row calculation · abandoned bins
 
-   Count comma-separated positions, including empty positions at either end and between adjacent commas. No
-   quotes occur. Return id and the result as value for every record.
+   Set value to the number of comma-separated positions in bins. Empty positions count, including
+   those at the edges. No field is quoted.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Andrew T. Kuligowski (2015)
    Using INFILE and INPUT Statements to Introduce External Data into SAS
    PDF page 11   https://saslexicon.org/PharmaSUG/2015/PharmaSUG-2015-HT07.pdf#page=11
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Count the fields before reading their values. Commas inside quoted text and adjacent delimiters
+   have different jobs.
+   Compare an empty field with a missing delimiter. Which one still occupies a position? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

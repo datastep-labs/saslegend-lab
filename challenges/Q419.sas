@@ -1,19 +1,21 @@
 /* Q419   3 kyu   Echo chamber · Sliding totals
-   Sliding totals in echo chamber
+   Three-row moving windows · echo chamber
 
-   Find the last occurrence of R ignoring case, counting positions from the left. Return zero if absent. Call
-   this result value. Return id and rolling, the sum of this value and at most two immediately preceding
-   values in the crew. Use the rows available at the start. Use increasing id order within each crew.
+   Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
+   zero when absent.
+   Read each crew in increasing id order. Return id and rolling, the sum of the current value and up
+   to two previous values in that crew.
+   Use the available rows at the start. Never borrow a row from the previous crew.
 
-   Write work.sl_result with id, rolling.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), rolling (number) */
 
 /* Related reading   Mark Keintz (2013)
    Arrays Plus Data Step Plus Cramer's Rule = Fast Rolling Regressions
-   PDF page 6   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=6
-   Three retained slots are sufficient. Overwrite the oldest slot and clear the whole buffer at each new
-   group.
-   Which value leaves the window when the fourth row arrives? */
+   PDF page 5   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=5
+   Look at the state carried between rolling calculations. Use a short window here so you can mark
+   exactly which row leaves as a new one enters.
+   Watch what enters and leaves the paper’s moving window. What would change with only three
+   positions? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

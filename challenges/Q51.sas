@@ -1,11 +1,17 @@
 /* Q51   7 kyu   Mirror cabinet
    Character functions
 
-   The arcade mirror reverses the order of the four letters in each key, leaving the two trailing digits untouched. Return the displayed key as reflected.
+   Each entry has four letters followed by two digits. Reverse the letters only. Return the new key
+   as reflected, keeping the digits in their original order.
 
-   Use work.sl_keys. Create the following output.
-   work.sl_result   id, reflected
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), reflected (text) */
+
+/* Read first   Ron Cody (2007)
+   An Introduction to SAS Character Functions
+   PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=5
+   Mark each part of the identifier by its starting position and length. A substring can be
+   transformed separately from the rest of the key.
+   Which positions in the original key belong to the part that must stay unchanged? */
 
 /* Prepared inputs */
 DATA work.sl_keys;
@@ -40,9 +46,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id reflected);
   SET work.sl_keys;
   LENGTH reflected $6;
+  CALL MISSING(reflected);
   /* Your code here */
 RUN;
 

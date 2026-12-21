@@ -1,16 +1,18 @@
 /* Q28   5 kyu   Stuck on repeat
    Macro loops and SCAN
 
-   Read the one-word track names in slot order and write one row per track with position and track. Preserve repeats.
+   Complete the playlist macro. Read the one-word titles in ascending slot order into a
+   space-separated macro variable.
+   Use a macro loop to write one row per position, starting at 1. Keep repeated titles.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_playlist   position, track
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_playlist   position (number), track (text) */
 
 /* Read first   Joshua M. Horstman (2020)
    Using SAS Macro Variable Lists to Create Dynamic Data-Driven Programs
    PDF page 6   https://support.sas.com/resources/papers/proceedings20/4679-2020.pdf#page=6
-   What determines the order of the words in the macro variable? */
+   Look for where the ordering of a generated list is established. Compare the number of source rows
+   with the number of list elements.
+   Which clause controls the order of the names in a generated list? */
 
 /* Prepared inputs */
 DATA work.sl_tracks;

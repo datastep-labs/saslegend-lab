@@ -1,17 +1,18 @@
 /* Q261   6 kyu   Member milestones · Raw readings
-   Raw readings in member milestones
+   Row calculation · member milestones
 
-   Count completed full years as of today_iso. Both dates are ISO strings. Return id and the result as value
-   for every record.
+   Set value to the number of whole membership years completed between the ISO dates joined and
+   today_iso. Count an anniversary on the day it occurs.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Derek Morgan (2015)
    Demystifying Date and Time Intervals
-   PDF page 2   https://support.sas.com/resources/papers/proceedings15/2460-2015.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   PDF page 3   https://support.sas.com/resources/papers/proceedings15/2460-2015.pdf#page=3
+   Compare a calendar boundary with an interval measured from the original start date. Try the day
+   just before an anniversary.
+   Which method measures complete years from the actual joining date? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,17 +1,18 @@
 /* Q73   4 kyu   The invisible shift
    Completing category grids
 
-   Return counts for all combinations of observed ports and shifts D, E and N. Each input record is one
-   departure. Create a row with an actual numeric zero for every unused combination.
+   Count departures for every combination of an observed port and one of the shifts D, E or N. Each
+   input row is one departure.
+   Include combinations with no departures, even if a shift never appears in the input. Store
+   numeric zero for those counts.
 
-   Write work.sl_result with port, shift, departures.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   port (text), shift (text), departures (number) */
 
 /* Read first   Christopher J. Boniface and Janet L. Wysocki (2016)
    You Can Bet On It, The Missing Rows are Preserved with PRELOADFMT and COMPLETETYPES
    PDF page 6   https://support.sas.com/resources/papers/proceedings16/10600-2016.pdf#page=6
-   A category missing from the source can still belong to the reporting universe. A displayed zero must
-   correspond to an actual output row.
+   A category missing from the source can still belong to the reporting universe. A displayed zero
+   must correspond to an actual output row.
    Which shift is absent everywhere, and how many rows must it add? */
 
 /* Prepared inputs */

@@ -1,17 +1,18 @@
 /* Q301   5 kyu   Courier overlap · Raw readings
-   Raw readings in courier overlap
+   Row calculation · courier overlap
 
-   Find the number of whole days shared by closed intervals a1 through a2 and b1 through b2. Endpoints count.
-   Return id and the result as value for every record.
+   Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
+   endpoints count. Disjoint intervals share zero days.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Noory Kim (2019)
    Making the Days Count: Counting Distinct Days in Overlapping or Disjoint Date Intervals
    PDF page 4   https://pharmasug.org/proceedings/2019/BP/PharmaSUG-2019-BP-219.pdf#page=4
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Draw the intervals on a number line before counting. Mark the shared endpoints and decide whether
+   adjacent ranges leave an uncovered day.
+   Draw two of the intervals. Where do they begin to overlap and when does the overlap end? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,22 +1,24 @@
 /* Q1000   1 kyu   Signal quorum · Limited capacity
-   Limited capacity in signal quorum
+   Shared hash and separate budgets · signal quorum
 
-   Count receivers whose reading meets or exceeds the positive limit. Ignore missing readings. Call this
-   result value. Allocate the shared relay to two crews. Each row has a device in work.sl_rules matched by
-   id. Process all rows together by decreasing value, then lower id. Crew A has four credits and B has
-   six. A row costs its value and can take an unused device if the crew can afford it. A rejected row
-   never claims a device. Zero costs are allowed. Return one row per crew with first_id accepted, accepted
-   count and remaining balance. Report missing first_id for a crew with no win.
+   Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
+   limit. Ignore missing readings.
+   Match each id to its device in work.sl_rules. Crew A starts with 4 credits and B with 6. Process
+   all records together by decreasing value, lower id first on ties.
+   Accept a record if its device is still free and the crew can afford its value. Charge only on
+   acceptance. A free record can win. A device can be claimed only once across both crews.
+   For each crew return the first accepted id as first_id, the number accepted as accepted and the
+   credits left as balance. Use missing first_id if none win.
 
-   Write work.sl_result with crew, first_id, accepted, balance.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), first_id (number), accepted (number), balance (number) */
 
 /* Related reading   Richard D. Langston (2019)
-   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash Objects
+   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash
+   Objects
    PDF page 5   https://support.sas.com/resources/papers/proceedings19/2975-2019.pdf#page=5
-   Two decisions share state. Each crew has its own budget but every device can be allocated only once across
-   both crews.
-   If a crew cannot afford a device, may the next crew claim it? */
+   Trace what changes after each selection. A lookup can depend on decisions already made, so
+   processing order can change the winner.
+   What information must survive one decision so it can affect the next candidate? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

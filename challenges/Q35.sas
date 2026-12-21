@@ -1,15 +1,17 @@
 /* Q35   5 kyu   Yesterday at the station
    LAG queues
 
-   Produce delta from the previous observation within each station. The first delta for each station is missing.
+   The readings are ordered by station and tick. For each row, subtract the previous temperature at
+   that station from the current temperature.
+   Return missing delta for the first reading at every station.
 
-   Use work.sl_temps. Create the following output.
-   work.sl_result   station, tick, delta
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   station (text), tick (number), delta (number) */
 
 /* Read first   Joshua M. Horstman (2024)
    Advanced DATA Step Look-Back and Look-Ahead Techniques
    PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
+   Trace a look-back calculation across a group boundary. The first reading of a new group has no
+   predecessor within that group.
    When does the queue receive its next value? */
 
 /* Prepared inputs */
@@ -47,9 +49,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=station tick delta);
   SET work.sl_temps;
   LENGTH delta 8;
+  CALL MISSING(delta);
   /* Your code here */
 RUN;
 

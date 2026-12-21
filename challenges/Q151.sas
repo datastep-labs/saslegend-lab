@@ -1,17 +1,18 @@
 /* Q151   7 kyu   Score recovery · Raw readings
-   Raw readings in score recovery
+   Row calculation · score recovery
 
-   Take the first known score in priority order final, retry, original. A zero is known. Fall back to zero.
-   Return id and the result as value for every record.
+   Set value to the first known score in this order, final, retry, original. A zero is known. Use
+   zero only as the last fallback.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Compare missing numeric and character values. Think about what a recorded zero tells you that an
+   empty cell cannot.
+   How do you tell a real zero from a score you need to skip? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

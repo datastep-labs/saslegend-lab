@@ -1,18 +1,18 @@
 /* Q243   7 kyu   Hidden vowels · Three bands
-   Three bands in hidden vowels
+   Character length and categories · hidden vowels
 
-   Count occurrences of A, E, I, O and U ignoring case. Y is excluded. Call this result value. Classify each
-   value as LOW below 2, AT for exactly 2, or HIGH above 2. Return id and band.
+   Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
+   Y.
+   Give each id a band of LOW below 2, AT for exactly 2 and HIGH above 2. Keep only id and band.
 
-   Write work.sl_result with id, band.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), band (text) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Partition the range so the three conditions are mutually exclusive. Allocate enough space for the longest
-   label.
-   Which branch handles the exact boundary? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 11   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=11
+   Follow the expression that evaluates a condition. The result can be stored, counted or used to
+   decide whether to write the row.
+   How can a comparison distinguish equality from values on either side of the boundary? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

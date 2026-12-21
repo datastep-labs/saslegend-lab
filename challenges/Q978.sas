@@ -1,20 +1,21 @@
 /* Q978   4 kyu   Harvest seasons · Paired rounds
-   Paired rounds in harvest seasons
+   Pairing by position · harvest seasons
 
-   Return the calendar quarter numbered 1 through 4 for each ISO harvest date. Call this result value. Pair
-   the first record of A with the first of B, then the second with the second, and so on. Return round_no
-   from 1, the absolute gap and leader as A, B or TIE. Use increasing id order within each crew. IDs 1 to
-   4 belong to A and 5 to 8 to B.
+   For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
+   and October through December is quarter 4.
+   Number records within each crew by increasing id, starting at 1. Pair the two first records, the
+   two second records and so on.
+   Return round_no, the absolute difference as gap and the crew with the larger value as leader. Use
+   TIE for equal values.
 
-   Write work.sl_result with round_no, gap, leader.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   round_no (number), gap (number), leader (text) */
 
 /* Related reading   Kirk Paul Lafler (2017)
    Advanced Programming Techniques with PROC SQL
    PDF page 15   https://saslexicon.org/SUGI_SGF/2017/0930-2017.pdf#page=15
-   Record positions are the link. Comparing every A with every B creates extra pairs. Here consecutive IDs
-   give a fixed offset.
-   What is the partner of the second A record? */
+   Draw the candidate matches before applying the join condition. Decide whether two rows should
+   meet by position, by key or by a comparison.
+   Which key gives every observation exactly one partner in the other crew? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

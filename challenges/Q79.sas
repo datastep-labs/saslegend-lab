@@ -1,17 +1,18 @@
 /* Q79   3 kyu   Keep the winning packet
    Duplicate detection by record position
 
-   For each sensor and tick retain only the highest revision, breaking ties by earliest physical input row.
-   Return sensor, tick, rev, value and original one-based row number as rid. Preserve the input table.
+   For each sensor and tick, retain the highest revision. If two rows share that revision, take the
+   earliest physical input row.
+   Return the winning fields and the original one-based row number as rid. Preserve the source
+   table.
 
-   Write work.sl_result with sensor, tick, rev, value, rid.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   sensor (text), tick (number), rev (number), value (number), rid (number) */
 
 /* Read first   Paul M. Dorfman (2018)
    Efficient Elimination of Duplicate Data Using the MODIFY Statement
    PDF page 4   https://saslexicon.org/SUGI_SGF/2018/2426-2018.pdf#page=4
-   Deciding which records lose a tie can be separated from moving their full payload. Carry a row identifier
-   through the decision.
+   Deciding which records lose a tie can be separated from moving their full payload. Carry a row
+   identifier through the decision.
    If two packets share the highest revision, which original row survives? */
 
 /* Prepared inputs */

@@ -1,15 +1,16 @@
 /* Q14   7 kyu   The queue report
    PROC FREQ
 
-   Count calls per queue. Include the missing queue as a separate category. Use the COUNT column.
+   Count the calls in each queue. Treat an unassigned queue as a separate category. Return queue and
+   count.
 
-   Use work.sl_calls. Create the following output.
-   work.sl_result   queue, count
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   queue (text), count (number) */
 
 /* Read first   Ian Whitlock (2008)
    The Art of Debugging
    PDF page 2   https://support.sas.com/resources/papers/proceedings/pdfs/sgf2008/165-2008.pdf#page=2
+   Use the paper’s isolation method. Make a tiny table containing a blank and reconcile the counts
+   by hand before trying the full input.
    What can you check independently before trusting the frequency table? */
 
 /* Prepared inputs */

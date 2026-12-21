@@ -1,18 +1,19 @@
 /* Q76   5 kyu   The print queue
    Ordered SQL macro lists
 
-   From the manifest select rows where active is 1. In ascending sequence concatenate the item codes with a
-   single slash between adjacent codes. Return a single character variable queue in one row. Retain
-   repeated codes.
+   Keep manifest rows with active equal to 1. Order them by increasing seq, preserving repeated
+   items.
+   Return one row with a character variable named queue. Separate adjacent item codes with a single
+   slash and leave no slash at either end.
 
-   Write work.sl_result with queue.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   queue (text) */
 
 /* Read first   Ronald J. Fehd (2024)
-   List Processing using SQL Select Into to Replace Call Symputx Creating Indexed Arrays of Macro Variables
+   List Processing using SQL Select Into to Replace Call Symputx Creating Indexed Arrays of Macro
+   Variables
    PDF page 8   https://saslexicon.org/MWSUG/2024/MWSUG-2024-BB-022.pdf#page=8
-   An ordered query can generate the list consumed by the next step. The list order is part of the output
-   contract.
+   An ordered query can generate the list consumed by the next step. The list order is part of the
+   output contract.
    Does the source order tell you which field should be printed first? */
 
 /* Prepared inputs */

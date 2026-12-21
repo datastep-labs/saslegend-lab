@@ -1,14 +1,21 @@
 /* Q1002   7 kyu   Initials on the crate
    Macro text functions and token boundaries
 
-   Take the first two letters of the supplied port, uppercase them and append the crate number with no spaces. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %crate_code(port=Oslo). Row 2 uses %crate_code(port=lima). Row 3 uses %crate_code(port=Kyoto).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the crate_code macro body. Generate an assignment to answer for the current row.
+   Take the first two letters of the supplied port, uppercase them and append the crate number with
+   no spaces.
+
+   Id 1 uses %crate_code(port=Oslo)
+   Id 2 uses %crate_code(port=lima)
+   Id 3 uses %crate_code(port=Kyoto)
+
+   Output work.sl_result   id (number), answer (text) */
 
 /* Read first   Ben Cochran (2013)
    Using SAS Macro Functions to Manipulate Data
    PDF page 3   https://www.wuss.org/proceedings/2013/wuss2013.101.tt.pdf#page=3
+   Follow a string as its case and length change. Determine which operations act on the macro
+   argument before the DATA step begins.
    Which characters come from the macro argument and which come from the row? */
 
 /* Prepared inputs */

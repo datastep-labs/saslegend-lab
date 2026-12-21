@@ -1,17 +1,18 @@
 /* Q191   7 kyu   Printed serials · Raw readings
-   Raw readings in printed serials
+   Row calculation · printed serials
 
-   Count only decimal digits in each serial. Include leading zeroes in the count. Return id and the result as
-   value for every record.
+   Set value to the number of decimal digits in serial. Include leading zeros and ignore all
+   nondigits.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 6   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=6
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Follow the two stages in the weight example. First extract the digits, then decide whether the
+   result should become a number.
+   How can you keep the digit characters without converting the result to a number? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

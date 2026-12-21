@@ -1,17 +1,18 @@
 /* Q236   7 kyu   Padded codes · Raw readings
-   Raw readings in padded codes
+   Row calculation · padded codes
 
-   Count significant digits after removing leading zeroes. An all-zero code has no significant digits. Return
-   id and the result as value for every record.
+   Set value to the number of digits remaining after removing only the leading zeros from code. An
+   all-zero code has length zero.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ron Cody (2007)
-   An Introduction to SAS Character Functions
-   PDF page 1   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=1
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2006)
+   An Introduction to Perl Regular Expressions in SAS 9
+   PDF page 18   https://support.sas.com/resources/papers/proceedings/proceedings/sugi31/110-31.pdf#page=18
+   Look at the difference between finding a pattern and changing the matched text. Decide where a
+   valid substitution is allowed to begin.
+   How could an anchored substitution remove a prefix without changing the rest of the text? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

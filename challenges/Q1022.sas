@@ -1,12 +1,19 @@
 /* Q1022   5 kyu   Choose the ledger rule
    Generating statements with %SYSFUNC and IFC
 
-   Use the positive parameter to generate one conditional SAS statement with IFC. Start with the signed balance. When positive is 1, set negative balances to zero. Otherwise set positive balances to zero. Keep every id. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Complete ledger by using %SYSFUNC with IFC to generate one conditional SAS statement per call.
+   Start answer at the signed balance.
+   With positive equal to 1, replace negative balances with zero. Otherwise replace positive
+   balances with zero. Keep every id in the named output.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Ronald J. Fehd (2009)
    Using Functions SYSFUNC and IFC to Conditionally Execute Statements in Open Code
    PDF page 4   https://saslexicon.org/SUGI_SGF/2009/054-2009.pdf#page=4
+   Read the example as a code generator. Separate the expression that chooses a statement from the
+   statement that will run for each observation.
    Which decision is known before any observations are read? */
 
 /* Prepared inputs */

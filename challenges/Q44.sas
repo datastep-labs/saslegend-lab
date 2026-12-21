@@ -1,15 +1,17 @@
 /* Q44   4 kyu   A dictionary that grows
    CNTLIN formats
 
-   Build a character format from the lookup table. Write the full channel name as channel. A code without a match stays unchanged.
+   Build a character format from the dictionary table. Use it to turn each visit code into a channel
+   name.
+   If a code has no dictionary entry, keep the original code as channel.
 
-   Use work.sl_dictionary and work.sl_visits. Create the following output.
-   work.sl_result   id, channel
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), channel (text) */
 
 /* Read first   Ron Cody (2010)
    Using Advanced Features of User-Defined Formats and Informats
    PDF page 8   https://support.sas.com/resources/papers/proceedings10/022-2010.pdf#page=8
+   Notice how a table can describe a format. Separate the lookup key from the label it supplies and
+   decide what to do with an unfamiliar key.
    Which parts of a mapping belong in data rather than source code? */
 
 /* Prepared inputs */

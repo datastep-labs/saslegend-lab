@@ -1,14 +1,22 @@
 /* Q1004   6 kyu   Last van out
    Macro branching and integer arithmetic
 
-   Add days to the dispatch day. For rush=1 subtract one from the supplied number of days before adding. A rush delivery may leave the same day. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %arrival(days=3). Row 2 uses %arrival(days=3, rush=1). Row 3 uses %arrival(days=1, rush=1).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the arrival macro body. Generate an assignment to answer by adding days to the row’s
+   dispatch day.
+   When rush is 1, reduce the added days by one. Use the default when rush is omitted. Same-day
+   arrival is allowed.
+
+   Id 1 uses %arrival(days=3)
+   Id 2 uses %arrival(days=3, rush=1)
+   Id 3 uses %arrival(days=1, rush=1)
+
+   Output work.sl_result   id (number), answer (number) */
 
 /* Read first   H. Ian Whitlock (2010)
    A Serious Look at Macro Quoting
    PDF page 6   https://support.sas.com/resources/papers/proceedings10/029-2010.pdf#page=6
+   Decide which expressions the macro processor can evaluate immediately. Leave observation-specific
+   calculations for the generated DATA step.
    Which of the two decisions can be made before the data is read? */
 
 /* Prepared inputs */

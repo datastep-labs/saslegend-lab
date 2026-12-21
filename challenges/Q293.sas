@@ -1,18 +1,18 @@
 /* Q293   6 kyu   Year tracker · Three bands
-   Three bands in year tracker
+   Character length and categories · year tracker
 
-   Calculate the ordinal day of the year for each ISO date. January 1 has value 1. Call this result value.
-   Classify each value as LOW below 59, AT for exactly 59, or HIGH above 59. Return id and band.
+   Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
+   Include leap days.
+   Give each id a band of LOW below 59, AT for exactly 59 and HIGH above 59. Keep only id and band.
 
-   Write work.sl_result with id, band.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), band (text) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Partition the range so the three conditions are mutually exclusive. Allocate enough space for the longest
-   label.
-   Which branch handles the exact boundary? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 11   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=11
+   Follow the expression that evaluates a condition. The result can be stored, counted or used to
+   decide whether to write the row.
+   How can a comparison distinguish equality from values on either side of the boundary? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

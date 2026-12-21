@@ -1,17 +1,18 @@
 /* Q147   6 kyu   Loaded pallets · On the line
-   On the line in loaded pallets
+   Filtering a calculated value · loaded pallets
 
-   Compute the percent filled. Round to the nearest whole percent, with halves rounded up. Capacity is
-   positive. Call this result value. Keep only records with value at least 60. Return id and value.
+   Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
+   percent, with exact halves rounded up.
+   Keep each id and value at or above 60. Include the exact cutoff.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Michael A. Raithel (2005)
-   The Basics of Using SAS Indexes
-   PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/sugi30/247-30.pdf#page=5
-   A filter changes which rows survive. Check the exact cutoff separately from the rows above it.
-   Should a row exactly at the cutoff survive? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 11   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=11
+   Follow the expression that evaluates a condition. The result can be stored, counted or used to
+   decide whether to write the row.
+   When does a subsetting condition evaluate a value calculated on the current row? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

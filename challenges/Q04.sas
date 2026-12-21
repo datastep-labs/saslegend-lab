@@ -1,15 +1,16 @@
 /* Q04   8 kyu   Every point counts
    Functions and missing values
 
-   Compute points from three rounds. Ignore missing rounds. If all rounds are missing, report zero.
+   Add the three rounds for each id to get points. Ignore missing rounds. Give zero points when all
+   three rounds are missing.
 
-   Use work.sl_scores. Create the following output.
-   work.sl_result   id, points
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), points (number) */
 
 /* Read first   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
    How should the calculation behave if every round is missing? */
 
 /* Prepared inputs */
@@ -45,9 +46,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id points);
   SET work.sl_scores;
   LENGTH points 8;
+  CALL MISSING(points);
   /* Your code here */
 RUN;
 

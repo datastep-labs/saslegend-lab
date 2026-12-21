@@ -1,16 +1,17 @@
 /* Q24   6 kyu   The returning crowd
    HAVING and DISTINCT
 
-   Keep events with at least two different visitors. Show the distinct visitor count as people.
+   For each event, count different visitors as people. Keep only events with at least two people,
+   even when a visitor scans in repeatedly.
 
-   Use work.sl_entries. Create the following output.
-   work.sl_result   event, people
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   event (text), people (number) */
 
-/* Read first   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
-   The Battle of the Titans: DATA Step versus PROC SQL
-   PDF page 12   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=12
-   What is the difference between filtering scans and filtering events? */
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 18   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=18
+   Compare the number of selected records with the number of different identifiers. Repeated
+   identifiers tell you why the two counts diverge.
+   When a visitor comes back, which count should stay the same? */
 
 /* Prepared inputs */
 DATA work.sl_entries;

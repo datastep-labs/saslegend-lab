@@ -1,18 +1,19 @@
 /* Q342   6 kyu   Judge panel · Running line
-   Running line in judge panel
+   Running totals by group · judge panel
 
-   Use the middle of the three integer scores after ordering them. Retain repeated scores. Call this result
-   value. Return id and the cumulative sum as balance through that record. Start a new total in each crew.
-   Use increasing id order within each crew.
+   Set value to the middle of the three integer scores after sorting them numerically. Repeated
+   scores occupy separate positions.
+   In increasing id order within each crew, add each value to a running balance. Start at zero for
+   each new crew. Return id and balance after every addition.
 
-   Write work.sl_result with id, balance.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), balance (number) */
 
-/* Related reading   Paul M. Dorfman and Lessia S. Shajenko (2012)
-   HOW to DOW
-   PDF page 2   https://support.sas.com/resources/papers/proceedings12/156-2012.pdf#page=2
-   A sum statement carries state. Reset before adding the first observation of each group.
-   Does the first row have a zero balance or its own value? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 7   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=7
+   Watch the same variable at the top and bottom of successive DATA step iterations. Which
+   statements make its previous value survive?
+   When does a sum statement retain its previous value, and when should you reset it? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

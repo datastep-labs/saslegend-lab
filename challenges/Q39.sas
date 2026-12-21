@@ -1,16 +1,18 @@
 /* Q39   6 kyu   Five fastest times
    Ordering and ranking
 
-   Keep the five fastest valid times in seconds. Break ties by smaller runner id. Exclude missing times.
+   Rank runners by the lowest recorded time in seconds. Exclude missing times and break equal times
+   by smaller runner number.
+   Return the first five runners, with place numbered 1 through 5.
 
-   Use work.sl_race. Create the following output.
-   work.sl_result   place, runner, seconds
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   place (number), runner (number), seconds (number) */
 
-/* Read first   Derek Morgan (2024)
+/* Related reading   Derek Morgan (2024)
    PROC SORT (then and) NOW
-   PDF page 7   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=7
-   How does removing a duplicate differ from breaking a tie? */
+   PDF page 8   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=8
+   Follow one group through the sort. Try reversing the order of the final key and see which
+   observation would come first.
+   Which secondary key gives you a deterministic final place? */
 
 /* Prepared inputs */
 DATA work.sl_race;
@@ -50,13 +52,15 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
-  SET work.sl_race;
-  LENGTH place 8;
-  /* Your code here */
-RUN;
+/* Your code here. Order the eligible times, then create work.sl_result. */
 
 /* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (place num, runner num, seconds num);
+  QUIT;
+%END;
+
 /* SASLegend checks */
 /* @assert clean_log */
 /* @assert row_count(work.sl_result, equals=5) */

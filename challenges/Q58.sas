@@ -1,15 +1,18 @@
 /* Q58   4 kyu   The uptime illusion
    Counts and denominators
 
-   Use the station roster. Report messages, known readings and mean bikes per station as sent, known and avg_bikes.
-   Count missing messages as sent if a row exists. A station with no rows has zero counts and a missing mean.
+   Report every station on the roster. Count received rows as sent, including rows with no bike
+   count.
+   Count measured bike values as known and average only those values as avg_bikes. With no
+   measurements, leave the mean missing. With no rows, both counts are zero.
 
-   Write work.sl_result with station, sent, known, avg_bikes.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   station (text), sent (number), known (number), avg_bikes (number) */
 
 /* Read first   Ronald Cody (2010)
    Longitudinal Data Techniques: Looking Across Observations
    PDF page 5   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=5
+   Compare the count of observations with the count of recorded measurements. Work out which
+   denominator belongs in a mean.
    How do the number of observations and the number of measurements differ? */
 
 /* Prepared inputs */

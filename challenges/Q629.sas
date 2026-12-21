@@ -1,19 +1,21 @@
 /* Q629   4 kyu   Battery limits · Against the crowd
-   Against the crowd in battery limits
+   Comparing a row with its peers · battery limits
 
-   Constrain charge to the inclusive interval 0 through 8. Interpret a missing charge as zero. Call this
-   result value. For each record sum the other values in its crew as others. Set ahead to 1 if this value
-   strictly exceeds the mean of the other three, otherwise 0. Return id, others and ahead.
+   Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
+   negative charge with 0 and cap larger readings at 8.
+   For each id, sum the other three values in its crew as others. Set ahead to 1 if this value is
+   strictly above the mean of those three, otherwise 0.
+   Return id, others and ahead. Exclude only the current row, even if another row has the same
+   value.
 
-   Write work.sl_result with id, others, ahead.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), others (number), ahead (number) */
 
 /* Related reading   Christianna Williams (2016)
    Mastering Data Summarization with PROC SQL
    PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
-   Retain the individual row alongside its group total. Remove the current observation once when forming a
-   peer comparison.
-   Should another record with the same value still contribute? */
+   Watch a group summary appear beside the detail observations. Decide which part of the total
+   belongs to the current observation.
+   How can a query keep a row’s own value available beside its group summary? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

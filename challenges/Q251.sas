@@ -1,17 +1,17 @@
 /* Q251   7 kyu   Calendar nights · Raw readings
-   Raw readings in calendar nights
+   Row calculation · calendar nights
 
-   Calculate nights between arrival and departure using ISO dates. A same-day stay has zero nights. Return id
-   and the result as value for every record.
+   Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Derek Morgan (2015)
-   Demystifying Date and Time Intervals
-   PDF page 2   https://support.sas.com/resources/papers/proceedings15/2460-2015.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Joshua M. Horstman (2018)
+   Dating for SAS Programmers
+   PDF page 8   https://www.wuss.org/proceedings/2018/wuss2018.080.bt.pdf#page=8
+   Separate the stored date value from the calendar components you can extract from it. Check a date
+   near the end of a week or month.
+   What does subtracting two SAS date values measure? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

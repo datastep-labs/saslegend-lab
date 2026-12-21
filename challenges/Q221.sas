@@ -1,17 +1,18 @@
 /* Q221   6 kyu   First anomaly · Raw readings
-   Raw readings in first anomaly
+   Row calculation · first anomaly
 
-   Find the first character outside uppercase A through Z and digits. Return its one-based position or zero
-   if none. Return id and the result as value for every record.
+   Set value to the one-based position of the first character in tag that is neither an uppercase
+   English letter nor a digit. Use zero for a valid tag.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2006)
    An Introduction to Perl Regular Expressions in SAS 9
    PDF page 8   https://support.sas.com/resources/papers/proceedings/proceedings/sugi31/110-31.pdf#page=8
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Test a candidate string with one extra character on each side. The position of a match matters
+   when checking an entire field.
+   Which regular expression describes a character outside a permitted set? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

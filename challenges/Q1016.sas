@@ -1,12 +1,19 @@
 /* Q1016   3 kyu   Queue the dispatches
    CALL EXECUTE and the DATA step boundary
 
-   Use CALL EXECUTE to queue one output row per enabled dispatch. Return units times the supplied multiplier plus its route fee. Include enabled zero-unit dispatches. Each invocation must start from a fresh output. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Complete dispatches with CALL EXECUTE. Queue one row for each enabled dispatch, including one
+   with zero units.
+   Calculate answer as units times multiplier plus fee. Write id and answer to a fresh destination
+   on every call.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Dylan L. Holt and Wilhelmina Ross (2016)
    Divide & Conquer: Simple Sub-Data Sets Creation with Call Execute
    PDF page 5   https://saslexicon.org/SESUG/2016/BB-165_Final_PDF.pdf#page=5
+   Trace one input row into a separate piece of generated work. Check which values need to be fixed
+   before the queued code executes.
    When do statements queued by a running DATA step actually execute? */
 
 /* Prepared inputs */

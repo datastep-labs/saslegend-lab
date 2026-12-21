@@ -1,12 +1,19 @@
 /* Q1013   4 kyu   Night shift switch
    Macro switches and parameter validation
 
-   In the default LIVE mode return only enabled rows with a known reading. In AUDIT mode return all rows, replacing missing readings with the supplied substitute. Accept mixed case. Preserve true zeroes. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Write one shift macro that accepts either mode in any letter case. In the default LIVE mode keep
+   only enabled rows with a known reading.
+   In AUDIT mode keep all rows and replace missing readings with substitute. Return id and the
+   resulting reading as answer in each output. Preserve zero.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Ronald J. Fehd (2014)
    Macro Design Ideas: Theory, Template, Practice
    PDF page 9   https://saslexicon.org/WUSS/2014/2014-93_Final_Paper_PDF.pdf#page=9
+   Read the testing discussion and plan separate cases for each branch. Check that running one mode
+   does not change the result of the next mode.
    Which behavior should be safe when a caller leaves off the mode? */
 
 /* Prepared inputs */

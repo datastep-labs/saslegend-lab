@@ -1,17 +1,17 @@
 /* Q271   6 kyu   Watch changes · Raw readings
-   Raw readings in watch changes
+   Row calculation · watch changes
 
-   Return hour of day on a 24-hour clock from the SAS datetime string stamp. Return id and the result as
-   value for every record.
+   Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Derek Morgan (2024)
    The Essentials of SAS Dates and Times
-   PDF page 16   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-143.pdf#page=16
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   PDF page 13   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-143.pdf#page=13
+   Match a date or time component with the kind of SAS value it expects. Check the boundaries of an
+   hour before using the component.
+   Which part of a datetime supplies the hour and which parts can you ignore? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

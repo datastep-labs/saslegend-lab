@@ -1,16 +1,17 @@
 /* Q12   5 kyu   Closing balances
    RETAIN and LAST.
 
-   Keep the final known balance for each wallet. A wallet without readings must have a missing closing value.
+   The rows are ordered by wallet and tick. Report one closing balance per wallet using its last
+   known reading.
+   Leave closing missing for wallets with no known reading. Zero is a known balance.
 
-   Use work.sl_wallets. Create the following output.
-   work.sl_result   wallet, closing
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   wallet (text), closing (number) */
 
-/* Read first   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   How should the next group start when a balance is unknown? */
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 2   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=2
+   Follow one balance across several observations. Mark the first row belonging to the next wallet.
+   What must a retained value forget when the group changes? */
 
 /* Prepared inputs */
 DATA work.sl_wallets;
@@ -45,13 +46,15 @@ QUIT;
    in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
-  SET work.sl_wallets;
-  LENGTH closing 8;
-  /* Your code here */
-RUN;
+/* Your code here. Create work.sl_result. */
 
 /* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (wallet CHAR(64), closing num);
+  QUIT;
+%END;
+
 /* SASLegend checks */
 /* @assert clean_log */
 /* @assert row_count(work.sl_result, equals=3) */

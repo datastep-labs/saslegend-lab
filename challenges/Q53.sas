@@ -1,16 +1,18 @@
 /* Q53   5 kyu   Combo breaker
    State across rows
 
-   Each hit extends a combo. A miss resets it to zero. Return the longest uninterrupted run of hits for each player, including players who never hit. Input is in play order within player.
+   In turn order within each player, a hit of 1 extends a combo and a miss of 0 ends it.
+   Report each player’s longest uninterrupted sequence of hits. Use zero for a player who never
+   hits.
 
-   Use work.sl_combo. Create the following output.
-   work.sl_result   player, longest
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   player (text), longest (number) */
 
-/* Read first   Ian Whitlock (2007)
-   How to Think Through the SAS DATA Step
-   PDF page 17   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=17
-   At what point in an iteration is the group boundary known? */
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
+   Mark the first observation of each group. Then mark the gaps inside a group and decide how much
+   history to keep after each gap.
+   What resets between players and what resets after a missed turn? */
 
 /* Prepared inputs */
 DATA work.sl_combo;
@@ -50,13 +52,15 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
-  SET work.sl_combo;
-  LENGTH longest 8;
-  /* Your code here */
-RUN;
+/* Your code here. Create work.sl_result. */
 
 /* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (player CHAR(64), longest num);
+  QUIT;
+%END;
+
 /* SASLegend checks */
 /* @assert clean_log */
 /* @assert row_count(work.sl_result, equals=3) */

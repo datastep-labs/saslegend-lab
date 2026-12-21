@@ -1,17 +1,18 @@
 /* Q206   7 kyu   Filename tails · Raw readings
-   Raw readings in filename tails
+   Row calculation · filename tails
 
-   Find the length of the last nonempty slash-delimited component. A path with no component has length zero.
-   Return id and the result as value for every record.
+   Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
+   use zero.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2007)
    An Introduction to SAS Character Functions
    PDF page 8   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=8
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Read the word numbers from both ends of a string. Decide exactly which characters can separate
+   two parts.
+   Which end of the string does a negative word number count from? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

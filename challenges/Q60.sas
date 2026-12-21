@@ -1,18 +1,21 @@
 /* Q60   1 kyu   The last bike
    Corrections and uninterrupted runs
 
-   The city awards each station its longest uninterrupted run of days with zero bikes. Inputs are unsorted.
-   For each station and day use the highest rev, even if its reading is missing. A gap, positive value or missing reading
-   breaks a run. Keep the earliest start on a tie. Report every station. For none, return span 0 and missing start_day.
-   Each station, day and revision combination is unique. Return one row per station.
+   For each station and day, keep the highest revision, even if its bike count is missing. The input
+   is unsorted and revision keys are unique.
+   Find the longest stretch of consecutive calendar days with zero bikes. A gap, positive count or
+   missing count ends a stretch. On a tie keep the earliest start.
+   Return one row per station. Use span 0 and missing start_day when there is no qualifying run.
 
-   Write work.sl_result with station, start_day, span.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   station (text), start_day (number), span (number) */
 
 /* Read first   Ronald Cody (2010)
    Longitudinal Data Techniques: Looking Across Observations
    PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
-   What is one observation after corrections? Which boundary resets the current run and which resets the record? */
+   Mark the first observation of each group. Then mark the gaps inside a group and decide how much
+   history to keep after each gap.
+   What is one observation after corrections? Which boundary resets the current run and which resets
+   the record? */
 
 /* Prepared inputs */
 DATA work.sl_updates;

@@ -1,15 +1,16 @@
 /* Q10   6 kyu   Unmatched tickets
    Match merging
 
-   Return only ticket holders with no scan. Each table is sorted by id and contains unique IDs.
+   Return ticket holders whose id never appears in the scan table. Keep their id and seat. Both
+   inputs are sorted by id with one row per id.
 
-   Use work.sl_tickets and work.sl_scans. Create the following output.
-   work.sl_result   id, seat
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), seat (text) */
 
 /* Read first   Arthur L. Carpenter (2015)
    DATA Step Merging Techniques: From Basic to Innovative
    PDF page 2   https://www.wuss.org/proceedings/2015/wuss2015.087.at.pdf#page=2
+   Draw the two input columns side by side for a single key. Decide what to keep when only one table
+   contributes a row.
    Which input defines the ticket population? */
 
 /* Prepared inputs */

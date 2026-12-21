@@ -1,11 +1,17 @@
 /* Q25   7 kyu   Vanished subscribers
    SQL set operators
 
-   Return each id present in April and absent in May exactly once.
+   Find subscribers listed in April who are absent in May. Return each qualifying id once, even if
+   it appeared several times in April.
 
-   Use work.sl_april and work.sl_may. Create the following output.
-   work.sl_result   id
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number) */
+
+/* Related reading   Arthur L. Carpenter (2015)
+   DATA Step Merging Techniques: From Basic to Innovative
+   PDF page 2   https://www.wuss.org/proceedings/2015/wuss2015.087.at.pdf#page=2
+   Draw the two input columns side by side for a single key. Decide what to keep when only one table
+   contributes a row.
+   Think of two membership lists. Which combination of source flags represents a lost subscriber? */
 
 /* Prepared inputs */
 DATA work.sl_april;

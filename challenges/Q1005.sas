@@ -1,14 +1,22 @@
 /* Q1005   5 kyu   Two stops one ticket
    Macro quoting and comma-delimited parameters
 
-   The route argument contains two comma-separated stop codes. Select the requested stop by its one-based slot and append a hyphen and the ticket number. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %stop_tag(route=%STR(BOS,SEA), slot=2). Row 2 uses %stop_tag(route=%STR(LAX,DEN), slot=1). Row 3 uses %stop_tag(route=%STR(ORD,MIA), slot=2).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the stop_tag macro body. The route argument holds two comma-separated stops. Slot 1
+   selects the first stop and slot 2 the second.
+   Generate an assignment to answer that joins the selected stop, a hyphen and the row’s ticket
+   number.
+
+   Id 1 uses %stop_tag(route=%STR(BOS,SEA), slot=2)
+   Id 2 uses %stop_tag(route=%STR(LAX,DEN), slot=1)
+   Id 3 uses %stop_tag(route=%STR(ORD,MIA), slot=2)
+
+   Output work.sl_result   id (number), answer (text) */
 
 /* Read first   Mary F. O. Rosenbloom and Arthur L. Carpenter (2011)
    Macro Quoting to the Rescue: Passing Special Characters
    PDF page 4   https://saslexicon.org/WUSS/2011/2011-00173-coders-Papers_Rosenbloom_M_74973.pdf#page=4
+   Follow a comma in a macro argument through the call. Decide when it is data and when it is
+   allowed to separate arguments.
    Why does each route need to reach the macro as one argument? */
 
 /* Prepared inputs */

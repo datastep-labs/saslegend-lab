@@ -1,17 +1,18 @@
 /* Q286   7 kyu   Harvest seasons · Raw readings
-   Raw readings in harvest seasons
+   Row calculation · harvest seasons
 
-   Return the calendar quarter numbered 1 through 4 for each ISO harvest date. Return id and the result as
-   value for every record.
+   For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
+   and October through December is quarter 4.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Joshua M. Horstman (2018)
-   Dating for SAS Programmers
-   PDF page 11   https://www.wuss.org/proceedings/2018/wuss2018.080.bt.pdf#page=11
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Derek Morgan (2024)
+   The Essentials of SAS Dates and Times
+   PDF page 22   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-143.pdf#page=22
+   Use the interval table to locate the four starting months of the calendar quarters. Check the two
+   dates on either side of a boundary.
+   Which dates mark the beginning of each new calendar quarter? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

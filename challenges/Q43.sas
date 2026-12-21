@@ -1,16 +1,17 @@
 /* Q43   6 kyu   The strict gate
    PRXMATCH
 
-   Keep codes made of exactly two uppercase letters, a hyphen and four digits. Ignore storage padding.
+   Keep only tokens made of two uppercase English letters, one hyphen and four digits, in that
+   order. Ignore storage padding. Reject extra characters at either end.
 
-   Use work.sl_codes. Create the following output.
-   work.sl_result   id, token
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), token (text) */
 
 /* Read first   Ron Cody (2006)
    An Introduction to Perl Regular Expressions in SAS 9
    PDF page 8   https://support.sas.com/resources/papers/proceedings/proceedings/sugi31/110-31.pdf#page=8
-   When is a match inside a longer token insufficient? */
+   Test a candidate string with one extra character on each side. The position of a match matters
+   when checking an entire field.
+   How could a partial match pass a rule intended for a whole string? */
 
 /* Prepared inputs */
 DATA work.sl_codes;

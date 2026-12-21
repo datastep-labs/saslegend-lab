@@ -1,12 +1,20 @@
 /* Q1025   3 kyu   Read the tariff book
    %SYSFUNC cursor loop with FETCH and GETVAR
 
-   Scan work.sl_input in its original order with a macro loop. Find the last known tariff for the requested zone, ignoring later missing tariffs. Apply that one rate to every row regardless of zone. Return units times the rate. Read the zone and tariff through the open dataset handle and close it before the output step. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   In tariff, open work.sl_input and use a macro loop to read zone and rate in the original order.
+   Remember the last known rate for the requested zone. Ignore later missing rates.
+   Close the handle before writing the output. Multiply every row’s units by the one selected rate,
+   regardless of that row’s own zone. Return id and answer for both calls.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Amarnath Vijayarangan (2016)
-   Virtual Accessing of a SAS Data Set Using OPEN, FETCH, and CLOSE Functions with %SYSFUNC and %DO Loops
+   Virtual Accessing of a SAS Data Set Using OPEN, FETCH, and CLOSE Functions with %SYSFUNC and %DO
+   Loops
    PDF page 2   https://support.sas.com/resources/papers/proceedings16/8140-2016.pdf#page=2
+   Follow the data set handle while the macro reads rows. Track the last useful value separately
+   from the current row, then check when the handle is closed.
    What tells the macro that the cursor has reached the end of the dataset? */
 
 /* Prepared inputs */

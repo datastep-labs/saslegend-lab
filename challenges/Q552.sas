@@ -1,19 +1,19 @@
 /* Q552   5 kyu   Rain gauges · Count once
-   Count once in rain gauges
+   Distinct values and duplicates · rain gauges
 
-   Add the three rain measurements. Treat each missing reading as zero, even if all three are missing. Call
-   this result value. Report each crew and its number of distinct values as kinds. Also return extras, the
-   number of rows left after subtracting one for each distinct value. Count zero as a value.
+   Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
+   zero, even when all three are absent.
+   For each crew, count distinct values as kinds. Set extras to the number of observations left
+   after keeping one of each value. Include zero as a value.
 
-   Write work.sl_result with crew, kinds, extras.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), kinds (number), extras (number) */
 
-/* Related reading   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
-   The Battle of the Titans: DATA Step versus PROC SQL
-   PDF page 12   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=12
-   Counting all rows and counting distinct values answer different questions. Their difference measures
-   excess observations.
-   How many extra observations does a value occurring three times contribute? */
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 18   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=18
+   Compare the number of selected records with the number of different identifiers. Repeated
+   identifiers tell you why the two counts diverge.
+   How can a count of rows and a count of distinct values disagree? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,15 +1,17 @@
 /* Q07   7 kyu   Weekend orders
    Stacking tables with SET
 
-   Combine the two days. Keep every transaction, even if its order_id repeats. Add day as Sat or Sun.
+   Stack Saturday and Sunday orders. Keep every transaction, even if an order_id appears on both
+   days.
+   Set day to Sat or Sun according to the source table.
 
-   Use work.sl_sat and work.sl_sun. Create the following output.
-   work.sl_result   day, order_id, qty
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   day (text), order_id (number), qty (number) */
 
 /* Read first   Ian Whitlock (2007)
    How to Think Through the SAS DATA Step
    PDF page 13   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=13
+   Sketch the program data vector as the next observation arrives. Track which fields come from each
+   input table.
    Which variables are refreshed when SET changes sources? */
 
 /* Prepared inputs */

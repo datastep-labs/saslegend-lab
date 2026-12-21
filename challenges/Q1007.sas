@@ -1,14 +1,22 @@
 /* Q1007   4 kyu   A code called OR
    Macro lists and quoted tokens
 
-   Select the requested token in a comma-separated list. OR is a literal station code. For OR return the negative of the load. For all other codes keep the load unchanged. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %station(codes=%STR(AZ,OR,NY), slot=2). Row 2 uses %station(codes=%STR(OR,TX), slot=2). Row 3 uses %station(codes=%STR(OR,NY), slot=1).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the station macro body. Select the one-based slot from the supplied comma-separated
+   codes. Treat OR as a literal station code.
+   Generate an assignment to answer that negates load only for OR. For every other station leave
+   load unchanged.
+
+   Id 1 uses %station(codes=%STR(AZ,OR,NY), slot=2)
+   Id 2 uses %station(codes=%STR(OR,TX), slot=2)
+   Id 3 uses %station(codes=%STR(OR,NY), slot=1)
+
+   Output work.sl_result   id (number), answer (number) */
 
 /* Read first   Arthur Li (2018)
    How Best to Use Macro Quoting Functions?
    PDF page 9   https://www.wuss.org/proceedings/2018/wuss2018.048.bb.pdf#page=9
+   Follow the protected text until the point where it is interpreted again. A station name can have
+   the same spelling as an operator.
    When might a two-letter code be interpreted as a logical operator? */
 
 /* Prepared inputs */

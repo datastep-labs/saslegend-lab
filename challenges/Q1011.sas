@@ -1,12 +1,19 @@
 /* Q1011   5 kyu   Partial pallets
    Decimal arithmetic with SYSEVALF
 
-   Divide the supplied volume by capacity and round up to a whole pallet count. For each depot return its fee multiplied by that count. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Write one pallets macro for both calls. Divide volume by capacity and round up to a whole pallet
+   count. Partial pallets cost as much as full ones.
+   For each depot, multiply its fee by that count. Save id and numeric answer in the table named by
+   out.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Arthur Li (2019)
    Creating In-line Style Macro Functions
    PDF page 2   https://pharmasug.org/proceedings/2019/AP/PharmaSUG-2019-AP-191.pdf#page=2
+   Compare a macro that saves a result with one that supplies a value inside an expression. Identify
+   the smallest piece of code the caller needs.
    When should the rounding happen if every pallet has a fixed handling fee? */
 
 /* Prepared inputs */

@@ -1,20 +1,21 @@
 /* Q953   3 kyu   Member milestones · Paired rounds
-   Paired rounds in member milestones
+   Pairing by position · member milestones
 
-   Count completed full years as of today_iso. Both dates are ISO strings. Call this result value. Pair the
-   first record of A with the first of B, then the second with the second, and so on. Return round_no from
-   1, the absolute gap and leader as A, B or TIE. Use increasing id order within each crew. IDs 1 to 4
-   belong to A and 5 to 8 to B.
+   Set value to the number of whole membership years completed between the ISO dates joined and
+   today_iso. Count an anniversary on the day it occurs.
+   Number records within each crew by increasing id, starting at 1. Pair the two first records, the
+   two second records and so on.
+   Return round_no, the absolute difference as gap and the crew with the larger value as leader. Use
+   TIE for equal values.
 
-   Write work.sl_result with round_no, gap, leader.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   round_no (number), gap (number), leader (text) */
 
 /* Related reading   Kirk Paul Lafler (2017)
    Advanced Programming Techniques with PROC SQL
    PDF page 15   https://saslexicon.org/SUGI_SGF/2017/0930-2017.pdf#page=15
-   Record positions are the link. Comparing every A with every B creates extra pairs. Here consecutive IDs
-   give a fixed offset.
-   What is the partner of the second A record? */
+   Draw the candidate matches before applying the join condition. Decide whether two rows should
+   meet by position, by key or by a comparison.
+   Which key gives every observation exactly one partner in the other crew? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

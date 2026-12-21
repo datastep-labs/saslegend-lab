@@ -1,18 +1,20 @@
 /* Q179   6 kyu   Crate tariffs · Above the floor
-   Above the floor in crate tariffs
+   Expanding one observation into many · crate tariffs
 
-   The first five kilos cost one credit each. Each additional kilo costs three credits. Compute the total.
-   Call this result value. For each record emit one row per complete block of 14 units in value. Number
-   blocks from 1 within each id. Omit records with no complete block.
+   Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
+   kilogram above five costs three credits.
+   Split each value into complete blocks of 14. Write one row per full block with id and block
+   numbered from 1 within that id.
+   Ignore any remainder. Write nothing when the record cannot fill one block.
 
-   Write work.sl_result with id, block.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), block (number) */
 
 /* Related reading   Arthur L. Carpenter (2012)
    Innovative Techniques: Doing More with Loops and Arrays
    PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
-   An explicit OUTPUT inside a loop can yield zero, one or several records from a single input.
-   How many complete blocks fit when there is a remainder? */
+   Watch a single observation expand into several output rows. Pay attention to which values change
+   on successive loop iterations.
+   Where inside a loop would you write one observation per completed unit? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

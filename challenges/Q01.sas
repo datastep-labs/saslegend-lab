@@ -1,15 +1,16 @@
 /* Q01   8 kyu   The phantom discount
    Filtering and missing values
 
-   Keep only known prices below 20. A free item counts. Keep sku and price.
+   Keep items with a known price below 20. Include free items. Exclude unknown prices and prices of
+   exactly 20.
 
-   Use work.sl_prices. Create the following output.
-   work.sl_result   sku, price
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   sku (text), price (number) */
 
 /* Read first   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
+   Compare missing numeric and character values. Think about what a recorded zero tells you that an
+   empty cell cannot.
    Which item has an unknown price and which one is free? */
 
 /* Prepared inputs */

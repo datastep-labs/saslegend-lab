@@ -1,17 +1,18 @@
 /* Q101   7 kyu   Empty berths · Raw readings
-   Raw readings in empty berths
+   Row calculation · empty berths
 
-   Count vacant bays. A dot denotes vacancy and zero denotes a parked vehicle. Return id and the result as
-   value for every record.
+   Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
+   means occupied.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ronald Cody (2010)
-   Longitudinal Data Techniques: Looking Across Observations
-   PDF page 5   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=5
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2018)
+   A Survey of Some of the Most Useful SAS Functions
+   PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   Which count increases when an observation has a gap? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

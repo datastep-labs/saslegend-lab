@@ -1,11 +1,11 @@
 /* Q66   6 kyu   The returning color
    Consecutive groups with NOTSORTED
 
-   The belt records paint colors in arrival order. Return each uninterrupted run with its starting sequence
-   number as start_seq, its color and its length as cans. A later return to a color starts another run.
+   Read paint cans in arrival order. Return each uninterrupted run with its starting seq as
+   start_seq, its color and the number of cans.
+   When a color returns after a different color, start a new run.
 
-   Write work.sl_result with start_seq, color, cans.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   start_seq (number), color (text), cans (number) */
 
 /* Read first   Karuna Samudral and Gregory M. Giddings (2006)
    By's Notsorted Option

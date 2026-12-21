@@ -1,17 +1,16 @@
 /* Q77   4 kyu   Rules on demand
    Data-driven execution
 
-   For each configured threshold return its rule code and how many measured loads are at least that large.
-   Skip missing loads. Two rules can use the same threshold. Keep rules with zero hits.
+   For each rule, count measured loads at or above its cutoff as hits. Ignore missing loads.
+   Keep every rule code, even when two rules share a cutoff or no load qualifies.
 
-   Write work.sl_result with rule, hits.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   rule (text), hits (number) */
 
 /* Read first   Arthur Li (2018)
    Simplifying Your %DO Loop with CALL EXECUTE
    PDF page 2   https://saslexicon.org/PharmaSUG_CN/2018/Pharmasug-China-2018-AD40.pdf#page=2
-   A control table can specify the work that follows a DATA step. Generated statements execute after the step
-   finishes.
+   A control table can specify the work that follows a DATA step. Generated statements execute after
+   the step finishes.
    What happens to a rule for which no observations qualify? */
 
 /* Prepared inputs */

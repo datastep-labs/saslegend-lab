@@ -1,19 +1,21 @@
 /* Q494   3 kyu   Member milestones · Sliding totals
-   Sliding totals in member milestones
+   Three-row moving windows · member milestones
 
-   Count completed full years as of today_iso. Both dates are ISO strings. Call this result value. Return id
-   and rolling, the sum of this value and at most two immediately preceding values in the crew. Use the
-   rows available at the start. Use increasing id order within each crew.
+   Set value to the number of whole membership years completed between the ISO dates joined and
+   today_iso. Count an anniversary on the day it occurs.
+   Read each crew in increasing id order. Return id and rolling, the sum of the current value and up
+   to two previous values in that crew.
+   Use the available rows at the start. Never borrow a row from the previous crew.
 
-   Write work.sl_result with id, rolling.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), rolling (number) */
 
 /* Related reading   Mark Keintz (2013)
    Arrays Plus Data Step Plus Cramer's Rule = Fast Rolling Regressions
-   PDF page 6   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=6
-   Three retained slots are sufficient. Overwrite the oldest slot and clear the whole buffer at each new
-   group.
-   Which value leaves the window when the fourth row arrives? */
+   PDF page 5   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=5
+   Look at the state carried between rolling calculations. Use a short window here so you can mark
+   exactly which row leaves as a new one enters.
+   Watch what enters and leaves the paper’s moving window. What would change with only three
+   positions? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

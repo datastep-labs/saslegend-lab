@@ -1,17 +1,18 @@
 /* Q166   7 kyu   Battery limits · Raw readings
-   Raw readings in battery limits
+   Row calculation · battery limits
 
-   Constrain charge to the inclusive interval 0 through 8. Interpret a missing charge as zero. Return id and
-   the result as value for every record.
+   Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
+   negative charge with 0 and cap larger readings at 8.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   How can one extreme enforce a minimum and the other a maximum? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

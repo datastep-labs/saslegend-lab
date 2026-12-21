@@ -1,15 +1,17 @@
 /* Q19   7 kyu   Dispatch list
    Subsetting and PROC PRINT
 
-   Keep urgent unshipped parcels only. Create the result table and print id and city with column labels and no row numbers.
+   Keep parcels where urgent is 1 and state is anything except Sent. Save id and city.
+   Print those columns with the labels Parcel and Destination and no observation numbers. Check the
+   printed layout in SAS Output.
 
-   Use work.sl_shipments. Create the following output.
-   work.sl_result   id, city
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), city (text) */
 
 /* Read first   Michael A. Raithel (2005)
    The Basics of Using SAS Indexes
    PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/sugi30/247-30.pdf#page=5
+   Separate the condition that selects a row from the way SAS locates it. The same condition must
+   work even without an index.
    Which observations qualify, independent of how SAS finds them? */
 
 /* Prepared inputs */
@@ -43,7 +45,7 @@ QUIT;
    in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id city);
   SET work.sl_shipments;
   /* Your code here */
 RUN;

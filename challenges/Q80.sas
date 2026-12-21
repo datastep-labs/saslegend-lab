@@ -1,19 +1,20 @@
 /* Q80   2 kyu   One seat per night
    Stateful allocation across competing groups
 
-   Allocate one volunteer to each event. Process nights and then event IDs in ascending order. Within an
-   event try lowest preference number first, then alphabetically. A volunteer can serve only once per
-   night. If all are taken keep the event with chosen equal to NONE. Eligibility resets each night. Every
-   event has at least one candidate.
+   Process nights in ascending order, then events in ascending order within each night. Each event
+   has at least one candidate.
+   Try the lowest preference number first, breaking ties alphabetically. Choose the first person who
+   has not served that night. Use NONE if everyone is taken.
+   Return one row per night and event. Everyone becomes eligible again on a new night.
 
-   Write work.sl_result with night, event, chosen.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   night (number), event (number), chosen (text) */
 
 /* Read first   Richard D. Langston (2019)
-   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash Objects
+   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash
+   Objects
    PDF page 5   https://support.sas.com/resources/papers/proceedings19/2975-2019.pdf#page=5
-   When groups share candidates, the decision in one group changes eligibility in the next. The order of
-   processing becomes a business rule.
+   When groups share candidates, the decision in one group changes eligibility in the next. The
+   order of processing becomes a business rule.
    If a first choice is taken, which of the remaining candidates is still free tonight? */
 
 /* Prepared inputs */

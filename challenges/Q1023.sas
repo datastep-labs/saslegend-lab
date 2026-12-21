@@ -1,12 +1,19 @@
 /* Q1023   4 kyu   Count from the right
    %SYSFUNC with ATTRN and VARNAME
 
-   Pick the numeric column at the requested position counting from the right, with back=1 meaning the last column. Return its value for every id. Use the descriptor so the code still works when columns move. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Complete from_right by inspecting the table descriptor. Count physical columns from the right,
+   with back equal to 1 selecting the last column.
+   For every id, copy the selected numeric column into answer. Resolve the name at run time for each
+   call and write to its requested output.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Derek Morgan (2003)
    %Fun &With %SYSFUNC
    PDF page 2   https://support.sas.com/resources/papers/proceedings/proceedings/sugi28/107-28.pdf#page=2
+   Treat the fields as an ordered list. Relate a position counted from the right to its position in
+   the physical table.
    If another reading is added at the end, which position should the macro look up? */
 
 /* Prepared inputs */

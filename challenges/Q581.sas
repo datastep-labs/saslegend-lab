@@ -1,18 +1,19 @@
 /* Q581   6 kyu   Dispatch delays · Spread report
-   Spread report in dispatch delays
+   Group extremes · dispatch delays
 
-   Use the second smallest observed delay, counting repeated delays separately. Call this result value. For
-   each crew report crew, smallest, largest and spread. Spread is the difference between that crew’s
-   largest and smallest value.
+   Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
+   separately.
+   Produce one row per crew with its smallest and largest values. Set spread to the largest minus
+   the smallest.
 
-   Write work.sl_result with crew, smallest, largest, spread.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), smallest (number), largest (number), spread (number) */
 
 /* Related reading   Christianna Williams (2016)
    Mastering Data Summarization with PROC SQL
-   PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
-   When every selected column is grouped or summarized, the output has one row per group.
-   How does the number of input rows relate to the number of output groups? */
+   PDF page 2   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=2
+   Match each requested statistic to the set of numbers it summarizes. Here the summary might
+   concern a row of scores or a whole crew.
+   Which summaries identify the endpoints of a group’s range? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

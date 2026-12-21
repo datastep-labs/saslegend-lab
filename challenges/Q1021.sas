@@ -1,12 +1,19 @@
 /* Q1021   6 kyu   The formatted ceiling
    %SYSFUNC and INPUTN
 
-   Read the limit parameter with the supplied numeric informat. Cap each known shipment at that number and use zero for an unknown shipment. Preserve smaller quantities. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Complete ceiling by reading the limit argument with its supplied numeric informat. The first call
+   uses the default informat.
+   For each id, cap known units at the converted limit and use zero for an unknown shipment. Write
+   the result as answer to each call’s out table.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Chris Yindra (1998)
    %SYSFUNC - The Brave New Macro World
    PDF page 2   https://support.sas.com/resources/papers/proceedings/proceedings/sugi23/Advtutor/p44.pdf#page=2
+   Identify where text crosses between the macro language and a SAS function. A comma in a formatted
+   number must survive that crossing.
    What does the macro processor see before the formatted limit becomes a number? */
 
 /* Prepared inputs */

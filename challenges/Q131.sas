@@ -1,17 +1,18 @@
 /* Q131   7 kyu   Bakery trays · Raw readings
-   Raw readings in bakery trays
+   Row calculation · bakery trays
 
-   Count fully filled trays only. Discard any final partial tray. Return id and the result as value for every
-   record.
+   Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
+   final partial tray.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Arthur L. Carpenter (2012)
    Innovative Techniques: Doing More with Loops and Arrays
-   PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   PDF page 9   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=9
+   Look at how a fractional requirement becomes a whole observation count. Decide whether the
+   partial unit must be kept or discarded here.
+   The paper rounds up to choose a whole count. What changes if a partial group cannot count? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,17 +1,18 @@
 /* Q96   7 kyu   Radio towers · Raw readings
-   Raw readings in radio towers
+   Row calculation · radio towers
 
-   Count how many of the four receivers reported a numeric signal, including zero. Return id and the result
-   as value for every record.
+   Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
+   and a dot means no report.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ronald Cody (2010)
-   Longitudinal Data Techniques: Looking Across Observations
-   PDF page 5   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=5
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2018)
+   A Survey of Some of the Most Useful SAS Functions
+   PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   How can you count observed numbers independently of their size? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,17 +1,18 @@
 /* Q121   6 kyu   Dispatch delays · Raw readings
-   Raw readings in dispatch delays
+   Row calculation · dispatch delays
 
-   Use the second smallest observed delay, counting repeated delays separately. Return id and the result as
-   value for every record.
+   Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
+   separately.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Jonas V. Bilenas (2010)
-   Using PROC RANK and PROC UNIVARIATE to Rank or Decile Variables
-   PDF page 3   https://saslexicon.org/NESUG/2010/sa12.pdf#page=3
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2018)
+   A Survey of Some of the Most Useful SAS Functions
+   PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   Which positional statistic allows multiple entries at the same value? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,18 +1,20 @@
 /* Q936   5 kyu   Token stacks · Local targets
-   Local targets in token stacks
+   Many-to-one merge · token stacks
 
-   Repeat the token the indicated number of times with no separators, then measure its length. Zero copies
-   produce zero. Call this result value. Match each record to its own crew in work.sl_rules. Return id and
-   shortfall, the extra amount needed to reach target. Use zero for records already at or above target.
+   Repeat token the number of times specified by copies. Use no separators. Set value to the total
+   character count. Zero copies give zero characters.
+   Find the target for each row’s crew in work.sl_rules. Set shortfall to the extra amount needed to
+   reach that target.
+   Use zero if the target is already reached. Return id and shortfall for every record.
 
-   Write work.sl_result with id, shortfall.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), shortfall (number) */
 
 /* Related reading   Arthur L. Carpenter (2015)
    DATA Step Merging Techniques: From Basic to Innovative
    PDF page 2   https://www.wuss.org/proceedings/2015/wuss2015.087.at.pdf#page=2
-   A sorted many-to-one merge carries a single rule through every detail row with the same key.
-   Should excess above a target produce a negative shortfall? */
+   Draw the two input columns side by side for a single key. Decide what to keep when only one table
+   contributes a row.
+   How many detail records can use the same matching rule? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

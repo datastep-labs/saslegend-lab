@@ -1,15 +1,16 @@
 /* Q18   5 kyu   The empty shelf
    PROC SUMMARY and merging
 
-   Compute total sold per catalog sku. Report zero for unsold items and ignore transactions outside the catalog.
+   Report total units sold for every sku in the catalog. Sum all matching transactions, show zero
+   for an unsold item and ignore sales outside the catalog.
 
-   Use work.sl_catalog and work.sl_transactions. Create the following output.
-   work.sl_result   sku, units
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   sku (text), units (number) */
 
 /* Read first   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
    The Battle of the Titans: DATA Step versus PROC SQL
    PDF page 17   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=17
+   Look at the records that remain when the right side has no match. The choice of left table
+   defines the population you report.
    What happens when a catalog row has no matching sale? */
 
 /* Prepared inputs */

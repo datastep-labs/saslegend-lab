@@ -1,15 +1,16 @@
 /* Q48   4 kyu   One lap per crew
    DOW loop
 
-   The data are sorted by crew. Read a complete crew per outer DATA step iteration. Return laps and total elapsed seconds.
+   The input is sorted by crew. Read a whole crew in each outer DATA step iteration.
+   Return one row per crew with its lap count in laps and total seconds in elapsed.
 
-   Use work.sl_laps. Create the following output.
-   work.sl_result   crew, laps, elapsed
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), laps (number), elapsed (number) */
 
 /* Read first   Paul M. Dorfman and Lessia S. Shajenko (2012)
    HOW to DOW
    PDF page 2   https://support.sas.com/resources/papers/proceedings12/156-2012.pdf#page=2
+   Compare one trip through the outer DATA step with one trip through its inner loop. Identify the
+   event that completes a group.
    Where does one group end and the next begin? */
 
 /* Prepared inputs */
@@ -46,13 +47,15 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
-  SET work.sl_laps;
-  LENGTH elapsed laps 8;
-  /* Your code here */
-RUN;
+/* Your code here. Read a whole crew per iteration. Create work.sl_result. */
 
 /* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (crew CHAR(64), laps num, elapsed num);
+  QUIT;
+%END;
+
 /* SASLegend checks */
 /* @assert clean_log */
 /* @assert row_count(work.sl_result, equals=3) */

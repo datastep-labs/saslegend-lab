@@ -1,13 +1,23 @@
 /* Q1020   1 kyu   The station reliability audit
    Longitudinal macro capstone with revisions and gaps
 
-   For each station and day keep only the highest revision. For the selected metric return each station’s longest run of consecutive calendar days meeting or exceeding the threshold. A gap, missing reading or low value ends a run. Keep stations with no qualifying days at zero. Both calls must use the same macro. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Write one audit macro for both metrics. For each station id and day, use only the highest rev,
+   including revisions with a missing reading.
+   Find the longest run of consecutive calendar days on which the selected metric meets or exceeds
+   threshold. A gap, missing reading or low value ends the run.
+   Return each station’s best length as answer in the named table. Keep stations with no qualifying
+   days at zero.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Ronald J. Fehd (2014)
    Macro Design Ideas: Theory, Template, Practice
    PDF page 9   https://saslexicon.org/WUSS/2014/2014-93_Final_Paper_PDF.pdf#page=9
-   Which intermediate dataset would you inspect to distinguish revision handling from a broken streak? */
+   Read the testing discussion and plan separate cases for each branch. Check that running one mode
+   does not change the result of the next mode.
+   Which intermediate dataset would you inspect to distinguish revision handling from a broken
+   streak? */
 
 /* Prepared inputs */
 DATA work.sl_input;

@@ -1,14 +1,22 @@
 /* Q1008   4 kyu   Month end on demand
    Macro dates with SYSFUNC and INTNX
 
-   Move the supplied DATE9 anchor by the requested number of calendar months. Return the last day of the destination month as uppercase DATE9 text, then a slash and the batch number. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %close_label(anchor=15JAN2024, shift=1). Row 2 uses %close_label(anchor=01MAR2023, shift=-1). Row 3 uses %close_label(anchor=21DEC2024, shift=1).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the close_label macro body. Move the supplied DATE9 anchor by shift calendar months,
+   then find the last day of the destination month.
+   Generate an assignment to answer containing uppercase DATE9 text, a slash and the row’s batch
+   number.
+
+   Id 1 uses %close_label(anchor=15JAN2024, shift=1)
+   Id 2 uses %close_label(anchor=01MAR2023, shift=-1)
+   Id 3 uses %close_label(anchor=21DEC2024, shift=1)
+
+   Output work.sl_result   id (number), answer (text) */
 
 /* Read first   Bill Parman (2013)
    Report Dates: %Sysfunc vs. Data _Null_
    PDF page 3   https://saslexicon.org/SESUG/2013/CC-05.pdf#page=3
+   Compare a formatted calendar label with the numeric date used for arithmetic. Decide in which
+   order to convert, shift and format.
    What happens when the same month offset crosses a leap day? */
 
 /* Prepared inputs */

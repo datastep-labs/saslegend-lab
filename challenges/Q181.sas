@@ -1,17 +1,18 @@
 /* Q181   7 kyu   Laser gates · Raw readings
-   Raw readings in laser gates
+   Row calculation · laser gates
 
-   Find the first occurrence of X ignoring case. Count positions from one and return zero if absent. Return
-   id and the result as value for every record.
+   Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
+   absent.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Peter Eberhardt and Lucheng Shao (2014)
    Functioning at a Higher Level: Using SAS Functions to Improve Your Code
    PDF page 11   https://pharmasug.org/proceedings/2014/TT/PharmaSUG-2014-TT06.pdf#page=11
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Compare searches from different starting positions. Track the direction of the search and the
+   direction used to report the position.
+   How does ignoring case affect the position of the earliest match? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

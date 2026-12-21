@@ -1,16 +1,18 @@
 /* Q09   6 kyu   A new store, an old total
    Retained totals and BY groups
 
-   Each store starts at zero. Keep each sale and compute total within store. Returns reduce the total.
+   Keep every sale in the supplied order. Calculate total as the running sum of amount within each
+   store.
+   Start over at each new store. A return reduces that store’s total.
 
-   Use work.sl_sales. Create the following output.
-   work.sl_running   sale_id, store, amount, total
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_running   sale_id (number), store (text), amount (number), total (number) */
 
-/* Read first   Paul M. Dorfman and Lessia S. Shajenko (2012)
-   HOW to DOW
-   PDF page 2   https://support.sas.com/resources/papers/proceedings12/156-2012.pdf#page=2
-   What should persist within a group? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 7   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=7
+   Watch the same variable at the top and bottom of successive DATA step iterations. Which
+   statements make its previous value survive?
+   What makes the running total survive from one observation to the next? */
 
 /* Prepared inputs */
 DATA work.sl_sales;
@@ -47,13 +49,15 @@ QUIT;
    in Libraries.
 */
 /* Your program */
-DATA work.sl_running;
-  SET work.sl_sales;
-  LENGTH total 8;
-  /* Your code here */
-RUN;
+/* Your code here. Create work.sl_running. */
 
 /* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_running)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_running (sale_id num, store CHAR(64), amount num, total num);
+  QUIT;
+%END;
+
 /* SASLegend checks */
 /* @assert clean_log */
 /* @assert row_count(work.sl_running, equals=5) */

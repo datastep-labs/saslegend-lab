@@ -1,18 +1,19 @@
 /* Q254   6 kyu   Calendar nights · Above the floor
-   Above the floor in calendar nights
+   Expanding one observation into many · calendar nights
 
-   Calculate nights between arrival and departure using ISO dates. A same-day stay has zero nights. Call this
-   result value. For each record emit one row per complete block of 6 units in value. Number blocks from 1
-   within each id. Omit records with no complete block.
+   Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
+   Split each value into complete blocks of 6. Write one row per full block with id and block
+   numbered from 1 within that id.
+   Ignore any remainder. Write nothing when the record cannot fill one block.
 
-   Write work.sl_result with id, block.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), block (number) */
 
 /* Related reading   Arthur L. Carpenter (2012)
    Innovative Techniques: Doing More with Loops and Arrays
    PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
-   An explicit OUTPUT inside a loop can yield zero, one or several records from a single input.
-   How many complete blocks fit when there is a remainder? */
+   Watch a single observation expand into several output rows. Pay attention to which values change
+   on successive loop iterations.
+   Where inside a loop would you write one observation per completed unit? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

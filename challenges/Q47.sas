@@ -1,16 +1,18 @@
 /* Q47   4 kyu   Two keys to the depot
    Composite hash keys
 
-   Attach the correct fee for each route and tier. Keep unknown combinations with a missing fee. Each route-tier pair is unique.
+   Find a fee for every box using both route and tier. Each combination occurs at most once in the
+   rates table.
+   Keep boxes with no matching combination and leave their fee missing.
 
-   Use work.sl_rates and work.sl_boxes. Create the following output.
-   work.sl_result   id, fee
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), fee (number) */
 
 /* Read first   Arthur L. Carpenter (2018)
    Using Memory Resident Hash Tables to Manage Your Lookup Control Files
-   PDF page 3   https://saslexicon.org/SUGI_SGF/2018/2399-2018.pdf#page=3
-   What makes a lookup key unique in this example? */
+   PDF page 2   https://saslexicon.org/SUGI_SGF/2018/2399-2018.pdf#page=2
+   Identify which fields locate a hash entry and which fields it returns. Extend the single-key
+   example to a combination of fields.
+   What happens if a lookup identifies the route but ignores the tier? */
 
 /* Prepared inputs */
 DATA work.sl_rates;

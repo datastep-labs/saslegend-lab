@@ -1,11 +1,17 @@
 /* Q21   7 kyu   Shipping threshold
    SQL and CALCULATED
 
-   Calculate subtotal as qty times price less one coupon per order. Keep orders with subtotal of at least 50.
+   Calculate subtotal for each order by multiplying qty by price and subtracting one coupon.
+   Return id and subtotal for orders worth at least 50 after the coupon.
 
-   Use work.sl_cart. Create the following output.
-   work.sl_result   id, subtotal
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), subtotal (number) */
+
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 3   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=3
+   Look for a computed column used again within a query. Give the intermediate amount a meaning
+   before comparing it with the cutoff.
+   How can a calculated amount be used again in the same query? */
 
 /* Prepared inputs */
 DATA work.sl_cart;

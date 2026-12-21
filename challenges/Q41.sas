@@ -1,15 +1,16 @@
 /* Q41   8 kyu   Badges from a noisy scanner
    COMPRESS modifiers
 
-   Extract all digits from each badge into a character variable token. Keep leading zeros. Return a blank for no digits.
+   Extract every digit from raw in its original order. Store the result as character text in token,
+   keeping leading zeros. Use a blank when no digit is present.
 
-   Use work.sl_badges. Create the following output.
-   work.sl_result   id, token
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), token (text) */
 
 /* Read first   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 6   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=6
+   Follow the two stages in the weight example. First extract the digits, then decide whether the
+   result should become a number.
    What information can disappear when a string of digits becomes a number? */
 
 /* Prepared inputs */
@@ -44,9 +45,10 @@ QUIT;
    as you step to the next row. If you use a procedure, inspect its output in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id token);
   SET work.sl_badges;
   LENGTH token $16;
+  CALL MISSING(token);
   /* Your code here */
 RUN;
 

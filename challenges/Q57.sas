@@ -1,16 +1,19 @@
 /* Q57   5 kyu   One day apart
    Adjacent observations
 
-   Report the change in bikes from the immediately preceding calendar day at each station.
-   Output only pairs of known counts exactly one day apart. Keep the later day. The feed is sorted.
+   For each station, compare a known bike count with the known count from exactly one calendar day
+   earlier. The input is sorted by station and day.
+   Return the later day and its count minus the earlier count as delta. Omit pairs with a gap or a
+   missing measurement.
 
-   Write work.sl_result with station, day, delta.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   station (text), day (number), delta (number) */
 
 /* Read first   Ronald Cody (2010)
    Longitudinal Data Techniques: Looking Across Observations
-   PDF page 3   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=3
-   What is the difference between the previous row and the previous day? */
+   PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
+   Draw the queue before and after each observation. Notice how skipping a function call changes
+   what will be available on the following row.
+   Which rows must advance the queue before you decide whether the dates are consecutive? */
 
 /* Prepared inputs */
 DATA work.sl_snapshots;

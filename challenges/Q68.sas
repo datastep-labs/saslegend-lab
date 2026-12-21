@@ -1,17 +1,17 @@
 /* Q68   5 kyu   Patchwork profiles
    Sparse transactions with UPDATE
 
-   Process the sorted kiosk changes in sequence. A missing value means no edit. Keep the latest supplied zone
-   and capacity for each kiosk, including a real zero. Keep kiosks that never supplied either value.
+   Apply edits in sequence within each kiosk. A missing value leaves that field unchanged. A
+   supplied zero replaces the previous capacity.
+   Report the latest zone and capacity for every kiosk, including one with no supplied values.
 
-   Write work.sl_result with kiosk, zone, capacity.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   kiosk (text), zone (text), capacity (number) */
 
 /* Read first   John Henry King (2013)
    Atypical Applications of the UPDATE Statement
    PDF page 3   https://pharmasug.org/proceedings/2013/BB/PharmaSUG-2013-BB10.pdf#page=3
-   A transaction can change a single attribute while leaving the others intact. The newest row alone can lose
-   earlier information.
+   A transaction can change a single attribute while leaving the others intact. The newest row alone
+   can lose earlier information.
    Which field did kiosk A change most recently, and which stayed untouched? */
 
 /* Prepared inputs */

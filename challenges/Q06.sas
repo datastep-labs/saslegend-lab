@@ -1,15 +1,16 @@
 /* Q06   7 kyu   Parcel bands
    IF and ELSE boundaries
 
-   Set band to Unknown for missing kg, Small below 2, Medium from 2 through 5, and Large above 5.
+   Assign a band to each parcel. Use Unknown for missing kg and Small below 2 kg.
+   Use Medium from 2 through 5 kg, including both endpoints. Use Large above 5 kg.
 
-   Use work.sl_parcels. Create the following output.
-   work.sl_result   id, band
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), band (text) */
 
 /* Read first   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
+   Compare missing numeric and character values. Think about what a recorded zero tells you that an
+   empty cell cannot.
    Can an unknown weight be placed in a numeric band? */
 
 /* Prepared inputs */
@@ -46,9 +47,10 @@ QUIT;
    as you step to the next row. If you use a procedure, inspect its output in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id band);
   SET work.sl_parcels;
   LENGTH band $8;
+  CALL MISSING(band);
   /* Your code here */
 RUN;
 

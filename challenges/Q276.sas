@@ -1,17 +1,18 @@
 /* Q276   6 kyu   Night ferry · Raw readings
-   Raw readings in night ferry
+   Row calculation · night ferry
 
-   Compute elapsed whole hours between the two clock times. A smaller arrival time means the following day.
-   Identical times mean zero. Return id and the result as value for every record.
+   Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
+   day. Identical times mean zero elapsed hours.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Derek Morgan (2024)
-   The Essentials of SAS Dates and Times
-   PDF page 16   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-143.pdf#page=16
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Joshua M. Horstman (2018)
+   Dating for SAS Programmers
+   PDF page 9   https://www.wuss.org/proceedings/2018/wuss2018.080.bt.pdf#page=9
+   Trace the hours, minutes and seconds separately. A clock returns to zero at midnight, even when a
+   journey continues.
+   In what units does SAS store a clock time, and what happens at midnight? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

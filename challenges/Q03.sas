@@ -1,15 +1,16 @@
 /* Q03   7 kyu   One order per line
    Character functions
 
-   Build tag from the uppercase department and the part after the slash in item. Separate them with a hyphen.
+   Build one tag per id. Use the department in uppercase, a hyphen and the part of item after the
+   slash. Preserve any leading zeros.
 
-   Use work.sl_labels. Create the following output.
-   work.sl_result   id, tag
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), tag (text) */
 
 /* Read first   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 11   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=11
+   Notice how separators, blanks and repeated characters affect the result. Draw the exact string
+   you expect before choosing a function.
    What happens to trailing blanks at a separator? */
 
 /* Prepared inputs */
@@ -43,9 +44,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id tag);
   SET work.sl_labels;
   LENGTH tag $24;
+  CALL MISSING(tag);
   /* Your code here */
 RUN;
 

@@ -1,17 +1,18 @@
 /* Q176   6 kyu   Crate tariffs · Raw readings
-   Raw readings in crate tariffs
+   Row calculation · crate tariffs
 
-   The first five kilos cost one credit each. Each additional kilo costs three credits. Compute the total.
-   Return id and the result as value for every record.
+   Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
+   kilogram above five costs three credits.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Arthur L. Carpenter (2016)
    Building and Using User Defined Formats
    PDF page 3   https://support.sas.com/resources/papers/proceedings16/4021-2016.pdf#page=3
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Inspect the examples of open and closed range endpoints. A boundary value should belong to
+   exactly one label.
+   Look at adjacent numeric ranges. Which tier owns the fifth kilogram and which owns the sixth? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

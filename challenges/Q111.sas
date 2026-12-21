@@ -1,17 +1,18 @@
 /* Q111   7 kyu   Judge panel · Raw readings
-   Raw readings in judge panel
+   Row calculation · judge panel
 
-   Use the middle of the three integer scores after ordering them. Retain repeated scores. Return id and the
-   result as value for every record.
+   Set value to the middle of the three integer scores after sorting them numerically. Repeated
+   scores occupy separate positions.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Mark Keintz (2013)
-   Arrays Plus Data Step Plus Cramer's Rule = Fast Rolling Regressions
-   PDF page 6   https://saslexicon.org/NESUG/2013/117_Final_Paper.pdf#page=6
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 2   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=2
+   Match each requested statistic to the set of numbers it summarizes. Here the summary might
+   concern a row of scores or a whole crew.
+   Look at the summary functions. Which one depends on the middle position after ordering? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

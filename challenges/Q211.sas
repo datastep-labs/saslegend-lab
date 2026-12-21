@@ -1,17 +1,18 @@
 /* Q211   7 kyu   Radio bursts · Raw readings
-   Raw readings in radio bursts
+   Row calculation · radio bursts
 
-   Count non-overlapping occurrences of AB ignoring case. Other letters are noise. Return id and the result
-   as value for every record.
+   Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
+   and B characters in that order.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Mike Zdeb (2009)
-   Searching for Variable Values with CAT Functions: An Alternative to Arrays and Loops
-   PDF page 5   https://saslexicon.org/NESUG/2009/FF04.pdf#page=5
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ron Cody (2018)
+   A Survey of Some of the Most Useful SAS Functions
+   PDF page 11   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=11
+   Notice how separators, blanks and repeated characters affect the result. Draw the exact string
+   you expect before choosing a function.
+   How does counting a substring differ from counting characters in a set? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

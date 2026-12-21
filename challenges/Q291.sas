@@ -1,17 +1,18 @@
 /* Q291   6 kyu   Year tracker · Raw readings
-   Raw readings in year tracker
+   Row calculation · year tracker
 
-   Calculate the ordinal day of the year for each ISO date. January 1 has value 1. Return id and the result
-   as value for every record.
+   Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
+   Include leap days.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Derek Morgan (2015)
    Demystifying Date and Time Intervals
    PDF page 2   https://support.sas.com/resources/papers/proceedings15/2460-2015.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Sketch the interval boundaries between the two dates. A short elapsed time can still cross a
+   calendar boundary.
+   How does an elapsed day count differ from a one-based day number? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,19 +1,19 @@
 /* Q115   5 kyu   Judge panel · Nearest mark
-   Nearest mark in judge panel
+   Group minimum and ties · judge panel
 
-   Use the middle of the three integer scores after ordering them. Retain repeated scores. Call this result
-   value. Within each crew keep all records nearest to 4. Return crew, id and gap as the absolute
-   distance. Retain every tie.
+   Set value to the middle of the three integer scores after sorting them numerically. Repeated
+   scores occupy separate positions.
+   Within each crew, keep every id closest to 4. Return crew, id and the absolute distance as gap.
+   Keep all ties.
 
-   Write work.sl_result with crew, id, gap.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), id (number), gap (number) */
 
 /* Related reading   Christianna Williams (2016)
    Mastering Data Summarization with PROC SQL
-   PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
-   Distance is defined per row, but the winning distance belongs to the group. Compare with the minimum
-   rather than taking an arbitrary first match.
-   Can two different values be equally close? */
+   PDF page 12   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=12
+   Compare a detail value with a statistic calculated over its group. More than one detail record
+   can satisfy the same condition.
+   Which comparison requires both an individual observation and a summary of its group? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

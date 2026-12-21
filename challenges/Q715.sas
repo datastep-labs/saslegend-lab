@@ -1,19 +1,19 @@
 /* Q715   4 kyu   Calendar nights · Winner and reserve
-   Winner and reserve in calendar nights
+   Stable tie-breaking and selection · calendar nights
 
-   Calculate nights between arrival and departure using ISO dates. A same-day stay has zero nights. Call this
-   result value. For each crew return the IDs of the two largest values as winner and reserve. Break ties
-   with lower id first. The reserve must be a different record, even when the values tie.
+   Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
+   Select two different records per crew. Order by decreasing value, then smaller id first on ties.
+   Return crew, the first id as winner and the second id as reserve. Tied values can take both
+   places.
 
-   Write work.sl_result with crew, winner, reserve.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), winner (number), reserve (number) */
 
 /* Related reading   Derek Morgan (2024)
    PROC SORT (then and) NOW
-   PDF page 7   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=7
-   Order by both score and identifier before selecting positions. A distinct-value rank could erase an
-   eligible runner-up.
-   If two records tie for first, which one becomes reserve? */
+   PDF page 8   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=8
+   Follow one group through the sort. Try reversing the order of the final key and see which
+   observation would come first.
+   Which sort key decides the order of tied observations? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

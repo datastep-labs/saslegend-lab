@@ -1,11 +1,11 @@
 /* Q61   7 kyu   The split signal
    Searching across fields
 
-   An alarm fires if any of three case-sensitive labels contains the consecutive characters AB. Return only
-   matching IDs. A match cannot cross labels. A dot means a blank label.
+   Return an id once if any one of its three labels contains the uppercase characters AB next to
+   each other.
+   A match cannot span two labels. Skip blank labels.
 
-   Write work.sl_result with id.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number) */
 
 /* Read first   Mike Zdeb (2009)
    Searching for Variable Values with CAT Functions: An Alternative to Arrays and Loops

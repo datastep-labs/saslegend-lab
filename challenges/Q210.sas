@@ -1,19 +1,19 @@
 /* Q210   5 kyu   Filename tails · Nearest mark
-   Nearest mark in filename tails
+   Group minimum and ties · filename tails
 
-   Find the length of the last nonempty slash-delimited component. A path with no component has length zero.
-   Call this result value. Within each crew keep all records nearest to 6. Return crew, id and gap as the
-   absolute distance. Retain every tie.
+   Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
+   use zero.
+   Within each crew, keep every id closest to 6. Return crew, id and the absolute distance as gap.
+   Keep all ties.
 
-   Write work.sl_result with crew, id, gap.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), id (number), gap (number) */
 
 /* Related reading   Christianna Williams (2016)
    Mastering Data Summarization with PROC SQL
-   PDF page 10   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=10
-   Distance is defined per row, but the winning distance belongs to the group. Compare with the minimum
-   rather than taking an arbitrary first match.
-   Can two different values be equally close? */
+   PDF page 12   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=12
+   Compare a detail value with a statistic calculated over its group. More than one detail record
+   can satisfy the same condition.
+   Which comparison requires both an individual observation and a summary of its group? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

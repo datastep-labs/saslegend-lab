@@ -1,17 +1,18 @@
 /* Q186   6 kyu   Echo chamber · Raw readings
-   Raw readings in echo chamber
+   Row calculation · echo chamber
 
-   Find the last occurrence of R ignoring case, counting positions from the left. Return zero if absent.
-   Return id and the result as value for every record.
+   Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
+   zero when absent.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Peter Eberhardt and Lucheng Shao (2014)
    Functioning at a Higher Level: Using SAS Functions to Improve Your Code
    PDF page 11   https://pharmasug.org/proceedings/2014/TT/PharmaSUG-2014-TT06.pdf#page=11
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Compare searches from different starting positions. Track the direction of the search and the
+   direction used to report the position.
+   Which way does the search move when the starting position is negative? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

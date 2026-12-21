@@ -1,11 +1,18 @@
 /* Q15   6 kyu   Average turnaround
    PROC MEANS
 
-   Report the mean hours and number of measured jobs as measured by team. Exclude missing times and omit the overall row.
+   Report one row per team. Count jobs with recorded hours as measured and average those hours as
+   avg_hours.
+   Include zero-hour jobs. Leave out jobs with missing times and omit the overall summary.
 
-   Use work.sl_jobs. Create the following output.
-   work.sl_result   team, measured, avg_hours
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   team (text), measured (number), avg_hours (number) */
+
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 5   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=5
+   Compare the count of observations with the count of recorded measurements. Work out which
+   denominator belongs in a mean.
+   Why can a row count and a measurement count disagree? */
 
 /* Prepared inputs */
 DATA work.sl_jobs;

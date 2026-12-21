@@ -1,15 +1,17 @@
 /* Q23   4 kyu   The multiplying receipt
    Inline views
 
-   Find the total charge and total refund per receipt. Lines and refunds can each repeat. A missing refund counts as zero.
+   Return one row per receipt in the lines table. Sum its charges as billed and its refunds as
+   returned.
+   Both inputs can contain several rows per receipt. Use zero if there is no refund.
 
-   Use work.sl_lines and work.sl_refunds. Create the following output.
-   work.sl_result   receipt, billed, returned
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   receipt (number), billed (number), returned (number) */
 
 /* Read first   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
    The Battle of the Titans: DATA Step versus PROC SQL
    PDF page 16   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=16
+   Count the matches for one key in each input before joining. Multiple occurrences on both sides
+   can multiply the rows.
    How many row combinations can share one receipt number? */
 
 /* Prepared inputs */

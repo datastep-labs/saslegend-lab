@@ -1,17 +1,18 @@
 /* Q81   8 kyu   Freight desk · Raw readings
-   Raw readings in freight desk
+   Row calculation · freight desk
 
-   Count intact parcels by subtracting damaged from parcels. Return id and the result as value for every
-   record.
+   For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
+   the total parcels.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ron Cody (2018)
-   A Survey of Some of the Most Useful SAS Functions
-   PDF page 2   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 7   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=7
+   Watch the same variable at the top and bottom of successive DATA step iterations. Which
+   statements make its previous value survive?
+   When does SAS clear a newly calculated value as it moves from one observation to the next? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

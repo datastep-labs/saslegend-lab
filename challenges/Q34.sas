@@ -1,16 +1,18 @@
 /* Q34   4 kyu   Weekly scoreboard
    Macro dates and SQL
 
-   Given an ISO Monday, sum points by team for seven calendar days beginning that day. Report the next week in a separate table.
+   Complete board for an ISO Monday and an output table. Sum points by team for that Monday through
+   the following Sunday.
+   Run the same logic for both supplied weeks. Include only teams with games inside each week.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_result   team, total
-   work.sl_nextweek   team, total
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   team (text), total (number)
+   Output work.sl_nextweek   team (text), total (number) */
 
 /* Read first   Derek Morgan (2024)
    The Essentials of SAS Dates and Times
    PDF page 16   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-143.pdf#page=16
+   Compare the effects of alignment when moving between periods. Mark the first included date and
+   the next period’s first date on a calendar.
    Which boundary belongs to the following reporting period? */
 
 /* Prepared inputs */

@@ -1,19 +1,21 @@
 /* Q887   4 kyu   Street signs · Silent crews
-   Silent crews in street signs
+   Outer joins with zero counts · street signs
 
-   Count English letters, ignoring digits and punctuation. All signs use ASCII. Call this result value. For
-   every crew in work.sl_rules count records reaching its target as hits. Return crew and hits, including
-   zero for a crew with no qualifying records.
+   Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
+   punctuation and digits.
+   Start with all crews in work.sl_rules. For each crew, count the records meeting or exceeding its
+   target as hits.
+   Return crew and hits even for a crew without any records. Use numeric zero when nothing
+   qualifies.
 
-   Write work.sl_result with crew, hits.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), hits (number) */
 
 /* Related reading   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
    The Battle of the Titans: DATA Step versus PROC SQL
-   PDF page 17   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=17
-   A condition on the optional table belongs in the join when the full roster must survive. Counting a
-   matched identifier gives zero on an unmatched row.
-   How many rows should the output contain when one crew has no data? */
+   PDF page 18   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=18
+   Follow the left join through a key that has no match. Decide which detail restrictions preserve
+   that key in the result.
+   On which side of a join should the complete roster appear? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

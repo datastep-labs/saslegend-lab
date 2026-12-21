@@ -1,19 +1,21 @@
 /* Q814   2 kyu   Dispatch delays · All close pairs
-   All close pairs in dispatch delays
+   Self-joins without duplicates · dispatch delays
 
-   Use the second smallest observed delay, counting repeated delays separately. Call this result value.
-   Within each crew form unordered pairs of different records whose values differ by at most 4. Return the
-   smaller id as lo_id, larger as hi_id and absolute gap. Keep distinct records with equal values.
+   Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
+   separately.
+   Form every pair of different records from the same crew whose values differ by at most 4. Include
+   records with equal values.
+   Return each pair once, with the smaller id as lo_id, the larger as hi_id and the absolute
+   difference as gap.
 
-   Write work.sl_result with lo_id, hi_id, gap.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   lo_id (number), hi_id (number), gap (number) */
 
 /* Related reading   Kirk Paul Lafler (2017)
    Advanced Programming Techniques with PROC SQL
    PDF page 15   https://saslexicon.org/SUGI_SGF/2017/0930-2017.pdf#page=15
-   A strict comparison on IDs eliminates mirrored pairs without eliminating equal measurements. Apply the
-   distance constraint within each group.
-   Which ordering rule stops a pair from appearing twice? */
+   Draw the candidate matches before applying the join condition. Decide whether two rows should
+   meet by position, by key or by a comparison.
+   What extra condition on a join would eliminate a mirrored pair? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,19 +1,20 @@
 /* Q511   6 kyu   Market weeks · Previous record
-   Previous record in market weeks
+   Previous observations and group boundaries · market weeks
 
-   Return the weekday number of an ISO date with Sunday numbered 1 and Saturday numbered 7. Call this result
-   value. Return id and change from the previous value in the same crew, current minus previous. Leave the
-   first change in each crew missing. Use increasing id order within each crew.
+   Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
+   equal to 7.
+   Read each crew in increasing id order. Return id and change, the current value minus the previous
+   value in that crew.
+   Leave change missing on the first row of each crew.
 
-   Write work.sl_result with id, change.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), change (number) */
 
-/* Related reading   Joshua M. Horstman (2024)
-   Advanced DATA Step Look-Back and Look-Ahead Techniques
-   PDF page 2   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-199.pdf#page=2
-   A queue advances only when called. Advance it on every record and ignore the previous crew at the
-   boundary.
-   What must happen to the first change in crew B? */
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
+   Draw the queue before and after each observation. Notice how skipping a function call changes
+   what will be available on the following row.
+   What happens to the queue if you call the look-back function only on selected rows? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

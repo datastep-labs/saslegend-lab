@@ -1,12 +1,19 @@
 /* Q1024   4 kyu   Two kinds of meter
    %SYSFUNC with VARTYPE and conditional generation
 
-   Inspect the requested field. For a character field convert the zero-padded digits to a number and map NA to -1. For a numeric field keep known values and map missing to -1. Avoid implicit conversions. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Use the descriptor in meter to determine the selected field’s type. For character data, convert
+   padded digits to a number and map NA to −1.
+   For numeric data, keep recorded values and map missing to −1. Avoid implicit conversions. Return
+   id and numeric answer for both calls.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Kathy Hardis Fraeman (2008)
    Get into the Groove with %SYSFUNC: Generalizing SAS Macros with Conditionally Executed Code
    PDF page 3   https://saslexicon.org/NESUG/2008/po06.pdf#page=3
+   Follow the sequence from an open table to the type of a named variable. Decide when conversion is
+   required before generating the statement.
    Why should only one conversion branch reach the compiler? */
 
 /* Prepared inputs */

@@ -1,18 +1,17 @@
 /* Q78   5 kyu   The relay draw
    Pair generation with SQL
 
-   Form all unordered pairs of runners from different clubs whose times differ by at most two seconds. Report
-   smaller and larger runner IDs as left_id and right_id plus the absolute gap. No self pairs or mirrored
-   pairs.
+   Pair runners from different clubs when their times differ by at most two seconds. Include every
+   qualifying pair exactly once.
+   Return the smaller id as left_id, the larger as right_id and the absolute time difference as gap.
 
-   Write work.sl_result with left_id, right_id, gap.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   left_id (number), right_id (number), gap (number) */
 
 /* Read first   Kirk Paul Lafler (2017)
    Advanced Programming Techniques with PROC SQL
    PDF page 15   https://saslexicon.org/SUGI_SGF/2017/0930-2017.pdf#page=15
-   A join first defines possible pairs. Rules about direction and identity determine whether a pair is
-   counted once or twice.
+   A join first defines possible pairs. Rules about direction and identity determine whether a pair
+   is counted once or twice.
    Can swapping the two runners create a new team? */
 
 /* Prepared inputs */

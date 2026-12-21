@@ -1,12 +1,19 @@
 /* Q1015   3 kyu   Select the instrument bank
    Generating column lists from DICTIONARY.COLUMNS
 
-   Sum numeric columns whose names start with the supplied prefix, ignoring case. Exclude character notes. Use zero if all matching readings are missing. Discover the columns dynamically. Write one reusable macro. Each call reads work.sl_input and creates its own output with numeric id and answer.
-   Choose Test or Attempt in SASLegend. */
+   Use the input metadata to find numeric columns whose names begin with prefix, ignoring case. Skip
+   text fields with similar names.
+   In one reusable bank macro, sum the selected readings per id as answer. Return zero when none are
+   known or no numeric columns match. Use each call’s output name.
+
+   Output work.sl_first   id (number), answer (number)
+   Output work.sl_second   id (number), answer (number) */
 
 /* Read first   Kirk Paul Lafler (2018)
    Introduction to Data-driven Programming Using SAS
    PDF page 11   https://saslexicon.org/WUSS/2018/6_Final_Paper_PDF.pdf#page=11
+   Look at how a metadata query drives the next piece of code. Compare the names of candidate
+   columns with their actual data types.
    How can the descriptor distinguish a sensor from a character note with the same prefix? */
 
 /* Prepared inputs */

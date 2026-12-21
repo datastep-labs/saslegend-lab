@@ -1,15 +1,16 @@
 /* Q22   5 kyu   Quiet branches
    Left joins
 
-   Report open tickets as pending for every branch. A branch without open tickets gets zero.
+   Report one row for every listed branch. Count only tickets in the Open state as pending.
+   Show zero for a branch with only closed tickets or no tickets at all.
 
-   Use work.sl_branches and work.sl_tickets. Create the following output.
-   work.sl_result   branch, pending
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   branch (text), pending (number) */
 
 /* Read first   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
    The Battle of the Titans: DATA Step versus PROC SQL
    PDF page 17   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=17
+   Look at the records that remain when the right side has no match. The choice of left table
+   defines the population you report.
    Which side of the join must survive a missing match? */
 
 /* Prepared inputs */

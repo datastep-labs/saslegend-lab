@@ -1,18 +1,20 @@
 /* Q588   5 kyu   Parcel batches · Dense ladder
-   Dense ladder in parcel batches
+   Dense ranking within groups · parcel batches
 
-   Find the minimum number of trucks needed. The last truck may be partially full. Call this result value.
-   Within each crew assign descending dense ranks. The highest value takes place 1 and ties share a place
-   without leaving gaps. Return id and place.
+   Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
+   needs a truck. An empty shipment needs none.
+   Rank the values separately within each crew. Highest gets place 1. Equal values share a place,
+   and the next distinct value takes the next integer.
+   Return id and place for every record.
 
-   Write work.sl_result with id, place.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), place (number) */
 
 /* Related reading   Jonas V. Bilenas (2010)
    Using PROC RANK and PROC UNIVARIATE to Rank or Decile Variables
    PDF page 3   https://saslexicon.org/NESUG/2010/sa12.pdf#page=3
-   A dense rank is one plus the number of distinct larger values within the group.
-   What happens to the next rank after two identical values? */
+   Write out the positions immediately after a tie. The choice of tie policy determines whether the
+   following position skips a number.
+   What happens to the next rank after two equal results? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

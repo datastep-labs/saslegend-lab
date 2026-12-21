@@ -1,17 +1,18 @@
 /* Q156   8 kyu   Tide changes · Raw readings
-   Raw readings in tide changes
+   Row calculation · tide changes
 
-   Measure the absolute change from before to after. Direction is irrelevant. Return id and the result as
-   value for every record.
+   Measure the size of the change from before to after. Store its absolute magnitude as value,
+   regardless of direction.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ronald Cody (2010)
-   Longitudinal Data Techniques: Looking Across Observations
-   PDF page 3   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=3
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Jonas V. Bilenas (2010)
+   Using PROC RANK and PROC UNIVARIATE to Rank or Decile Variables
+   PDF page 14   https://saslexicon.org/NESUG/2010/sa12.pdf#page=14
+   Focus on the magnitude of the difference being compared. Swapping the two measurements should
+   leave that magnitude unchanged.
+   What does taking an absolute value remove from a signed difference? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

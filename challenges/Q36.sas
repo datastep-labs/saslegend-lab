@@ -1,15 +1,17 @@
 /* Q36   5 kyu   Warehouse grid
    Two-dimensional arrays
 
-   Each row holds two shelves of three bins. Return the total units on the requested shelf for each warehouse.
+   Each warehouse has two shelves with three bins each. Shelf 1 uses a1 through a3 and shelf 2 uses
+   b1 through b3.
+   Sum only the bins on the shelf selected by the shelf column. Return one units total per id.
 
-   Use work.sl_bins. Create the following output.
-   work.sl_result   id, units
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), units (number) */
 
 /* Read first   Arthur L. Carpenter (2012)
    Innovative Techniques: Doing More with Loops and Arrays
    PDF page 3   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=3
+   Sketch a two-dimensional array with one variable in each position. The order of the variables
+   determines what each subscript selects.
    How do the two subscripts relate to the stored values? */
 
 /* Prepared inputs */
@@ -43,9 +45,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=id units);
   SET work.sl_bins;
   LENGTH units 8;
+  CALL MISSING(units);
   /* Your code here */
 RUN;
 

@@ -1,15 +1,16 @@
 /* Q31   5 kyu   Above the cutoff
    SQL INTO and scope
 
-   Build the report using the latest cutoff by version. Keep scores equal to or above it.
+   In the qualify macro, read the cutoff from the row with the highest version number.
+   Keep attempts whose score meets or exceeds that cutoff. Derive the limit from the input table.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_result   id, score
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), score (number) */
 
 /* Read first   Arthur L. Carpenter (2017)
    Five Ways to Create Macro Variables: A Short Introduction to the Macro Language
    PDF page 6   https://support.sas.com/resources/papers/proceedings17/1516-2017.pdf#page=6
+   Compare the value a query returns with the text it places in a macro variable. Think about where
+   that text will be used.
    Which row should supply the scalar value? */
 
 /* Prepared inputs */

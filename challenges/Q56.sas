@@ -1,15 +1,18 @@
 /* Q56   6 kyu   The silent dock
    Carry a reading forward
 
-   In a sorted bike-share feed, replace each missing count with the last known value at the same station.
-   Keep leading gaps missing, preserve zero and return a row per station and day.
+   The bike counts are sorted by station and day. Fill a missing count from that station’s most
+   recent known reading.
+   Keep a leading gap missing and treat zero as a real reading. Return one row per supplied
+   observation without inventing days.
 
-   Write work.sl_result with station, day, filled.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   station (text), day (number), filled (number) */
 
 /* Read first   Ronald Cody (2010)
    Longitudinal Data Techniques: Looking Across Observations
    PDF page 2   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=2
+   Trace one subject in time order. Identify the value carried forward and decide when a new group
+   must forget the old history.
    What information can safely survive a change of station? */
 
 /* Prepared inputs */

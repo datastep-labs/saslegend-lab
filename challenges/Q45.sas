@@ -1,15 +1,17 @@
 /* Q45   4 kyu   The invitation list
    Numbered macro variables
 
-   Generate a numbered invitation per distinct eligible person. Ignore duplicates, exclude disabled entries and order by name.
+   In the invitations macro, select people with enabled equal to 1. Keep each eligible name once and
+   sort alphabetically.
+   Generate one invitation per name. Number ticket from 1 without gaps.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_result   ticket, person
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   ticket (number), person (text) */
 
 /* Read first   Arthur L. Carpenter (2017)
    Five Ways to Create Macro Variables: A Short Introduction to the Macro Language
    PDF page 7   https://support.sas.com/resources/papers/proceedings17/1516-2017.pdf#page=7
+   Look for the transition from a single query result to a list. Work out how the size and order of
+   the list follow the selected rows.
    When could a list of names and its item count disagree? */
 
 /* Prepared inputs */

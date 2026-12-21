@@ -1,21 +1,24 @@
 /* Q975   2 kyu   Market weeks · Limited capacity
-   Limited capacity in market weeks
+   Greedy allocation within groups · market weeks
 
-   Return the weekday number of an ISO date with Sunday numbered 1 and Saturday numbered 7. Call this result
-   value. Each crew has a budget of twice its target from work.sl_rules. Try records by decreasing value,
-   lower id first on ties. Accept a record if its value fits, subtract its value and continue even after a
-   rejection. Zero fits. Report crew, first_id accepted (missing if none), accepted count and remaining
-   budget as balance. A target is supplied for every crew.
+   Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
+   equal to 7.
+   Give each crew a budget of twice its target from work.sl_rules. Try records by decreasing value,
+   lower id first on ties.
+   Accept each record that fits and subtract its value. A zero always fits. After a rejection, keep
+   testing the remaining records.
+   Report crew, the first accepted id as first_id, the number accepted as accepted and the unspent
+   amount as balance. Leave first_id missing if none fit.
 
-   Write work.sl_result with crew, first_id, accepted, balance.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), first_id (number), accepted (number), balance (number) */
 
 /* Related reading   Richard D. Langston (2019)
-   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash Objects
+   Comparing Methods for Dynamically Updating Data: The MODIFY Statement, Temporary Arrays, and Hash
+   Objects
    PDF page 5   https://support.sas.com/resources/papers/proceedings19/2975-2019.pdf#page=5
-   A rejection consumes no budget. Perform decisions in priority order, change the remaining balance only on
-   acceptance and continue examining smaller candidates.
-   Can a record still qualify after a more expensive one was rejected? */
+   Trace what changes after each selection. A lookup can depend on decisions already made, so
+   processing order can change the winner.
+   What information must survive one decision so it can affect the next candidate? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

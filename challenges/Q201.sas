@@ -1,17 +1,18 @@
 /* Q201   7 kyu   Route depth · Raw readings
-   Raw readings in route depth
+   Row calculation · route depth
 
-   Count nonempty path components separated by slashes. Ignore leading, trailing and repeated slashes. Return
-   id and the result as value for every record.
+   Set value to the number of nonempty components of route. Slashes separate components. Ignore
+   leading, trailing and repeated slashes.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2007)
    An Introduction to SAS Character Functions
    PDF page 8   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/217-2007.pdf#page=8
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Read the word numbers from both ends of a string. Decide exactly which characters can separate
+   two parts.
+   What counts as a word when adjacent delimiters appear in a path? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

@@ -1,18 +1,20 @@
 /* Q134   6 kyu   Bakery trays · Above the floor
-   Above the floor in bakery trays
+   Expanding one observation into many · bakery trays
 
-   Count fully filled trays only. Discard any final partial tray. Call this result value. For each record
-   emit one row per complete block of 6 units in value. Number blocks from 1 within each id. Omit records
-   with no complete block.
+   Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
+   final partial tray.
+   Split each value into complete blocks of 6. Write one row per full block with id and block
+   numbered from 1 within that id.
+   Ignore any remainder. Write nothing when the record cannot fill one block.
 
-   Write work.sl_result with id, block.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), block (number) */
 
 /* Related reading   Arthur L. Carpenter (2012)
    Innovative Techniques: Doing More with Loops and Arrays
    PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
-   An explicit OUTPUT inside a loop can yield zero, one or several records from a single input.
-   How many complete blocks fit when there is a remainder? */
+   Watch a single observation expand into several output rows. Pay attention to which values change
+   on successive loop iterations.
+   Where inside a loop would you write one observation per completed unit? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

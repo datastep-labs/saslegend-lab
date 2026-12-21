@@ -1,17 +1,19 @@
 /* Q136   7 kyu   Spare tiles · Raw readings
-   Raw readings in spare tiles
+   Row calculation · spare tiles
 
-   After filling complete rows of the given width, count the remaining tiles. Return id and the result as
-   value for every record.
+   Set value to the number of tiles left after laying as many complete rows of the given width as
+   possible.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Ian Whitlock (2008)
-   The Art of Debugging
-   PDF page 2   https://support.sas.com/resources/papers/proceedings/pdfs/sgf2008/165-2008.pdf#page=2
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+/* Related reading   Arthur L. Carpenter (2012)
+   Innovative Techniques: Doing More with Loops and Arrays
+   PDF page 8   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=8
+   Track a rotating index as it reaches the last position and begins again. The same arithmetic
+   describes complete cycles and remainders.
+   Look at how a repeating array index wraps around. How many tiles would be left after the last
+   complete cycle? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

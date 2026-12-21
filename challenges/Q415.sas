@@ -1,20 +1,21 @@
 /* Q415   3 kyu   Laser gates · Longest stretch
-   Longest stretch in laser gates
+   Consecutive qualifying rows · laser gates
 
-   Find the first occurrence of X ignoring case. Count positions from one and return zero if absent. Call
-   this result value. For each crew find its longest consecutive run of rows with value at least 6. Return
-   crew, first_id and span. Keep the earliest run in a tie. With no run use missing first_id and zero
-   span. Use increasing id order within each crew.
+   Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
+   absent.
+   In increasing id order, find each crew’s longest uninterrupted run of rows with value at least 6.
+   Keep the earliest run in a tie.
+   Return crew, the first qualifying id of the winning run as first_id, and its length as span. With
+   no run, use missing first_id and span 0.
 
-   Write work.sl_result with crew, first_id, span.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), first_id (number), span (number) */
 
-/* Related reading   Karuna Samudral and Gregory M. Giddings (2006)
-   By's Notsorted Option
-   PDF page 2   https://saslexicon.org/NESUG/2006/po14.pdf#page=2
-   Consecutive runs depend on the input order. Track the active run separately from the best run. A strict
-   improvement keeps the earliest tied winner.
-   Which later observation would end the current streak? */
+/* Related reading   Ronald Cody (2010)
+   Longitudinal Data Techniques: Looking Across Observations
+   PDF page 4   https://www.wuss.org/proceedings/2010/wuss2010.3045_5_tut-cody.tt.pdf#page=4
+   Mark the first observation of each group. Then mark the gaps inside a group and decide how much
+   history to keep after each gap.
+   How does a group counter change when an observation inside the group breaks a run? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

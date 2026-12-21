@@ -1,16 +1,17 @@
 /* Q38   4 kyu   Unlisted parts
    Hash lookups
 
-   Look up unit cost in the parts table. Keep each request and leave cost missing when a part is unknown.
+   Look up cost by sku for every request. Keep the request id and sku even when the part is unknown.
+   Leave cost missing when there is no match. A repeated request still needs its own row.
 
-   Use work.sl_parts and work.sl_requests. Create the following output.
-   work.sl_result   id, sku, cost
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), sku (text), cost (number) */
 
 /* Read first   Joshua M. Horstman (2022)
    Getting Started with DATA Step Hash Objects
    PDF page 4   https://www.wuss.org/proceedings/2022/WUSS-2022-Paper-108.pdf#page=4
-   How can you distinguish a failed lookup from a zero price? */
+   Follow the outcome of a lookup as well as the value found. Think about the previous row’s data
+   when a new key is absent.
+   What should your code do after an unsuccessful key lookup? */
 
 /* Prepared inputs */
 DATA work.sl_parts;

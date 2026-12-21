@@ -1,11 +1,18 @@
 /* Q27   6 kyu   Schema audit
    DICTIONARY.COLUMNS
 
-   Use metadata to list the numeric fields in SL_ROUTES as lowercase field and their original column positions as slot.
+   Inspect the metadata of work.sl_routes. List only numeric columns, with each lowercase name in
+   field and its original one-based position in slot.
 
-   Use work.sl_routes. Create the following output.
-   work.sl_result   field, slot
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   field (text), slot (number) */
+
+/* Related reading   Arthur L. Carpenter (2017)
+   Building Intelligent Macros: Using Metadata Functions with the SAS Macro Language
+   PDF page 5   https://support.sas.com/resources/papers/proceedings17/0835-2017.pdf#page=5
+   Look at what the table descriptor reveals before the first observation is read. An absent field
+   and a field containing a missing value require different decisions.
+   If two fields are excluded from a descriptor, do later fields change position in the original
+   table? */
 
 /* Prepared inputs */
 DATA work.sl_routes;

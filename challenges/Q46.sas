@@ -1,16 +1,19 @@
 /* Q46   3 kyu   Read the schema first
    Descriptor functions
 
-   One feed has bonus and the other lacks that column. Generate code that adds bonus when the field exists and otherwise retains base_pay.
+   Write one pay macro for both input tables. Where the bonus column exists, add it to base_pay.
+   Otherwise use base_pay alone.
+   Create the requested output for each call with id and total. Avoid referring to a column the
+   input lacks.
 
-   Fill in the macro body. The calls are supplied below.
-   work.sl_result   id, total
-   work.sl_fixedpay   id, total
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), total (number)
+   Output work.sl_fixedpay   id (number), total (number) */
 
 /* Read first   Arthur L. Carpenter (2017)
    Building Intelligent Macros: Using Metadata Functions with the SAS Macro Language
    PDF page 5   https://support.sas.com/resources/papers/proceedings17/0835-2017.pdf#page=5
+   Look at what the table descriptor reveals before the first observation is read. An absent field
+   and a field containing a missing value require different decisions.
    What can a descriptor tell you without reading any observations? */
 
 /* Prepared inputs */

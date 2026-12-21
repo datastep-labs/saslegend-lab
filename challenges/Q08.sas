@@ -1,15 +1,16 @@
 /* Q08   6 kyu   The last order wins
    Sorting and FIRST.
 
-   Keep the latest order for each account. Higher day_no is later. For a tie, keep the larger order_id.
+   Choose one order per account. Take the highest day_no first. When orders share that day, choose
+   the highest order_id.
 
-   Use work.sl_orders. Create the following output.
-   work.sl_result   acct, day_no, order_id
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   acct (text), day_no (number), order_id (number) */
 
 /* Read first   Derek Morgan (2024)
    PROC SORT (then and) NOW
    PDF page 8   https://www.wuss.org/proceedings/2024/WUSS-2024-Paper-144.pdf#page=8
+   Follow one group through the sort. Try reversing the order of the final key and see which
+   observation would come first.
    What determines the surviving record when two keys compare equal? */
 
 /* Prepared inputs */

@@ -1,17 +1,18 @@
 /* Q106   7 kyu   Wind tunnel · Raw readings
-   Raw readings in wind tunnel
+   Row calculation · wind tunnel
 
-   Calculate the range of the available speeds. A single observed speed has range zero. Return id and the
-   result as value for every record.
+   Calculate value as the difference between the highest and lowest known speeds in the row. A lone
+   speed has a range of zero.
+   Keep each id and its value, one row per input record.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
 /* Related reading   Ron Cody (2018)
    A Survey of Some of the Most Useful SAS Functions
    PDF page 14   https://support.sas.com/resources/papers/proceedings18/1688-2018.pdf#page=14
-   Compute the value at the original row level before changing the shape of the table.
-   Which input is most likely to expose a boundary error? */
+   Focus on the examples that summarize several fields in a single observation. Check which values
+   participate in each calculation.
+   What is the relationship between the smallest reading, the largest reading and their range? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

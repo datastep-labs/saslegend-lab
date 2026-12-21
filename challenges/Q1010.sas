@@ -1,14 +1,22 @@
 /* Q1010   3 kyu   Read to the right edge
    Macro loops over column metadata
 
-   Starting at the supplied one-based column position, sum all numeric columns through the last column in the input. Count id as column 1. Ignore missing values and use zero when the entire selected range is missing. Derive the last position from metadata. Write the macro body only. Each call must generate a DATA step statement that assigns answer for the indicated row.
-   Row 1 uses %tail_sum(first=2). Row 2 uses %tail_sum(first=3). Row 3 uses %tail_sum(first=4).
-   work.sl_result   id, answer
-   Choose Test or Attempt in SASLegend. */
+   Complete the tail_sum macro body. Count id as column 1. Starting at first, sum all numeric
+   columns through the last input column. Derive the last position from metadata.
+   Generate the statements that assign answer. Skip missing readings and use zero when none of the
+   selected numbers are known.
+
+   Id 1 uses %tail_sum(first=2)
+   Id 2 uses %tail_sum(first=3)
+   Id 3 uses %tail_sum(first=4)
+
+   Output work.sl_result   id (number), answer (number) */
 
 /* Read first   Louise Hadden (2015)
    Better Metadata Through SAS II: %SYSFUNC, PROC DATASETS, and Dictionary Tables
    PDF page 5   https://saslexicon.org/SUGI_SGF/2015/3458-2015.pdf#page=5
+   Use the descriptor to distinguish column positions from column types. Count which fields are
+   eligible before generating a calculation.
    Which columns change when a different starting position is passed? */
 
 /* Prepared inputs */

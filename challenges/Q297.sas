@@ -1,17 +1,18 @@
 /* Q297   6 kyu   Port windows · On the line
-   On the line in port windows
+   Filtering a calculated value · port windows
 
-   Count operating days in the inclusive interval lo through hi. A reversed interval covers zero days. Call
-   this result value. Keep only records with value at least 4. Return id and value.
+   Set value to the number of operating days from lo through hi, including both endpoints. A
+   reversed interval covers zero days.
+   Keep each id and value at or above 4. Include the exact cutoff.
 
-   Write work.sl_result with id, value.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), value (number) */
 
-/* Related reading   Michael A. Raithel (2005)
-   The Basics of Using SAS Indexes
-   PDF page 5   https://support.sas.com/resources/papers/proceedings/proceedings/sugi30/247-30.pdf#page=5
-   A filter changes which rows survive. Check the exact cutoff separately from the rows above it.
-   Should a row exactly at the cutoff survive? */
+/* Related reading   Ian Whitlock (2007)
+   How to Think Through the SAS DATA Step
+   PDF page 11   https://support.sas.com/resources/papers/proceedings/proceedings/forum2007/208-2007.pdf#page=11
+   Follow the expression that evaluates a condition. The result can be stored, counted or used to
+   decide whether to write the row.
+   When does a subsetting condition evaluate a value calculated on the current row? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

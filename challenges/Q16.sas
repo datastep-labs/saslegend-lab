@@ -1,15 +1,17 @@
 /* Q16   6 kyu   The baggage desk
    User-defined formats
 
-   Define a numeric format and write its label to fare. Weight under 10 is Free, 10 through 20 is Basic, above 20 is Extra.
+   Define a numeric SAS format for weight in kg. Use Free below 10, Basic from 10 through 20
+   inclusive, and Extra above 20.
+   Store the formatted label as the character variable fare.
 
-   Use work.sl_bags. Create the following output.
-   work.sl_result   id, fare
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), fare (text) */
 
 /* Read first   Arthur L. Carpenter (2016)
    Building and Using User Defined Formats
    PDF page 3   https://support.sas.com/resources/papers/proceedings16/4021-2016.pdf#page=3
+   Inspect the examples of open and closed range endpoints. A boundary value should belong to
+   exactly one label.
    Where should the endpoints of adjacent ranges fall? */
 
 /* Prepared inputs */
@@ -46,13 +48,15 @@ QUIT;
    as you step to the next row. If you use a procedure, inspect its output in Libraries.
 */
 /* Your program */
-DATA work.sl_result;
-  SET work.sl_bags;
-  LENGTH fare $12;
-  /* Your code here */
-RUN;
+/* Your code here. Define the format, then create work.sl_result. */
 
 /* Test runner */
+%IF NOT %SYSFUNC(EXIST(work.sl_result)) %THEN %DO;
+  PROC SQL;
+    CREATE TABLE work.sl_result (id num, fare CHAR(64));
+  QUIT;
+%END;
+
 /* SASLegend checks */
 /* @assert clean_log */
 /* @assert row_count(work.sl_result, equals=5) */

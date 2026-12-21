@@ -1,11 +1,17 @@
 /* Q26   5 kyu   Beat the local average
    Correlated subqueries
 
-   Keep players whose score exceeds their own league mean. Exclude ties.
+   Keep players whose score is strictly above the mean of their own league. Include the player’s
+   score in that mean. Exclude anyone exactly at the mean.
 
-   Use work.sl_games. Create the following output.
-   work.sl_result   player, score
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   player (text), score (number) */
+
+/* Read first   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 11   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=11
+   Follow one individual score through the comparison with its own group mean. Work out what a score
+   equal to that mean should do.
+   When comparing one score with its own league mean, which records belong in the denominator? */
 
 /* Prepared inputs */
 DATA work.sl_games;

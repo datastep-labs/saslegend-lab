@@ -1,19 +1,19 @@
 /* Q567   5 kyu   Wind tunnel · Count once
-   Count once in wind tunnel
+   Distinct values and duplicates · wind tunnel
 
-   Calculate the range of the available speeds. A single observed speed has range zero. Call this result
-   value. Report each crew and its number of distinct values as kinds. Also return extras, the number of
-   rows left after subtracting one for each distinct value. Count zero as a value.
+   Calculate value as the difference between the highest and lowest known speeds in the row. A lone
+   speed has a range of zero.
+   For each crew, count distinct values as kinds. Set extras to the number of observations left
+   after keeping one of each value. Include zero as a value.
 
-   Write work.sl_result with crew, kinds, extras.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   crew (text), kinds (number), extras (number) */
 
-/* Related reading   Kirk Paul Lafler, Richann Jean Watson and Joshua M. Horstman (2023)
-   The Battle of the Titans: DATA Step versus PROC SQL
-   PDF page 12   https://www.wuss.org/proceedings/2023/WUSS-2023-Paper-155.pdf#page=12
-   Counting all rows and counting distinct values answer different questions. Their difference measures
-   excess observations.
-   How many extra observations does a value occurring three times contribute? */
+/* Related reading   Christianna Williams (2016)
+   Mastering Data Summarization with PROC SQL
+   PDF page 18   https://support.sas.com/resources/papers/proceedings16/6481-2016.pdf#page=18
+   Compare the number of selected records with the number of different identifiers. Repeated
+   identifiers tell you why the two counts diverge.
+   How can a count of rows and a count of distinct values disagree? */
 
 /* Prepared inputs */
 DATA work.sl_feed;

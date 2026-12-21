@@ -1,15 +1,17 @@
 /* Q13   5 kyu   A dozen months
    Arrays and indexing
 
-   Output one row for each recorded month, including zero sales. Keep shop, month_no and units.
+   Turn each shop’s monthly columns into rows. For each recorded month, return its number from 1 to
+   12 and its units.
+   Skip missing months and keep months with zero sales.
 
-   Use work.sl_yearly. Create the following output.
-   work.sl_result   shop, month_no, units
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   shop (text), month_no (number), units (number) */
 
 /* Read first   Arthur L. Carpenter (2012)
    Innovative Techniques: Doing More with Loops and Arrays
    PDF page 5   https://www.wuss.org/proceedings/2012/wuss2012.114.tt.pdf#page=5
+   Watch a single observation expand into several output rows. Pay attention to which values change
+   on successive loop iterations.
    Which months deserve an output row? */
 
 /* Prepared inputs */
@@ -44,9 +46,10 @@ QUIT;
    Libraries.
 */
 /* Your program */
-DATA work.sl_result;
+DATA work.sl_result(KEEP=shop month_no units);
   SET work.sl_yearly;
   LENGTH month_no units 8;
+  CALL MISSING(month_no, units);
   /* Your code here */
 RUN;
 

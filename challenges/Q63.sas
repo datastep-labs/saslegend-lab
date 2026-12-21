@@ -1,17 +1,18 @@
 /* Q63   5 kyu   A comma in the cargo
    Delimited records and quoted fields
 
-   Parse each raw record into a city, optional dock and numeric units. Commas inside double quotes belong to
-   the city. Remove the enclosing quotes and preserve a missing dock or unit count. Keep the original id.
+   Split raw into city, dock and numeric units. Commas inside a quoted city are part of the name.
+   Remove the surrounding double quotes.
+   Keep id. A missing dock stays blank, a missing unit count stays missing and zero is a valid
+   count.
 
-   Write work.sl_result with id, city, dock, units.
-   Choose Test or Attempt in SASLegend. */
+   Output work.sl_result   id (number), city (text), dock (text), units (number) */
 
 /* Read first   Andrew T. Kuligowski (2015)
    Using INFILE and INPUT Statements to Introduce External Data into SAS
    PDF page 11   https://saslexicon.org/PharmaSUG/2015/PharmaSUG-2015-HT07.pdf#page=11
-   A delimiter separates fields only outside quotation marks. Two delimiters in a row preserve an empty
-   position.
+   A delimiter separates fields only outside quotation marks. Two delimiters in a row preserve an
+   empty position.
    Which comma in the first record belongs to the city itself? */
 
 /* Prepared inputs */
