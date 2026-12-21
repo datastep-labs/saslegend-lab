@@ -1,5 +1,8 @@
-/* Q709   4 kyu   Token stacks · Against the crowd
+/* Q709   4 kyu   A ribbon that steals the show
    Comparing a row with its peers · token stacks
+
+   The festival photographer wants a ribbon longer than the other three at its stall average. Check
+   each order against the rest of the display.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

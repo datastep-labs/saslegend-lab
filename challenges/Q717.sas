@@ -1,5 +1,8 @@
-/* Q717   4 kyu   Billing boundaries · Count once
+/* Q717   4 kyu   The billing template shelf
    Distinct values and duplicates · billing boundaries
+
+   A clerk can reuse a statement layout whenever two contracts have the same number of renewals.
+   Count the new layouts and the reuse at each office.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

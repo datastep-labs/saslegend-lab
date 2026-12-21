@@ -1,5 +1,8 @@
-/* Q881   5 kyu   Printed serials · Local targets
+/* Q881   5 kyu   Bring out the zero stamps
    Many-to-one merge · printed serials
+
+   A buyer wants every numeric field to reach a minimum length. Decide how many zero stamps each
+   label still needs.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

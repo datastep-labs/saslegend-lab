@@ -1,5 +1,8 @@
-/* Q113   7 kyu   Judge panel · Three bands
+/* Q113   7 kyu   A place on the bubble
    Character length and categories · judge panel
+
+   The director can invite clear favorites straight back. Acts exactly at the boundary will get one
+   more chance before the final list.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

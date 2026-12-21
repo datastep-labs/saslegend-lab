@@ -1,5 +1,8 @@
-/* Q169   6 kyu   Battery limits · Above the floor
+/* Q169   6 kyu   Power for the water pumps
    Expanding one observation into many · battery limits
+
+   A field pump uses a fixed number of display units per full cycle. The operator needs a numbered
+   list of cycles each battery could power.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

@@ -1,5 +1,8 @@
-/* Q968   3 kyu   Night ferry · Paired rounds
+/* Q968   3 kyu   Two ferries leave on the bell
    Pairing by position · night ferry
+
+   The operator pairs first voyages, second voyages and so on. Which ferry spent more complete hours
+   at sea in each round?
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

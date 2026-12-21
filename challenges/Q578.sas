@@ -1,5 +1,8 @@
-/* Q578   4 kyu   Backup bids · Dense ladder
+/* Q578   4 kyu   A ranking by depth
    Dense ranking within groups · backup bids
+
+   An auction magazine ranks lots by their backup offers. Several lots can hold the same place when
+   the underbidders agreed on price.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

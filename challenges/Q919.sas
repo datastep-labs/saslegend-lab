@@ -1,5 +1,8 @@
-/* Q919   3 kyu   Badge suffixes · All close pairs
+/* Q919   3 kyu   A shared table at the fair
    Self-joins without duplicates · badge suffixes
+
+   The host wants to seat two parties of similar size opposite each other. Find all possible
+   introductions within each hall.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

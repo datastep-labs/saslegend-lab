@@ -1,5 +1,8 @@
-/* Q583   4 kyu   Dispatch delays · Dense ladder
+/* Q583   4 kyu   Send the worst waits upstairs
    Dense ranking within groups · dispatch delays
+
+   A supervisor reviews the longest backup delays first. Equal waits should come before the next
+   shorter wait without a gap in priority.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

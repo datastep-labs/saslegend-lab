@@ -1,5 +1,8 @@
-/* Q509   3 kyu   Night ferry · Sliding totals
+/* Q509   3 kyu   Three voyages between inspections
    Three-row moving windows · night ferry
+
+   An engineer checks total whole hours at sea over the latest three crossings. The first inspection
+   on a boat has only one trip to go on.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

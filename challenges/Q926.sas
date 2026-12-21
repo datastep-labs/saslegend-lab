@@ -1,5 +1,8 @@
-/* Q926   5 kyu   Padded codes · Local targets
+/* Q926   5 kyu   A new roll for the fare box
    Many-to-one merge · padded codes
+
+   A replacement fare box needs a minimum digit width. After stripping the previous printer’s
+   padding, work out how many new zeroes to add.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

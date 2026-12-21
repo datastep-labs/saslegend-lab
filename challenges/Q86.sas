@@ -1,5 +1,8 @@
-/* Q86   7 kyu   Ticket booth · Raw readings
+/* Q86   7 kyu   The family voucher
    Row calculation · ticket booth
+
+   A family saved one voucher for opening night. The cashier needs the amount due and cannot give
+   change on unused voucher credit.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

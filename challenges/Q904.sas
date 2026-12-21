@@ -1,5 +1,8 @@
-/* Q904   3 kyu   Radio bursts · All close pairs
+/* Q904   3 kyu   Two tapes in stereo
    Self-joins without duplicates · radio bursts
+
+   A sound artist plays recordings side by side. Find pairs from each station whose decoded call
+   counts are close enough for the installation.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

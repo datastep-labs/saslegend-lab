@@ -1,5 +1,8 @@
-/* Q563   5 kyu   Empty berths · Dense ladder
+/* Q563   5 kyu   Easiest place to park
    Dense ranking within groups · empty berths
+
+   The valet desk sends cars toward the bays with most vacancies first. Equally open sections should
+   have the same priority.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

@@ -1,5 +1,8 @@
-/* Q225   4 kyu   First anomaly · Nearest mark
+/* Q225   4 kyu   A jam by the guide pin
    Group minimum and ties · first anomaly
+
+   A mechanic suspects the guide pin is bending the cards. Which recorded stops come closest to its
+   position on each machine?
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

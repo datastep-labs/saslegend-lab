@@ -1,5 +1,8 @@
-/* Q898   4 kyu   Filename tails · Paired rounds
+/* Q898   4 kyu   The duel of the slides
    Pairing by position · filename tails
+
+   Two slide shows advance on the same bell. Compare the lengths of the names now on screen, one
+   matched slide at a time.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

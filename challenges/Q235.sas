@@ -1,5 +1,8 @@
-/* Q235   5 kyu   Mixed counters · Nearest mark
+/* Q235   5 kyu   The dress rehearsal crowd
    Group minimum and ties · mixed counters
+
+   The director wants a test audience close to the size of one acting class. All she has to go on
+   are the entrance counter slips.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

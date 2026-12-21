@@ -1,5 +1,8 @@
-/* Q534   3 kyu   Courier overlap · Sliding totals
+/* Q534   3 kyu   Three handovers on the books
    Three-row moving windows · courier overlap
+
+   A manager estimates training costs from the latest three driver pairs at each depot. Show the
+   total shared days after each rota arrives.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

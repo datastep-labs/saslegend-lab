@@ -1,5 +1,8 @@
-/* Q897   4 kyu   Filename tails · Silent crews
+/* Q897   4 kyu   One reel never arrived
    Outer joins with zero counts · filename tails
+
+   The lab counts captions reaching each reel’s review length. The distributor expects a line even
+   for the reel that got lost in transit.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

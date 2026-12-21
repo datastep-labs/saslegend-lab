@@ -1,5 +1,8 @@
-/* Q425   3 kyu   Printed serials · Longest stretch
+/* Q425   3 kyu   When the reader stayed online
    Consecutive qualifying rows · printed serials
+
+   A short serial sends the reader back to manual entry. Find the longest stretch each desk worked
+   without that interruption.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

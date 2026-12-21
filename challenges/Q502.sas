@@ -1,5 +1,8 @@
-/* Q502   6 kyu   Watch changes · Running line
+/* Q502   6 kyu   The overnight payroll
    Running totals by group · watch changes
+
+   Each night begins at midnight and the harbour pays for complete hours until relief arrives.
+   Update each post’s accumulated hours after every shift.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    In increasing id order within each crew, add each value to a running balance. Start at zero for

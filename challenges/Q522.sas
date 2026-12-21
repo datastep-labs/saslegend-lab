@@ -1,5 +1,8 @@
-/* Q522   6 kyu   Year tracker · Running line
+/* Q522   6 kyu   A page for every day
    Running totals by group · year tracker
+
+   A diary workshop prints a page for every day from New Year through each customer’s chosen date.
+   Reconstruct the total print run at each press.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

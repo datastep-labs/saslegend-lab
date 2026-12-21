@@ -1,5 +1,8 @@
-/* Q962   3 kyu   Watch changes · Silent crews
+/* Q962   3 kyu   The empty lighthouse
    Outer joins with zero counts · watch changes
+
+   The coastguard counts handovers at or beyond each post’s late hour. One lighthouse is out of
+   service but is still on the roster.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Start with all crews in work.sl_rules. For each crew, count the records meeting or exceeding its

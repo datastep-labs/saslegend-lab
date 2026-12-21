@@ -1,5 +1,8 @@
-/* Q840   2 kyu   Loaded pallets · Limited capacity
+/* Q840   2 kyu   The carrier’s bonus pool
    Greedy allocation within groups · loaded pallets
+
+   The carrier pays one point per full percentage on a pallet. Award whole bonuses in order of fill
+   while each crew has funds left.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

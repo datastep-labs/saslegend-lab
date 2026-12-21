@@ -1,5 +1,8 @@
-/* Q730   3 kyu   Days left · Winner and reserve
+/* Q730   3 kyu   Two dates to open the fair
    Stable tie-breaking and selection · days left
+
+   The fair must close on the last day of the month. Pick the two opening dates per town that leave
+   the most trading days afterwards.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

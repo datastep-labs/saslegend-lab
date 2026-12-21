@@ -1,5 +1,8 @@
-/* Q602   4 kyu   Clockwise dial · Count once
+/* Q602   4 kyu   Which lamps actually lit?
    Distinct values and duplicates · clockwise dial
+
+   A lamp marks every distinct dial position reached. The electrician wants the number lit and how
+   often a spin revisited one.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

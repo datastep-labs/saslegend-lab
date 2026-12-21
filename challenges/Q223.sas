@@ -1,5 +1,8 @@
-/* Q223   6 kyu   First anomaly · Three bands
+/* Q223   6 kyu   Before or after the seam?
    Character length and categories · first anomaly
+
+   A roller leaves a seam at a known position. Group the first fault readings around that mark,
+   keeping the zero reading in the low group.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

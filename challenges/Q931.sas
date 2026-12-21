@@ -1,5 +1,8 @@
-/* Q931   5 kyu   Hidden vowels · Local targets
+/* Q931   5 kyu   One vowel away from a prize
    Many-to-one merge · hidden vowels
+
+   Each team has its own challenge number. Show how many extra vowel tiles each child would need to
+   claim the prize.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

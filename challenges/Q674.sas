@@ -1,5 +1,8 @@
-/* Q674   4 kyu   Radio bursts · Against the crowd
+/* Q674   4 kyu   A signal above its neighbors
    Comparing a row with its peers · radio bursts
+
+   The engineer wants recordings with more calls than the other three at that post average. Avoid
+   letting a strong tape lift its own benchmark.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

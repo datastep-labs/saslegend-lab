@@ -1,5 +1,8 @@
-/* Q376   6 kyu   Loaded pallets · Previous record
+/* Q376   6 kyu   After a change of cartons
    Previous observations and group boundaries · loaded pallets
+
+   The packing team switched to a new carton size. Track the gain or loss in percentage points
+   between successive pallets.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

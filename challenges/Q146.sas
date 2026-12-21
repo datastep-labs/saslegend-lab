@@ -1,5 +1,8 @@
-/* Q146   6 kyu   Loaded pallets · Raw readings
+/* Q146   6 kyu   How full is the load?
    Row calculation · loaded pallets
+
+   The driver’s tablet shows whole percentages. The warehouse measures each pallet in units and
+   loads different pallet sizes on the same truck.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

@@ -1,5 +1,8 @@
-/* Q786   5 kyu   Radio towers · Local targets
+/* Q786   5 kyu   How many repairs remain?
    Many-to-one merge · radio towers
+
+   Districts have different coverage commitments. The field crew wants to know how many additional
+   receivers must answer at each site.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

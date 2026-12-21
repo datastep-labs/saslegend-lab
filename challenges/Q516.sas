@@ -1,5 +1,8 @@
-/* Q516   6 kyu   Harvest seasons · Previous record
+/* Q516   6 kyu   The seasonal shelf
    Previous observations and group boundaries · harvest seasons
+
+   A storekeeper moves a sign between four shelves numbered by harvest quarter. Show how far it
+   travels between successive crates in each barn.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

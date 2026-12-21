@@ -1,5 +1,8 @@
-/* Q326   6 kyu   Radio towers · Previous record
+/* Q326   6 kyu   A voice returns
    Previous observations and group boundaries · radio towers
+
+   A technician listened for receivers again after each repair. Which visits brought more voices
+   back and which lost contact?
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

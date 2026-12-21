@@ -1,5 +1,8 @@
-/* Q596   6 kyu   Spare tiles · Spread report
+/* Q596   6 kyu   Predicting leftover pieces
    Group extremes · spare tiles
+
+   The tile supplier is planning reusable boxes. How much does the number of spares vary between
+   jobs for each crew?
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

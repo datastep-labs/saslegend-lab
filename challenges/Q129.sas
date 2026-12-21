@@ -1,5 +1,8 @@
-/* Q129   6 kyu   Parcel batches · Above the floor
+/* Q129   6 kyu   Convoys with an escort
    Expanding one observation into many · parcel batches
+
+   Each escort handles a fixed group of trucks. Produce one departure slip per complete convoy and
+   leave spare trucks for the next run.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

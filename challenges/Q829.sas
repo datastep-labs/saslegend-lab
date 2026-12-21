@@ -1,5 +1,8 @@
-/* Q829   3 kyu   Spare tiles · All close pairs
+/* Q829   3 kyu   A matched border
    Self-joins without duplicates · spare tiles
+
+   The decorator wants two packets of spares with closely matching counts. Suggest pairs she can use
+   on opposite sides of a doorway.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

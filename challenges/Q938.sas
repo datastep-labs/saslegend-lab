@@ -1,5 +1,8 @@
-/* Q938   4 kyu   Token stacks · Paired rounds
+/* Q938   4 kyu   A race between print stalls
    Pairing by position · token stacks
+
+   Both vendors finish an order on each bell. Compare their printed lengths at every bell to find
+   the busier machine.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

@@ -1,5 +1,8 @@
-/* Q729   3 kyu   Days left · Against the crowd
+/* Q729   3 kyu   An unusually early order
    Comparing a row with its peers · days left
+
+   A supervisor wants orders with more days to spare than the rest of the batch average. Leave each
+   order out while calculating its benchmark.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

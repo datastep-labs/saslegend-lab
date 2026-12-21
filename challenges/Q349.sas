@@ -1,5 +1,8 @@
-/* Q349   3 kyu   Backup bids · Sliding totals
+/* Q349   3 kyu   Three hammers later
    Three-row moving windows · backup bids
+
+   The manager follows the combined backup offers from the last three lots. A record price earlier
+   in the auction should eventually fall away.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

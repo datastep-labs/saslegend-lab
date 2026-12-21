@@ -1,5 +1,8 @@
-/* Q382   6 kyu   Score recovery · Running line
+/* Q382   6 kyu   The real running score
    Running totals by group · score recovery
+
+   A replay has overturned several results on the match board. Bring each team’s running total up to
+   date from the official records.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

@@ -1,5 +1,8 @@
-/* Q810   2 kyu   Backup bids · Limited capacity
+/* Q810   2 kyu   A fund for returned lots
    Greedy allocation within groups · backup bids
+
+   A dealer will buy back whole lots at their second bid. Start with the highest price and use each
+   room’s fund as far as it goes.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

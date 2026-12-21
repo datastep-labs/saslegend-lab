@@ -1,5 +1,8 @@
-/* Q778   4 kyu   Ticket booth · Paired rounds
+/* Q778   4 kyu   The matinee contest
    Pairing by position · ticket booth
+
+   Two counters are competing on revenue per sale. Compare their first bookings, then their second,
+   so time of arrival stays out of the contest.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

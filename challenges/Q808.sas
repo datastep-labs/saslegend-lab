@@ -1,5 +1,8 @@
-/* Q808   3 kyu   Backup bids · Paired rounds
+/* Q808   3 kyu   Competing auction houses
    Pairing by position · backup bids
+
+   Two auctioneers are selling comparable lots in the same order. Whose second bidder offers more at
+   each turn of the hammer?
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

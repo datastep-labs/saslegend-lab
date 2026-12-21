@@ -1,5 +1,8 @@
-/* Q179   6 kyu   Crate tariffs · Above the floor
+/* Q179   6 kyu   Pay in freight stamps
    Expanding one observation into many · crate tariffs
+
+   A shipper can settle full blocks of charges with freight stamps. Make one numbered record per
+   stamp and leave the balance for cash.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

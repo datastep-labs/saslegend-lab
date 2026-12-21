@@ -1,5 +1,8 @@
-/* Q947   3 kyu   Billing boundaries · Silent crews
+/* Q947   3 kyu   The branch with no contracts
    Outer joins with zero counts · billing boundaries
+
+   A manager compares contracts reaching the loyalty threshold. One branch has yet to open an
+   account and must still appear in the report.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

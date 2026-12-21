@@ -1,5 +1,8 @@
-/* Q351   6 kyu   Dispatch delays · Previous record
+/* Q351   6 kyu   What changed after the road reopened?
    Previous observations and group boundaries · dispatch delays
+
+   The office wants the movement in standby time from one dispatch to the next. A negative change
+   could be good news.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

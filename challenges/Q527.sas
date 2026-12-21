@@ -1,5 +1,8 @@
-/* Q527   6 kyu   Port windows · Running line
+/* Q527   6 kyu   Berth days for hire
    Running totals by group · port windows
+
+   The port sells time on several berths, sometimes on the same dates. Keep a running total of berth
+   days offered by each harbour office.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

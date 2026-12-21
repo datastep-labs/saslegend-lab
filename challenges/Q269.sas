@@ -1,5 +1,8 @@
-/* Q269   6 kyu   Days left · Above the floor
+/* Q269   6 kyu   A room for weekly classes
    Expanding one observation into many · days left
+
+   A community hall can fit complete blocks of classes between registration day and month end.
+   Number the blocks it can offer each new group.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

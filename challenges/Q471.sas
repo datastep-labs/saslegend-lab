@@ -1,5 +1,8 @@
-/* Q471   6 kyu   Hidden vowels · Previous record
+/* Q471   6 kyu   Did that word help?
    Previous observations and group boundaries · hidden vowels
+
+   A word game announcer reports the change in points after each turn. The first turn on a fresh
+   board has nothing to compare with.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

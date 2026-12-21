@@ -1,5 +1,8 @@
-/* Q982   3 kyu   Year tracker · Silent crews
+/* Q982   3 kyu   A watchtower without a sighting
    Outer joins with zero counts · year tracker
+
+   A ranger counts sightings from the agreed point in the calendar onwards. The tower with an empty
+   log needs to be included in the return.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

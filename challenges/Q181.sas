@@ -1,5 +1,8 @@
-/* Q181   7 kyu   Laser gates · Raw readings
+/* Q181   7 kyu   The first beam to break
    Row calculation · laser gates
+
+   A runner crossed a training lane lined with beams. The timing crew needs the position of the
+   first break, even if the logger changed case.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

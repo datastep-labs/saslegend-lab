@@ -1,5 +1,8 @@
-/* Q866   4 kyu   Crate tariffs · Local targets
+/* Q866   4 kyu   An allowance left on the invoice
    Many-to-one merge · crate tariffs
+
+   A carrier offers a discount above a minimum bill for each customer group. How much more would
+   each bill need to reach it?
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

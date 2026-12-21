@@ -1,5 +1,8 @@
-/* Q619   4 kyu   Tide changes · Against the crowd
+/* Q619   4 kyu   An exceptional turn of the tide
    Comparing a row with its peers · tide changes
+
+   A harbor pilot has flagged one change as unusual. Compare each movement with the other recorded
+   movements at that pier.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

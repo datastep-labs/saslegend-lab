@@ -1,5 +1,8 @@
-/* Q206   7 kyu   Filename tails · Raw readings
+/* Q206   7 kyu   The tiny camera screen
    Row calculation · filename tails
+
+   A photographer sees just the last part of each path on a camera screen. Measure what must fit,
+   including names made entirely of digits.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

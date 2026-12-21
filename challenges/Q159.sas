@@ -1,5 +1,8 @@
-/* Q159   6 kyu   Tide changes · Above the floor
+/* Q159   6 kyu   Rungs on the dock ladder
    Expanding one observation into many · tide changes
+
+   A dock worker marks one rung for every full interval the water travels. Number the rungs crossed
+   on each watch.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

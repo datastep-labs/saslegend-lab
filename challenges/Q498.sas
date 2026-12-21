@@ -1,5 +1,8 @@
-/* Q498   4 kyu   Days left · New records
+/* Q498   4 kyu   The most time to spare
    Retained maxima · days left
+
+   An editor files the first issue at each desk and any later issue that left more spare days before
+   month end. Rebuild that collection.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

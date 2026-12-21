@@ -1,5 +1,8 @@
-/* Q529   3 kyu   Port windows · Sliding totals
+/* Q529   3 kyu   The latest three charter offers
    Three-row moving windows · port windows
+
+   A broker reports the sum of days available across the latest three offers from each harbour.
+   Count each berth separately, even on shared dates.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

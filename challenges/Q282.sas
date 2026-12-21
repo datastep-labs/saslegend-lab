@@ -1,5 +1,8 @@
-/* Q282   6 kyu   Market weeks · On the line
+/* Q282   6 kyu   The late-week street closure
    Filtering a calculated value · market weeks
+
+   Traffic is diverted for market days from a given point in the week. Which traders need a
+   diversion notice with their booking?
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

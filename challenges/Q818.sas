@@ -1,5 +1,8 @@
-/* Q818   4 kyu   Parcel batches · Paired rounds
+/* Q818   4 kyu   Parallel dispatch windows
    Pairing by position · parcel batches
+
+   The depots release batches in matching windows. Determine which depot sent more trucks in every
+   round and by what margin.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

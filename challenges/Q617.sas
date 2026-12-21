@@ -1,5 +1,8 @@
-/* Q617   5 kyu   Tide changes · Count once
+/* Q617   5 kyu   How many rope settings?
    Distinct values and duplicates · tide changes
+
+   The dockmaster keeps a rope setting for every distinct amount of movement. Several watches may
+   call for exactly the same setting.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

@@ -1,5 +1,8 @@
-/* Q928   4 kyu   Padded codes · Paired rounds
+/* Q928   4 kyu   The printers face off
    Pairing by position · padded codes
+
+   Two reconstructed presses print a ticket at every turn. Which one produced a wider number after
+   the dispensable zeroes came off?
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

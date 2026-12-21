@@ -1,5 +1,8 @@
-/* Q151   7 kyu   Score recovery · Raw readings
+/* Q151   7 kyu   A zero on the last scorecard
    Row calculation · score recovery
+
+   The referee has a first attempt, a replay and a final verdict. A real zero on the latest card
+   must settle the event.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

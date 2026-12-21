@@ -1,5 +1,8 @@
-/* Q957   3 kyu   Days left · Silent crews
+/* Q957   3 kyu   A quiet month at the ticket office
    Outer joins with zero counts · days left
+
+   The director wants a count of passes offering enough remaining days to qualify for promotion. A
+   branch with no sales still needs a row.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

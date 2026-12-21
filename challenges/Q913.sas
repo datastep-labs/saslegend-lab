@@ -1,5 +1,8 @@
-/* Q913   3 kyu   First anomaly · Paired rounds
+/* Q913   3 kyu   Two readers in slow motion
    Pairing by position · first anomaly
+
+   A camera films both feeders in rounds. Compare where they reported their first faults and show
+   which reading was higher.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

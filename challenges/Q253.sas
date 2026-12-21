@@ -1,5 +1,8 @@
-/* Q253   7 kyu   Calendar nights · Three bands
+/* Q253   7 kyu   A linen pack for every stay
    Character length and categories · calendar nights
+
+   The housekeeper packs linen for a standard stay. Which bookings leave clean sets behind and which
+   will need a second visit?
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Give each id a band of LOW below 6, AT for exactly 6 and HIGH above 6. Keep only id and band.

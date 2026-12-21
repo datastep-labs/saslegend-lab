@@ -1,5 +1,8 @@
-/* Q104   6 kyu   Empty berths · Above the floor
+/* Q104   6 kyu   Park the vans together
    Expanding one observation into many · empty berths
+
+   The van rental desk books groups of spaces in a single lot. Each complete reservation needs a
+   separate line on the driver sheet.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

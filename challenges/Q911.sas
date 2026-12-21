@@ -1,5 +1,8 @@
-/* Q911   4 kyu   First anomaly · Local targets
+/* Q911   4 kyu   A reference point on the belt
    Many-to-one merge · first anomaly
+
+   Each machine has a painted reference mark. How far short of the mark is each stop reading,
+   including the zero reading?
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

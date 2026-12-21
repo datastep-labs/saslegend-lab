@@ -1,5 +1,8 @@
-/* Q825   3 kyu   Bakery trays · Limited capacity
+/* Q825   3 kyu   Space on the cooling carts
    Greedy allocation within groups · bakery trays
+
+   Each kitchen has limited tray spaces. Cool the biggest complete batches first, then fit smaller
+   batches around them without splitting a bake.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

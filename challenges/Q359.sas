@@ -1,5 +1,8 @@
-/* Q359   4 kyu   Parcel batches · Sliding totals
+/* Q359   4 kyu   Three waves of traffic
    Three-row moving windows · parcel batches
+
+   A town counts vehicles across the latest three dispatches to plan temporary signals. The first
+   dispatch of a shift still needs a reading.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

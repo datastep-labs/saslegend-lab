@@ -1,5 +1,8 @@
-/* Q293   6 kyu   Year tracker · Three bands
+/* Q293   6 kyu   The anniversary edition
    Character length and categories · year tracker
+
+   An editor marks a special page in every yearly diary. Decide which entries appear before the
+   page, on it and after it.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

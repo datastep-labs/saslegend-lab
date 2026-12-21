@@ -1,5 +1,8 @@
-/* Q327   6 kyu   Radio towers · Running line
+/* Q327   6 kyu   A page in the radio log
    Running totals by group · radio towers
+
+   Two teams collect a ticket for every receiver that responds. The supervisor needs a running
+   ticket count for each team.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

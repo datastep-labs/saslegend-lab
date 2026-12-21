@@ -1,5 +1,8 @@
-/* Q959   2 kyu   Days left · All close pairs
+/* Q959   2 kyu   A mailing date for two offers
    Self-joins without duplicates · days left
+
+   A printer wants to pair orders with similar amounts of time left to run. Which pairs from each
+   office are worth considering?
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

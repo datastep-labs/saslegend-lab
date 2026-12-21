@@ -1,5 +1,8 @@
-/* Q136   7 kyu   Spare tiles · Raw readings
+/* Q136   7 kyu   The mosaic box
    Row calculation · spare tiles
+
+   A tiler keeps the leftovers after laying complete rows. The school wants to know what will be
+   available for its mosaic.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

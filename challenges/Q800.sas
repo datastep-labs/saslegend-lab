@@ -1,5 +1,8 @@
-/* Q800   3 kyu   Wind tunnel · Limited capacity
+/* Q800   3 kyu   Replay time on the fan rig
    Greedy allocation within groups · wind tunnel
+
+   The lab charges one credit per unit of speed swing. Replay the most demanding runs first and fit
+   smaller trials into the remaining credit.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

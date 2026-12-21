@@ -1,5 +1,8 @@
-/* Q544   4 kyu   Freight desk · Against the crowd
+/* Q544   4 kyu   Worth a second look
    Comparing a row with its peers · freight desk
+
+   A foreman suspects one delivery is unusually large. He wants to compare it with the other
+   shipments that crew handled.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

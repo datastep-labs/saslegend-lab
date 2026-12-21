@@ -1,5 +1,8 @@
-/* Q334   4 kyu   Empty berths · Sliding totals
+/* Q334   4 kyu   Three rows ahead
    Three-row moving windows · empty berths
+
+   A driver can see the next three rows on a small screen. The attendant wants the available spaces
+   in just that moving stretch.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

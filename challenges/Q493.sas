@@ -1,5 +1,8 @@
-/* Q493   4 kyu   Member milestones · New records
+/* Q493   4 kyu   The longest-serving sailor so far
    Retained maxima · member milestones
+
+   An announcer introduces the first sailor and any later arrival who has served longer than
+   everyone already aboard. Which names get called?
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

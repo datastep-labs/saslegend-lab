@@ -1,5 +1,8 @@
-/* Q776   5 kyu   Ticket booth · Local targets
+/* Q776   5 kyu   A few euros short
    Many-to-one merge · ticket booth
+
+   Each booth has a different promotion. The cashier wants to tell each party how much more it would
+   take to qualify.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

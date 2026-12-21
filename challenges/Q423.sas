@@ -1,5 +1,8 @@
-/* Q423   5 kyu   Printed serials · New records
+/* Q423   5 kyu   The longest number so far
    Retained maxima · printed serials
+
+   A printer keeps a test sheet whenever a new serial needs more numeric wheels than any earlier one
+   on that line.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

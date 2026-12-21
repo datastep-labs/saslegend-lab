@@ -1,5 +1,8 @@
-/* Q888   4 kyu   Street signs · Paired rounds
+/* Q888   4 kyu   Painters at opposite ends
    Pairing by position · street signs
+
+   Crews start at opposite ends of town. At each stop, compare their lettering work and report how
+   far apart the two loads are.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

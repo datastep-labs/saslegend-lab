@@ -1,5 +1,8 @@
-/* Q524   3 kyu   Year tracker · Sliding totals
+/* Q524   3 kyu   Three orders at the bindery
    Three-row moving windows · year tracker
+
+   Each customer orders a journal from New Year to a chosen date. Count the pages needed for the
+   latest three orders on each binding machine.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

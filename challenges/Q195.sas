@@ -1,5 +1,8 @@
-/* Q195   5 kyu   Printed serials · Nearest mark
+/* Q195   5 kyu   A label for the trade show
    Group minimum and ties · printed serials
+
+   Sales wants a real serial that best fills the demo display. If two labels are equally close, the
+   designer wants to see both.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

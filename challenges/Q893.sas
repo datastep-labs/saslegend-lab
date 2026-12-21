@@ -1,5 +1,8 @@
-/* Q893   4 kyu   Route depth · Paired rounds
+/* Q893   4 kyu   The shortcut race
    Pairing by position · route depth
+
+   Two teams are testing rival menus. For every matching task, show which route requires more steps
+   and the size of the difference.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

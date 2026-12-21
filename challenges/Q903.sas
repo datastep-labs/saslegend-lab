@@ -1,5 +1,8 @@
-/* Q903   4 kyu   Radio bursts · Paired rounds
+/* Q903   4 kyu   The antenna trial
    Pairing by position · radio bursts
+
+   Two aerials listen to the same series of calls. Compare the successful counts recording by
+   recording and name a winner when possible.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

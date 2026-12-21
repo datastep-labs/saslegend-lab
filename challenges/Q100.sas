@@ -1,5 +1,8 @@
-/* Q100   5 kyu   Radio towers · Nearest mark
+/* Q100   5 kyu   A tower for the rehearsal
    Group minimum and ties · radio towers
+
+   The emergency broadcast rehearsal needs a site close to normal coverage. Each district should
+   nominate every equally suitable tower.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

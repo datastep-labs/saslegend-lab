@@ -1,5 +1,8 @@
-/* Q386   6 kyu   Tide changes · Previous record
+/* Q386   6 kyu   A change in the swell
    Previous observations and group boundaries · tide changes
+
+   The crew wants to see whether tidal movements themselves grew larger or smaller from watch to
+   watch. Compare sizes on the same shoreline.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

@@ -1,5 +1,8 @@
-/* Q670   4 kyu   Filename tails · Winner and reserve
+/* Q670   4 kyu   Two cards to test the projector
    Stable tie-breaking and selection · filename tails
+
+   The crew wants the two longest captions in each reel for a dry run. Fix the projection order even
+   if both have the same width.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

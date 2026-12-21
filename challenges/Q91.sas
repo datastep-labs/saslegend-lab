@@ -1,5 +1,8 @@
-/* Q91   7 kyu   Rain gauges · Raw readings
+/* Q91   7 kyu   Three trips to the gauge
    Row calculation · rain gauges
+
+   A gardener checks each rain gauge at dawn, noon and dusk. The council credits only rain that
+   someone actually recorded.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

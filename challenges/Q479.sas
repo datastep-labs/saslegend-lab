@@ -1,5 +1,8 @@
-/* Q479   4 kyu   Token stacks · Sliding totals
+/* Q479   4 kyu   Three ribbons in the drying rack
    Three-row moving windows · token stacks
+
+   The rack carries up to three successive ribbons from a press. Calculate their combined printed
+   length as the jobs come off the roller.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

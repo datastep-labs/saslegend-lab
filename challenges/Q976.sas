@@ -1,5 +1,8 @@
-/* Q976   5 kyu   Harvest seasons · Local targets
+/* Q976   5 kyu   A gap in the supply calendar
    Many-to-one merge · harvest seasons
+
+   Each mill begins its new contract in a different quarter. Count how many quarters early a batch
+   arrived, ignoring any delay after the opening.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

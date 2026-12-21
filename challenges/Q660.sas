@@ -1,5 +1,8 @@
-/* Q660   4 kyu   Street signs · Winner and reserve
+/* Q660   4 kyu   The two showcase streets
    Stable tie-breaking and selection · street signs
+
+   A local paper has room for two signs per district. Feature the most lettering and keep a second
+   candidate in case the picture fails.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

@@ -1,5 +1,8 @@
-/* Q650   3 kyu   Echo chamber · Winner and reserve
+/* Q650   3 kyu   Two recordings for the architect
    Stable tie-breaking and selection · echo chamber
+
+   Each venue must send its two longest echo samples to the architect. Give priority to the first
+   recording if the lengths match.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

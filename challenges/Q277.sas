@@ -1,5 +1,8 @@
-/* Q277   6 kyu   Night ferry · On the line
+/* Q277   6 kyu   Serve breakfast at sea
    Filtering a calculated value · night ferry
+
+   The galley opens for breakfast only on crossings long enough to earn the service. Some of those
+   voyages end on the following morning.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

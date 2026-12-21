@@ -1,5 +1,8 @@
-/* Q173   7 kyu   Solar panels · Three bands
+/* Q173   7 kyu   A dial in the control shed
    Character length and categories · solar panels
+
+   The control room compares whole readings with a target on the dial. Panels exactly at the target
+   need a separate signal.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

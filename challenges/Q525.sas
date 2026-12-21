@@ -1,5 +1,8 @@
-/* Q525   2 kyu   Year tracker · Longest stretch
+/* Q525   2 kyu   Spring came late again
    Consecutive qualifying rows · year tracker
+
+   A gardener longs for an early blossom after several seasons of waiting. Find the longest sequence
+   of late first blooms in each register.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

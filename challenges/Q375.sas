@@ -1,5 +1,8 @@
-/* Q375   2 kyu   Clockwise dial · Longest stretch
+/* Q375   2 kyu   A lucky streak at the fair
    Consecutive qualifying rows · clockwise dial
+
+   A prize depends on consecutive landings in the high-scoring sector. When did each team’s longest
+   streak begin?
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

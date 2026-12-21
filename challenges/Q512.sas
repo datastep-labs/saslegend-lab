@@ -1,5 +1,8 @@
-/* Q512   6 kyu   Market weeks · Running line
+/* Q512   6 kyu   A week of market rewards
    Running totals by group · market weeks
+
+   A stall gives a customer one stamp on Sunday, two on Monday and so on. Keep a running count of
+   the stamps each stall hands out.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

@@ -1,5 +1,8 @@
-/* Q200   5 kyu   Street signs · Nearest mark
+/* Q200   5 kyu   A sample for the planning board
    Group minimum and ties · street signs
+
+   The board wants a street name as close as possible to the proposed lettering allowance. Give each
+   district a fair choice of examples.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

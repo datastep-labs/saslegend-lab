@@ -1,5 +1,8 @@
-/* Q226   7 kyu   Badge suffixes · Raw readings
+/* Q226   7 kyu   The number on the lanyard
    Row calculation · badge suffixes
+
+   Exhibitors print badges in several styles. The fair counts meal vouchers from the final number on
+   each badge, however many codes come first.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

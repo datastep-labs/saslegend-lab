@@ -1,5 +1,8 @@
-/* Q374   3 kyu   Clockwise dial · Sliding totals
+/* Q374   3 kyu   Three turns on the wheel
    Three-row moving windows · clockwise dial
+
+   The booth advertises a rolling prize based on the latest three spins. A newcomer gets credit for
+   the turns already taken.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

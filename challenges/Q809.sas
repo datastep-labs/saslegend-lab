@@ -1,5 +1,8 @@
-/* Q809   2 kyu   Backup bids · All close pairs
+/* Q809   2 kyu   A paired appraisal
    Self-joins without duplicates · backup bids
+
+   A valuer is looking for pairs of lots whose backup prices were close. The same two pieces should
+   never be appraised twice.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

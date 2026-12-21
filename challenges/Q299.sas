@@ -1,5 +1,8 @@
-/* Q299   6 kyu   Port windows · Above the floor
+/* Q299   6 kyu   Crane hire in blocks
    Expanding one observation into many · port windows
+
+   A crane company hires out equipment for full blocks of days. List the numbered blocks that fit
+   inside each separate operating window.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

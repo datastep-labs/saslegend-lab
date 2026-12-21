@@ -1,5 +1,8 @@
-/* Q259   6 kyu   Billing boundaries · Above the floor
+/* Q259   6 kyu   The loyalty booklet
    Expanding one observation into many · billing boundaries
+
+   The box office gives a voucher for each complete bundle of monthly renewals. Print the voucher
+   numbers for individual contracts before the post leaves.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

@@ -1,5 +1,8 @@
-/* Q740   3 kyu   Night ferry · Winner and reserve
+/* Q740   3 kyu   A captain’s two longest nights
    Stable tie-breaking and selection · night ferry
+
+   An interviewer asks each captain to bring the log of the longest trip and one other long voyage
+   in case the first log is unreadable.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

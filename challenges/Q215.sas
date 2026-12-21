@@ -1,5 +1,8 @@
-/* Q215   5 kyu   Radio bursts · Nearest mark
+/* Q215   5 kyu   Find the reference signal
    Group minimum and ties · radio bursts
+
+   A technician needs one or more samples close to the calibration count at each post. Static can
+   push a recording to either side.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

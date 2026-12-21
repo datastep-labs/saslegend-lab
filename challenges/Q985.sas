@@ -1,5 +1,8 @@
-/* Q985   2 kyu   Year tracker · Limited capacity
+/* Q985   2 kyu   The paper mill’s last delivery
    Greedy allocation within groups · year tracker
+
+   The bindery prints diaries beginning on New Year’s Day. With limited pages at each press, try the
+   thickest orders first and then any others that fit.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

@@ -1,5 +1,8 @@
-/* Q288   7 kyu   Harvest seasons · Three bands
+/* Q288   7 kyu   The mill changes hands
    Character length and categories · harvest seasons
+
+   In the handover quarter both millers share the proceeds. Which harvests belong to the old miller,
+   both millers or the new one?
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

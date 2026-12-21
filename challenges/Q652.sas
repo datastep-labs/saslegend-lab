@@ -1,5 +1,8 @@
-/* Q652   5 kyu   Printed serials · Count once
+/* Q652   5 kyu   How many dies to order?
    Distinct values and duplicates · printed serials
+
+   Each numeric field length needs its own die. The foreman can reuse a die for any number of labels
+   of the same length.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

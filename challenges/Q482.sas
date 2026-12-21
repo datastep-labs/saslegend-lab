@@ -1,5 +1,8 @@
-/* Q482   6 kyu   Calendar nights · Running line
+/* Q482   6 kyu   The tour operator’s account
    Running totals by group · calendar nights
+
+   A tour operator pays by the night and keeps a separate tab at each inn. The owner wants every
+   subtotal checked before sending the invoice.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    In increasing id order within each crew, add each value to a running balance. Start at zero for

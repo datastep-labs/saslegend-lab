@@ -1,5 +1,8 @@
-/* Q820   3 kyu   Parcel batches · Limited capacity
+/* Q820   3 kyu   A shortfall of drivers
    Greedy allocation within groups · parcel batches
+
+   There are fewer drivers than trucks today. Try to release the largest batches first, sending each
+   shipment in full or leaving it behind.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

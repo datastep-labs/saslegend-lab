@@ -1,5 +1,8 @@
-/* Q166   7 kyu   Battery limits · Raw readings
+/* Q166   7 kyu   The battery that read eleven
    Row calculation · battery limits
+
+   A new scooter display has nine levels from zero to eight. Some old sensors report impossible
+   numbers and others send nothing.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

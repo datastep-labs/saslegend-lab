@@ -1,5 +1,8 @@
-/* Q218   6 kyu   Abandoned bins · Three bands
+/* Q218   6 kyu   The van door test
    Character length and categories · abandoned bins
+
+   A van carries one standard rack across its floor. Mark which racks leave room, sit flush or need
+   a different vehicle.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

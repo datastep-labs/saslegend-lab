@@ -1,5 +1,8 @@
-/* Q105   5 kyu   Empty berths · Nearest mark
+/* Q105   5 kyu   The least wasted space
    Group minimum and ties · empty berths
+
+   The events team has a target number of empty bays for a trial. Which counts come closest without
+   favoring either side of the target?
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

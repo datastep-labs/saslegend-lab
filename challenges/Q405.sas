@@ -1,5 +1,8 @@
-/* Q405   3 kyu   Solar panels · Longest stretch
+/* Q405   3 kyu   A spell above the target
    Consecutive qualifying rows · solar panels
+
+   The facility manager wants a stretch of dependable solar power. Find the longest sequence of
+   rounded readings meeting the commitment.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

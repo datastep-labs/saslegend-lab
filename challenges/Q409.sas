@@ -1,5 +1,8 @@
-/* Q409   3 kyu   Crate tariffs · Sliding totals
+/* Q409   3 kyu   Three crates on the manifest
    Three-row moving windows · crate tariffs
+
+   The forwarder checks the combined bill for the latest three crates. A new customer’s first crate
+   begins a fresh account.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

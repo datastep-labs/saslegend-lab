@@ -1,5 +1,8 @@
-/* Q580   3 kyu   Backup bids · Winner and reserve
+/* Q580   3 kyu   Two lots to bring back
    Stable tie-breaking and selection · backup bids
+
+   A dealer can return two pieces from each room to a special sale. Choose the ones with the
+   strongest offers in reserve.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

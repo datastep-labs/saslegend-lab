@@ -1,5 +1,8 @@
-/* Q768   4 kyu   Signal quorum · Dense ladder
+/* Q768   4 kyu   Choose a flight for replay
    Dense ranking within groups · signal quorum
+
+   The press officer wants the clearest flights shown first. Give tests heard by the same number of
+   receivers an equal place in the running order.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

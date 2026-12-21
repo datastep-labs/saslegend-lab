@@ -1,5 +1,8 @@
-/* Q790   3 kyu   Radio towers · Limited capacity
+/* Q790   3 kyu   A short maintenance window
    Greedy allocation within groups · radio towers
+
+   Each live receiver needs one minute for a firmware check. Service complete towers in priority
+   order while time remains on each crew’s clock.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

@@ -1,5 +1,8 @@
-/* Q899   3 kyu   Filename tails · All close pairs
+/* Q899   3 kyu   Build a balanced diptych
    Self-joins without duplicates · filename tails
+
+   A gallery hangs photographs in pairs with similar caption lengths. Give the curator every option
+   available within each collection.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

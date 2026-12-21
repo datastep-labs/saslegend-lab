@@ -1,5 +1,8 @@
-/* Q268   6 kyu   Days left · Three bands
+/* Q268   6 kyu   The closing calendar
    Character length and categories · days left
+
+   A publisher sets aside a fixed number of days after sign-off to print each issue. Some sign-offs
+   leave just enough time and others miss the window.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

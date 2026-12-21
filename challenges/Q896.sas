@@ -1,5 +1,8 @@
-/* Q896   5 kyu   Filename tails · Local targets
+/* Q896   5 kyu   Pad the slide label
    Many-to-one merge · filename tails
+
+   The printer needs each name field to reach a minimum width for its reel. How many spaces must go
+   after each name?
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

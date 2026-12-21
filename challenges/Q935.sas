@@ -1,5 +1,8 @@
-/* Q935   3 kyu   Hidden vowels · Limited capacity
+/* Q935   3 kyu   A shortage of red tiles
    Greedy allocation within groups · hidden vowels
+
+   The class has only a handful of red vowel tiles left per table. Build the richest words first,
+   then see which other words can still be made.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

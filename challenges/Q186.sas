@@ -1,5 +1,8 @@
-/* Q186   6 kyu   Echo chamber · Raw readings
+/* Q186   6 kyu   The last sound in the hall
    Row calculation · echo chamber
+
+   A sound engineer marked each reflected pulse with an R. The logger switched to lowercase halfway
+   through. When did the last echo arrive?
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

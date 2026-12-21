@@ -1,5 +1,8 @@
-/* Q242   7 kyu   Hidden vowels · On the line
+/* Q242   7 kyu   Admission to the word final
    Filtering a calculated value · hidden vowels
+
+   A spelling club sets a minimum vowel count for the final round. The last contestant thinks a word
+   right on the line should get through.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

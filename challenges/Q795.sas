@@ -1,5 +1,8 @@
-/* Q795   3 kyu   Empty berths · Limited capacity
+/* Q795   3 kyu   Cover the empty bays
    Greedy allocation within groups · empty berths
+
+   Every vacant bay needs a cone before the paint crew arrives. Assign cones to whole sections,
+   starting with the largest, and keep track of the supply.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

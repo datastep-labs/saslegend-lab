@@ -1,5 +1,8 @@
-/* Q103   7 kyu   Empty berths · Three bands
+/* Q103   7 kyu   Update the entrance lights
    Character length and categories · empty berths
+
+   An attendant is testing the lights at each entrance. Lots exactly at the vacancy target need
+   their own signal.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

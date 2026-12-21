@@ -1,5 +1,8 @@
-/* Q134   6 kyu   Bakery trays · Above the floor
+/* Q134   6 kyu   Stack the trolleys
    Expanding one observation into many · bakery trays
+
+   Every trolley leaves the oven with a full stack of complete trays. Give the porter one numbered
+   ticket for each trolley ready to move.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

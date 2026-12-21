@@ -1,5 +1,8 @@
-/* Q971   4 kyu   Market weeks · Local targets
+/* Q971   4 kyu   Counting down to the promotion
    Many-to-one merge · market weeks
+
+   Every market starts a promotion on its own weekday. Show how many days early each booking falls,
+   with no waiting time once the offer begins.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

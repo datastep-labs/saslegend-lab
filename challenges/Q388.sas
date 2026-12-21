@@ -1,5 +1,8 @@
-/* Q388   5 kyu   Tide changes · New records
+/* Q388   5 kyu   The widest tide yet
    Retained maxima · tide changes
+
+   A field notebook marks the first tide and every new record movement at each pier. A repeat of the
+   old record needs no fresh mark.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

@@ -1,5 +1,8 @@
-/* Q966   4 kyu   Night ferry · Local targets
+/* Q966   4 kyu   A crossing short of sea time
    Many-to-one merge · night ferry
+
+   A trainee needs a minimum number of whole hours at sea on each route. Which trips left a gap in
+   the training log, and by how much?
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

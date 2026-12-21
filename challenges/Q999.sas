@@ -1,5 +1,8 @@
-/* Q999   2 kyu   Signal quorum · All close pairs
+/* Q999   2 kyu   A fair comparison of two flights
    Self-joins without duplicates · signal quorum
+
+   Engineers compare flights only when the number of receivers in contact is similar. Find all the
+   test pairs they can inspect within each team.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

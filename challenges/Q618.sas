@@ -1,5 +1,8 @@
-/* Q618   5 kyu   Tide changes · Dense ladder
+/* Q618   5 kyu   Order the tide charts
    Dense ranking within groups · tide changes
+
+   The inspector begins with the greatest tide movements. Mark equal-sized rises and falls with the
+   same priority in each harbor.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

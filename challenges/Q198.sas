@@ -1,5 +1,8 @@
-/* Q198   7 kyu   Street signs · Three bands
+/* Q198   7 kyu   Fit the old enamel frame
    Character length and categories · street signs
+
+   A depot sorts street names for a standard frame. Short names need spacing, exact fits go in and
+   long names need a larger frame.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

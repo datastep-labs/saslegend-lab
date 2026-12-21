@@ -1,5 +1,8 @@
-/* Q236   7 kyu   Padded codes · Raw readings
+/* Q236   7 kyu   The old ticket wheel
    Row calculation · padded codes
+
+   A tram museum is restoring ticket rolls. The faded printer filled every unused position with a
+   zero, even on a blank roll.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

@@ -1,5 +1,8 @@
-/* Q701   6 kyu   Hidden vowels · Spread report
+/* Q701   6 kyu   From sky to audio
    Group extremes · hidden vowels
+
+   Two reading groups claim their word cards offer the same range of scores. Check how far apart the
+   best and worst scores actually are.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

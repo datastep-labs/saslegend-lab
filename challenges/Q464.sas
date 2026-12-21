@@ -1,5 +1,8 @@
-/* Q464   4 kyu   Mixed counters · Sliding totals
+/* Q464   4 kyu   Three parties by the cloakroom
    Three-row moving windows · mixed counters
+
+   A cloakroom rail holds coats for the last three groups to enter. The attendant wants to know how
+   many hangers would have been in use.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

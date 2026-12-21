@@ -1,5 +1,8 @@
-/* Q154   6 kyu   Score recovery · Above the floor
+/* Q154   6 kyu   Redeem the restored points
    Expanding one observation into many · score recovery
+
+   Players trade full bundles of restored points for tokens at the prize desk. The clerk needs a
+   numbered token list for each entry.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

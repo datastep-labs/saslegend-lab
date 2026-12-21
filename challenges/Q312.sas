@@ -1,5 +1,8 @@
-/* Q312   6 kyu   Freight desk · Running line
+/* Q312   6 kyu   Space on the barge
    Running totals by group · freight desk
+
+   Each crew loads a separate hold on the river barge. The skipper wants the running count as the
+   pallets come aboard.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

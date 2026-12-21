@@ -1,5 +1,8 @@
-/* Q813   3 kyu   Dispatch delays · Paired rounds
+/* Q813   3 kyu   Two ways across town
    Pairing by position · dispatch delays
+
+   Dispatch ran the same errands in two districts. Identify the longer standby wait and the gap in
+   each matched round.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

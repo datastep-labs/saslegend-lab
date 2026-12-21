@@ -1,5 +1,8 @@
-/* Q217   6 kyu   Abandoned bins · On the line
+/* Q217   6 kyu   The long rack surcharge
    Filtering a calculated value · abandoned bins
+
+   A removal company charges extra for long racks. Empty bins weigh less but do nothing to shorten a
+   rack.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

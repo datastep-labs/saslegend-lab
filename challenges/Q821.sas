@@ -1,5 +1,8 @@
-/* Q821   5 kyu   Bakery trays · Local targets
+/* Q821   5 kyu   How many trays short?
    Many-to-one merge · bakery trays
+
+   Each kitchen promised a minimum tray count. The coordinator needs the remaining gap before asking
+   the night shift for help.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

@@ -1,5 +1,8 @@
-/* Q779   3 kyu   Ticket booth · All close pairs
+/* Q779   3 kyu   Receipts that look alike
    Self-joins without duplicates · ticket booth
+
+   Two ticket stubs slipped into the wrong envelopes. The clerk wants a list of nearly identical
+   payments that might be confused.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

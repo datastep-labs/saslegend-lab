@@ -1,5 +1,8 @@
-/* Q131   7 kyu   Bakery trays · Raw readings
+/* Q131   7 kyu   What can go in the van?
    Row calculation · bakery trays
+
+   Ada ships only full pastry trays. An apprentice counted a half-filled tray as a whole delivery
+   and the café came up short.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

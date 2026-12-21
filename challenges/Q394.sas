@@ -1,5 +1,8 @@
-/* Q394   4 kyu   Return policy · Sliding totals
+/* Q394   4 kyu   The last three borrowers
    Three-row moving windows · return policy
+
+   A new reminder service is under review. Show the total overdue days in a short moving window of
+   recent returns.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

@@ -1,5 +1,8 @@
-/* Q599   4 kyu   Spare tiles · Against the crowd
+/* Q599   4 kyu   A job worth revisiting
    Comparing a row with its peers · spare tiles
+
+   A foreman suspects some rows were planned poorly. Compare the leftovers from each job with the
+   other jobs from that same crew.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

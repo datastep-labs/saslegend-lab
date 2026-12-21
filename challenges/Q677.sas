@@ -1,5 +1,8 @@
-/* Q677   4 kyu   Abandoned bins · Count once
+/* Q677   4 kyu   How many frame sizes?
    Distinct values and duplicates · abandoned bins
+
+   A fabricator builds one jig per rack size. Report the number of jigs to build and the number of
+   subsequent orders that reuse one.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

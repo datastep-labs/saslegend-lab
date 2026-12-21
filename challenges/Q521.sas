@@ -1,5 +1,8 @@
-/* Q521   6 kyu   Year tracker · Previous record
+/* Q521   6 kyu   When the first swallow came back
    Previous observations and group boundaries · year tracker
+
+   Observers compare yearly sightings by day number. For each new entry, did the birds appear
+   earlier or later on that calendar, and by how much?
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

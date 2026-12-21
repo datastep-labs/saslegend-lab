@@ -1,5 +1,8 @@
-/* Q244   6 kyu   Hidden vowels · Above the floor
+/* Q244   6 kyu   Vowels buy marbles
    Expanding one observation into many · hidden vowels
+
+   The teacher lets each child exchange complete sets of vowels in a word for marbles. Keep a
+   numbered record of every marble handed out.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

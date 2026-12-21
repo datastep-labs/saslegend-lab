@@ -1,5 +1,8 @@
-/* Q108   7 kyu   Wind tunnel · Three bands
+/* Q108   7 kyu   Watch the amber line
    Character length and categories · wind tunnel
+
+   An engineer marked a tolerance on the control screen. A swing exactly on the line calls for a
+   different action from one over it.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

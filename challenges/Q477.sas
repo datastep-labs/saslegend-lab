@@ -1,5 +1,8 @@
-/* Q477   6 kyu   Token stacks · Running line
+/* Q477   6 kyu   A spool for each stall
    Running totals by group · token stacks
+
+   Two stalls draw from separate spools of paper. Reconstruct how many printed positions each has
+   used as orders go through.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

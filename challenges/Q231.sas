@@ -1,5 +1,8 @@
-/* Q231   7 kyu   Mixed counters · Raw readings
+/* Q231   7 kyu   The meter under the stairs
    Row calculation · mixed counters
+
+   The theatre has bought secondhand turnstiles. The digits on their paper slips give the crowd
+   count, but stray letters from the old venue are still printing.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

@@ -1,5 +1,8 @@
-/* Q421   6 kyu   Printed serials · Previous record
+/* Q421   6 kyu   Room for the next serial
    Previous observations and group boundaries · printed serials
+
+   A printing press adjusts its numeric wheel after every label. Tell the operator how many digit
+   positions to add or remove.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

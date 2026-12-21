@@ -1,5 +1,8 @@
-/* Q430   3 kyu   Street signs · Longest stretch
+/* Q430   3 kyu   The unbroken line of long names
    Consecutive qualifying rows · street signs
+
+   The council suspects some stretches of road require an extra painter for sign after sign. Locate
+   the longest run on each route.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

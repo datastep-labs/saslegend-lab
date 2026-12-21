@@ -1,5 +1,8 @@
-/* Q518   5 kyu   Harvest seasons · New records
+/* Q518   5 kyu   The latest season on display
    Retained maxima · harvest seasons
+
+   A village fair displays the first crate from each farm and switches only when a delivery comes
+   from a later quarter of the calendar.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

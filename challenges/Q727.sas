@@ -1,5 +1,8 @@
-/* Q727   4 kyu   Days left · Count once
+/* Q727   4 kyu   A calendar for every subscriber
    Distinct values and duplicates · days left
+
+   The office sends one calendar design for each number of days left after registration. Find how
+   many designs were needed and how often one was reused.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

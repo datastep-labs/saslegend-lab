@@ -1,5 +1,8 @@
-/* Q745   3 kyu   Market weeks · Winner and reserve
+/* Q745   3 kyu   Two late-week appearances
    Stable tie-breaking and selection · market weeks
+
+   A singer wants the two bookings nearest the Saturday end of each market week. Pick a main date
+   and a fallback in reservation order on ties.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

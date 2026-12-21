@@ -1,5 +1,8 @@
-/* Q488   4 kyu   Billing boundaries · New records
+/* Q488   4 kyu   A record number of renewals
    Retained maxima · billing boundaries
+
+   The manager keeps the first contract as a benchmark. Which later files set a new high for monthly
+   charges at the same branch?
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

@@ -1,5 +1,8 @@
-/* Q635   4 kyu   Solar panels · Winner and reserve
+/* Q635   4 kyu   Two panels for the display stand
    Stable tie-breaking and selection · solar panels
+
+   An installer is bringing the strongest panel from each roof to a public demonstration. She also
+   needs a second choice for each location.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

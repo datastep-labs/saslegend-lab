@@ -1,5 +1,8 @@
-/* Q550   4 kyu   Ticket booth · Winner and reserve
+/* Q550   4 kyu   Seats for two guests
    Stable tie-breaking and selection · ticket booth
+
+   Two bookings from each booth will be offered backstage visits. If the biggest party declines, the
+   usher needs the next name ready.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

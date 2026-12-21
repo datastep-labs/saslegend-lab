@@ -1,5 +1,8 @@
-/* Q147   6 kyu   Loaded pallets · On the line
+/* Q147   6 kyu   Release a full load
    Filtering a calculated value · loaded pallets
+
+   The transport office will release only pallets that meet its loading target on the rounded
+   display. Several loads are near the boundary.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

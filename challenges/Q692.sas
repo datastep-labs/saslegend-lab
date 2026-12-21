@@ -1,5 +1,8 @@
-/* Q692   5 kyu   Mixed counters · Count once
+/* Q692   5 kyu   A card for each party size
    Distinct values and duplicates · mixed counters
+
+   An usher keeps seating plans on index cards and uses the same plan whenever a group size returns.
+   How large should the deck be?
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

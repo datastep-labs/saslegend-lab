@@ -1,5 +1,8 @@
-/* Q706   6 kyu   Token stacks · Spread report
+/* Q706   6 kyu   The two stops on the trimmer
    Group extremes · token stacks
+
+   A mechanic sets the trimmer’s stops to suit the shortest and longest orders. How far apart should
+   the stops sit at each press?
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

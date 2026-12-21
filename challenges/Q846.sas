@@ -1,5 +1,8 @@
-/* Q846   5 kyu   Tide changes · Local targets
+/* Q846   5 kyu   Below the harbor warning mark
    Many-to-one merge · tide changes
+
+   Every pier has its own threshold for extra checks. Show the remaining distance to that threshold
+   after each reading.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

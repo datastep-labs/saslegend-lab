@@ -1,5 +1,8 @@
-/* Q354   3 kyu   Dispatch delays · Sliding totals
+/* Q354   3 kyu   Congestion over three calls
    Three-row moving windows · dispatch delays
+
+   One long delay can distort a whole shift’s figures. The dispatcher wants a short window showing
+   the latest three backup waits instead.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

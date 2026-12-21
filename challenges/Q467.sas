@@ -1,5 +1,8 @@
-/* Q467   6 kyu   Padded codes · Running line
+/* Q467   6 kyu   A box of loose type
    Running totals by group · padded codes
+
+   The workshop borrows metal digits to recreate a ticket collection. The owner needs a running
+   count of pieces out on loan to each bench.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

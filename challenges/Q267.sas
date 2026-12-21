@@ -1,5 +1,8 @@
-/* Q267   6 kyu   Days left · On the line
+/* Q267   6 kyu   Time to finish the mural
    Filtering a calculated value · days left
+
+   Painters need a minimum number of full days after a site visit to finish before month end. Find
+   the visits that leave them enough time.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

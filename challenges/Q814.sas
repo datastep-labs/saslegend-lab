@@ -1,5 +1,8 @@
-/* Q814   2 kyu   Dispatch delays · All close pairs
+/* Q814   2 kyu   Comparable delays for a hearing
    Self-joins without duplicates · dispatch delays
+
+   The customer panel wants to compare cases with similar backup delays. Pair the calls within each
+   district before opening the files.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

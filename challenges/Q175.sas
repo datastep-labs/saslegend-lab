@@ -1,5 +1,8 @@
-/* Q175   5 kyu   Solar panels · Nearest mark
+/* Q175   5 kyu   Match the demonstration roof
    Group minimum and ties · solar panels
+
+   A tour guide wants a panel whose displayed output is close to the training example. Let each
+   installation offer all its nearest matches.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

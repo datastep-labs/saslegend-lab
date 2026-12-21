@@ -1,5 +1,8 @@
-/* Q145   4 kyu   Clockwise dial · Nearest mark
+/* Q145   4 kyu   A close numerical guess
    Group minimum and ties · clockwise dial
+
+   Players win by landing closest to a target number on the wheel. The scorekeeper compares the
+   printed numbers after the wheel stops.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

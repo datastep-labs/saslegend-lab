@@ -1,5 +1,8 @@
-/* Q289   6 kyu   Harvest seasons · Above the floor
+/* Q289   6 kyu   Harvest stamps at the fair
    Expanding one observation into many · harvest seasons
+
+   A grower earns as many stamps as the harvest quarter number. A numbered prize ticket is due for
+   every complete set earned on a delivery.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

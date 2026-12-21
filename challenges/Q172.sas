@@ -1,5 +1,8 @@
-/* Q172   7 kyu   Solar panels · On the line
+/* Q172   7 kyu   Ready to join the grid
    Filtering a calculated value · solar panels
+
+   An installer signs off only panels whose rounded output reaches the promised level. Which panels
+   qualify on the latest inspection?
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

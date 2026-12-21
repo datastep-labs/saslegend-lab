@@ -1,5 +1,8 @@
-/* Q367   6 kyu   Spare tiles · Running line
+/* Q367   6 kyu   A growing stock of spares
    Running totals by group · spare tiles
+
+   Each workshop keeps its own box for leftover tiles. Show how many pieces it would hold after
+   every completed job.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

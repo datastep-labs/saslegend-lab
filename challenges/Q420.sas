@@ -1,5 +1,8 @@
-/* Q420   2 kyu   Echo chamber · Longest stretch
+/* Q420   2 kyu   A stubborn reflection
    Consecutive qualifying rows · echo chamber
+
+   The theatre has repeatedly heard echoes beyond its tolerance point. Find the longest spell before
+   the room went quiet again.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

@@ -1,5 +1,8 @@
-/* Q622   5 kyu   Return policy · Count once
+/* Q622   5 kyu   Standard letters for repeat delays
    Distinct values and duplicates · return policy
+
+   The clerk can reuse a reminder template when two borrowers have the same number of chargeable
+   days. How many different templates are needed?
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

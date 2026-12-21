@@ -1,5 +1,8 @@
-/* Q641   6 kyu   Laser gates · Spread report
+/* Q641   6 kyu   How steady is the start?
    Group extremes · laser gates
+
+   The trainer is trying to reduce variation in the first break position. Measure the span of
+   recorded scores on each lane.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

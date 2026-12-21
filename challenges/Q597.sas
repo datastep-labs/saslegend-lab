@@ -1,5 +1,8 @@
-/* Q597   5 kyu   Spare tiles · Count once
+/* Q597   5 kyu   Samples on the shelf
    Distinct values and duplicates · spare tiles
+
+   The display artist wants one sample arrangement for each different number of loose tiles. Count
+   the repeats that need no new arrangement.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

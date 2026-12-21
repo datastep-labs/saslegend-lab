@@ -1,5 +1,8 @@
-/* Q989   2 kyu   Port windows · All close pairs
+/* Q989   2 kyu   A choice for sister ships
    Self-joins without duplicates · port windows
+
+   A shipping line needs a pair of refit slots of similar lengths in the same port. Give the captain
+   every match to consider.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

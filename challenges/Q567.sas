@@ -1,5 +1,8 @@
-/* Q567   5 kyu   Wind tunnel · Count once
+/* Q567   5 kyu   A library of wind profiles
    Distinct values and duplicates · wind tunnel
+
+   The simulator needs one setting per distinct speed range. The lab manager wants to know how many
+   repeated settings already exist.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

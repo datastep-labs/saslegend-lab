@@ -1,5 +1,8 @@
-/* Q551   6 kyu   Rain gauges · Spread report
+/* Q551   6 kyu   Weather at opposite extremes
    Group extremes · rain gauges
+
+   A greenhouse designer wants a sense of how sharply daily rain varies. Compare the driest and
+   wettest measurements from each field team.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

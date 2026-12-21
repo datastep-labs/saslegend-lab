@@ -1,5 +1,8 @@
-/* Q397   6 kyu   Battery limits · Running line
+/* Q397   6 kyu   A shelf of spare power
    Running totals by group · battery limits
+
+   A camping guide collects batteries at several depots. Keep a running total of usable charge units
+   at each depot as the batteries arrive.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

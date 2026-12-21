@@ -1,5 +1,8 @@
-/* Q703   5 kyu   Hidden vowels · Dense ladder
+/* Q703   5 kyu   A shared place on the podium
    Dense ranking within groups · hidden vowels
+
+   A class contests the vowel cup. The judge wants equal scores to share a place without leaving
+   gaps for the next word.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

@@ -1,5 +1,8 @@
-/* Q804   3 kyu   Judge panel · All close pairs
+/* Q804   3 kyu   An even match for the final
    Self-joins without duplicates · judge panel
+
+   The host wants possible head-to-head pairings within each division. Include closely matched
+   performances and exact ties.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

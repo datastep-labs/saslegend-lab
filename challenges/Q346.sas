@@ -1,5 +1,8 @@
-/* Q346   6 kyu   Backup bids · Previous record
+/* Q346   6 kyu   After a bidding frenzy
    Previous observations and group boundaries · backup bids
+
+   A commentator claims prices are cooling. Compare the second offer on each lot with the one before
+   it in the same sale.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

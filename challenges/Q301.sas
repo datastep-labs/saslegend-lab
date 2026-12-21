@@ -1,5 +1,8 @@
-/* Q301   5 kyu   Courier overlap · Raw readings
+/* Q301   5 kyu   One day together
    Row calculation · courier overlap
+
+   A departing courier must hand a route to a new driver. If one leaves on the day the other starts,
+   they still have a day to ride together.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

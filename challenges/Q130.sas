@@ -1,5 +1,8 @@
-/* Q130   5 kyu   Parcel batches · Nearest mark
+/* Q130   5 kyu   A fleet that almost fits
    Group minimum and ties · parcel batches
+
+   The depot wants a shipment close to its normal fleet size for a loading exercise. Include equally
+   close batches on both sides.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

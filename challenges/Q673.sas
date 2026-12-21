@@ -1,5 +1,8 @@
-/* Q673   5 kyu   Radio bursts · Dense ladder
+/* Q673   5 kyu   The cleanest recordings first
    Dense ranking within groups · radio bursts
+
+   An operator sorts tapes by how many calls survived the static. Equal counts should go to the same
+   shelf.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

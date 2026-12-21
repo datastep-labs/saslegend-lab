@@ -1,5 +1,8 @@
-/* Q807   3 kyu   Backup bids · Silent crews
+/* Q807   3 kyu   A quiet auction room
    Outer joins with zero counts · backup bids
+
+   An auditor wants the count of lots with adequate backup bids. An empty sale room cannot simply
+   disappear from the audit.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

@@ -1,5 +1,8 @@
-/* Q380   2 kyu   Loaded pallets · Longest stretch
+/* Q380   2 kyu   An unbroken line of full loads
    Consecutive qualifying rows · loaded pallets
+
+   The carrier gives a reliability bonus for consecutive loads that meet the fill target. Find the
+   longest spell without an underfilled pallet.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

@@ -1,5 +1,8 @@
-/* Q725   3 kyu   Member milestones · Winner and reserve
+/* Q725   3 kyu   Who carries the pennant?
    Stable tie-breaking and selection · member milestones
+
+   The longest-serving member at each club will lead the parade. Name the next in line too, in case
+   the flag bearer is away.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

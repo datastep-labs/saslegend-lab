@@ -1,5 +1,8 @@
-/* Q844   3 kyu   Score recovery · All close pairs
+/* Q844   3 kyu   Close scores for the review panel
    Self-joins without duplicates · score recovery
+
+   The appeals board wants pairs of corrected performances close enough to justify a joint review.
+   Include ties.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

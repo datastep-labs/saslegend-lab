@@ -1,5 +1,8 @@
-/* Q826   5 kyu   Spare tiles · Local targets
+/* Q826   5 kyu   A repair kit for every site
    Many-to-one merge · spare tiles
+
+   Each builder has promised to leave spare pieces with the owner. How many tiles would have to be
+   bought to fulfill that promise?
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

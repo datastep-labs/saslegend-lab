@@ -1,5 +1,8 @@
-/* Q356   6 kyu   Parcel batches · Previous record
+/* Q356   6 kyu   Has demand for drivers risen?
    Previous observations and group boundaries · parcel batches
+
+   The transport manager wants to know how many more or fewer drivers each departure needs than the
+   previous one from that depot.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

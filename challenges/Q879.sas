@@ -1,5 +1,8 @@
-/* Q879   2 kyu   Echo chamber · All close pairs
+/* Q879   2 kyu   Echoes for a stereo mix
    Self-joins without duplicates · echo chamber
+
+   The editor wants pairs of recordings whose last reflections end close together. Return each
+   workable pair once.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

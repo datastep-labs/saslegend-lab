@@ -1,5 +1,8 @@
-/* Q964   2 kyu   Watch changes · All close pairs
+/* Q964   2 kyu   A timetable for the shared launch
    Self-joins without duplicates · watch changes
+
+   The harbourmaster wants handover hours close enough to test a common schedule. List the potential
+   matches within each post.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Form every pair of different records from the same crew whose values differ by at most 4. Include

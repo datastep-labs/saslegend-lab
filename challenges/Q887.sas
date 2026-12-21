@@ -1,5 +1,8 @@
-/* Q887   4 kyu   Street signs · Silent crews
+/* Q887   4 kyu   The district with no order
    Outer joins with zero counts · street signs
+
+   A funding bid counts signs with enough lettering to qualify for restoration. Even the district
+   with no new signs must file a return.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

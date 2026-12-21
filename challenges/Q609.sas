@@ -1,5 +1,8 @@
-/* Q609   3 kyu   Loaded pallets · Against the crowd
+/* Q609   3 kyu   An unusually good pack
    Comparing a row with its peers · loaded pallets
+
+   The trainer wants loads with a better fill score than the mean of their teammates’ other loads.
+   Which examples belong in tomorrow’s lesson?
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

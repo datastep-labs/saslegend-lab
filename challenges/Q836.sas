@@ -1,5 +1,8 @@
-/* Q836   4 kyu   Loaded pallets · Local targets
+/* Q836   4 kyu   An extra push to target
    Many-to-one merge · loaded pallets
+
+   Each crew has a different packing goal. Tell the foreman how many displayed percentage points
+   each pallet still needs.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

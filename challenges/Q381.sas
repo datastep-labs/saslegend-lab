@@ -1,5 +1,8 @@
-/* Q381   6 kyu   Score recovery · Previous record
+/* Q381   6 kyu   The captain’s pencil marks
    Previous observations and group boundaries · score recovery
+
+   The captain marked the change in team performance after each event. Rebuild those marks from the
+   corrected scorecards.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

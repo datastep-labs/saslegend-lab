@@ -1,5 +1,8 @@
-/* Q715   4 kyu   Calendar nights · Winner and reserve
+/* Q715   4 kyu   Two invitations to return
    Stable tie-breaking and selection · calendar nights
+
+   A family inn sends a voucher to the guest with the longest stay. Pick a second guest to contact
+   in case the first has moved away.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Select two different records per crew. Order by decreasing value, then smaller id first on ties.

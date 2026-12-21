@@ -1,5 +1,8 @@
-/* Q794   3 kyu   Empty berths · All close pairs
+/* Q794   3 kyu   Split an arriving convoy fairly
    Self-joins without duplicates · empty berths
+
+   An usher wants pairs of parking sections with similar space to spare. A gross imbalance would
+   send most of the cars toward one exit.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

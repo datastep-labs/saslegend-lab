@@ -1,5 +1,8 @@
-/* Q513   4 kyu   Market weeks · New records
+/* Q513   4 kyu   A later day for the pie seller
    Retained maxima · market weeks
+
+   A trader saves the first booking and any later booking further along the weekly calendar. Rebuild
+   her list for each market.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

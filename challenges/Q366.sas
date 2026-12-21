@@ -1,5 +1,8 @@
-/* Q366   6 kyu   Spare tiles · Previous record
+/* Q366   6 kyu   Is the new cutter helping?
    Previous observations and group boundaries · spare tiles
+
+   The foreman has been changing the way tile rows are planned. Compare the number of loose tiles
+   left after neighboring jobs.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

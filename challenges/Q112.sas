@@ -1,5 +1,8 @@
-/* Q112   7 kyu   Judge panel · On the line
+/* Q112   7 kyu   An invitation to the finals
    Filtering a calculated value · judge panel
+
+   Three judges scored every act. The host needs to know which performers cleared the qualifying
+   mark, including those right on it.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

@@ -1,4 +1,4 @@
-/* Q773   4 kyu   Freight desk · Paired rounds
+/* Q773   4 kyu   Race at the docks
    Pairing by position · freight desk
 
    Two crews have challenged each other to a loading contest. The referee needs to pair their runs

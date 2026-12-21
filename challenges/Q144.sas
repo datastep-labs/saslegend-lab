@@ -1,5 +1,8 @@
-/* Q144   6 kyu   Clockwise dial · Above the floor
+/* Q144   6 kyu   Tokens from the carnival wheel
    Expanding one observation into many · clockwise dial
+
+   A wheel awards the number of tickets printed under the pointer. The cashier exchanges complete
+   bundles of tickets for prizes.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

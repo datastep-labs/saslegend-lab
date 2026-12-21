@@ -1,5 +1,8 @@
-/* Q621   6 kyu   Return policy · Spread report
+/* Q621   6 kyu   How uneven are the delays?
    Group extremes · return policy
+
+   The library wants to compare the quickest and latest returns after applying its grace policy.
+   Calculate the range for each desk.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

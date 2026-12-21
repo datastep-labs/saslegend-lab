@@ -1,5 +1,8 @@
-/* Q182   7 kyu   Laser gates · On the line
+/* Q182   7 kyu   A clear approach
    Filtering a calculated value · laser gates
+
+   A runner qualifies for a longer approach when the first beam break comes late enough in the
+   sequence. A missing break earns no distance.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

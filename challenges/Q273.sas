@@ -1,5 +1,8 @@
-/* Q273   6 kyu   Watch changes · Three bands
+/* Q273   6 kyu   The hour the whistle blows
    Character length and categories · watch changes
+
+   At the changeover hour, both shifts share the quay. Mark boats that reached port before, during
+   or after the changeover hour.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Give each id a band of LOW below 4, AT for exactly 4 and HIGH above 4. Keep only id and band.

@@ -1,5 +1,8 @@
-/* Q466   6 kyu   Padded codes · Previous record
+/* Q466   6 kyu   Move the brass stop
    Previous observations and group boundaries · padded codes
+
+   The typesetter moves a stop to match each new number. After removing the leading padding, how far
+   should it move from one ticket to the next?
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

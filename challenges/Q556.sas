@@ -1,5 +1,8 @@
-/* Q556   6 kyu   Radio towers · Spread report
+/* Q556   6 kyu   An erratic transmitter
    Group extremes · radio towers
+
+   The engineer suspects some districts swing sharply between good and poor reception. How wide is
+   the swing in each test log?
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

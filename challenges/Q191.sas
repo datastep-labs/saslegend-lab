@@ -1,5 +1,8 @@
-/* Q191   7 kyu   Printed serials · Raw readings
+/* Q191   7 kyu   Zeros on the warranty card
    Row calculation · printed serials
+
+   A repair shop orders one scratch panel per printed digit. A zero at the front still needs a
+   panel, even if the scanner drops it.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

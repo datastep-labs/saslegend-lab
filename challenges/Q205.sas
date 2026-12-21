@@ -1,5 +1,8 @@
-/* Q205   5 kyu   Route depth · Nearest mark
+/* Q205   5 kyu   The ideal tour length
    Group minimum and ties · route depth
+
+   The guidebook needs example routes close to the ideal number of stops. Include both routes when
+   one runs short and another runs long.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

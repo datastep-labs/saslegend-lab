@@ -1,5 +1,8 @@
-/* Q952   3 kyu   Member milestones · Silent crews
+/* Q952   3 kyu   The new chapter’s first meeting
    Outer joins with zero counts · member milestones
+
+   Head office counts the members who have served long enough to vote. The new chapter has a charter
+   but no members to submit yet.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

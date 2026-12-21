@@ -1,5 +1,8 @@
-/* Q972   3 kyu   Market weeks · Silent crews
+/* Q972   3 kyu   The market that moved indoors
    Outer joins with zero counts · market weeks
+
+   A report counts bookings from the late part of each market’s week. Include the market that took
+   no outdoor bookings after the move.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

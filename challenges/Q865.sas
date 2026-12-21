@@ -1,5 +1,8 @@
-/* Q865   3 kyu   Solar panels · Limited capacity
+/* Q865   3 kyu   Room on the inverter
    Greedy allocation within groups · solar panels
+
+   The installer reserves capacity in units of displayed output. Connect whole panels, starting with
+   the largest, without going over each station’s limit.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

@@ -1,5 +1,8 @@
-/* Q341   6 kyu   Judge panel · Previous record
+/* Q341   6 kyu   Did the crowd warm up?
    Previous observations and group boundaries · judge panel
+
+   A host wants to see where the judges’ verdict rose or fell between acts on each stage. The first
+   act has no predecessor.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

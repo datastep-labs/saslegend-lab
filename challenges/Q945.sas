@@ -1,5 +1,8 @@
-/* Q945   3 kyu   Calendar nights · Limited capacity
+/* Q945   3 kyu   The stranded choir
    Greedy allocation within groups · calendar nights
+
+   A cancelled train has stranded a choir. Each hotel offers a few complimentary room nights, and
+   the organiser tries to cover the longest requests first.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Give each crew a budget of twice its target from work.sl_rules. Try records by decreasing value,

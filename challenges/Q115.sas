@@ -1,5 +1,8 @@
-/* Q115   5 kyu   Judge panel · Nearest mark
+/* Q115   5 kyu   A performance for the judging class
    Group minimum and ties · judge panel
+
+   The academy needs recordings close to its reference score. An equally close performance on the
+   other side is just as useful.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

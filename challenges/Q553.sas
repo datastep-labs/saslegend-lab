@@ -1,5 +1,8 @@
-/* Q553   5 kyu   Rain gauges · Dense ladder
+/* Q553   5 kyu   The wettest pages of the diary
    Dense ranking within groups · rain gauges
+
+   Each school will exhibit its wettest days first. Equal amounts of rain deserve a shared place in
+   the exhibition.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

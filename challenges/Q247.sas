@@ -1,5 +1,8 @@
-/* Q247   7 kyu   Token stacks · On the line
+/* Q247   7 kyu   When to change the reel
    Filtering a calculated value · token stacks
+
+   A long run of letters needs a fresh reel before the job begins. Identify those orders before the
+   printer stops in the middle of a name.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

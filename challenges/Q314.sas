@@ -1,5 +1,8 @@
-/* Q314   4 kyu   Freight desk · Sliding totals
+/* Q314   4 kyu   The last three consignments
    Three-row moving windows · freight desk
+
+   A packing machine is falling behind. The foreman estimates the immediate workload from the three
+   latest shipments on each belt.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

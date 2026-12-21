@@ -1,5 +1,8 @@
-/* Q248   7 kyu   Token stacks · Three bands
+/* Q248   7 kyu   A wristband for the concert
    Character length and categories · token stacks
+
+   One standard wristband has a fixed amount of printable space. Tell the stall which designs leave
+   room, fit exactly or need a wider band.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

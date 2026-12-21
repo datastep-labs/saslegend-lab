@@ -1,5 +1,8 @@
-/* Q445   3 kyu   Radio bursts · Longest stretch
+/* Q445   3 kyu   The clear stretch at sea
    Consecutive qualifying rows · radio bursts
+
+   The rescue launch needs a sustained run of reliable reception. Which stretch of recordings kept
+   enough calls coming through the longest?
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

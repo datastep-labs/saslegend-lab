@@ -1,5 +1,8 @@
-/* Q690   4 kyu   Badge suffixes · Winner and reserve
+/* Q690   4 kyu   Two parties for a reserved table
    Stable tie-breaking and selection · badge suffixes
+
+   Each hall sets aside a long table for its biggest booking. Choose the guest to call first and the
+   guest to call if plans change.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

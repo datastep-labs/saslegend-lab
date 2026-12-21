@@ -1,5 +1,8 @@
-/* Q461   6 kyu   Mixed counters · Previous record
+/* Q461   6 kyu   When the matinee lets out
    Previous observations and group boundaries · mixed counters
+
+   An usher thinks the crowd grew after the interval. Read the turnstile slips in order and see how
+   each group changed from the last.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

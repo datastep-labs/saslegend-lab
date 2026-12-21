@@ -1,5 +1,8 @@
-/* Q600   4 kyu   Spare tiles · Winner and reserve
+/* Q600   4 kyu   Two mosaics for the hall
    Stable tie-breaking and selection · spare tiles
+
+   The school can collect spares from two sites per team. Choose the jobs with the most pieces after
+   complete rows are laid.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

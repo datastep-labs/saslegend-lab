@@ -1,5 +1,8 @@
-/* Q811   4 kyu   Dispatch delays · Local targets
+/* Q811   4 kyu   Room before a warning
    Many-to-one merge · dispatch delays
+
+   Each district sets a threshold for escalating a delay. Show how many more minutes would trigger a
+   warning on each call.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

@@ -1,5 +1,8 @@
-/* Q623   5 kyu   Return policy · Dense ladder
+/* Q623   5 kyu   The oldest cases first
    Dense ranking within groups · return policy
+
+   Staff plan to review long delays first. Returns with the same chargeable delay belong at a shared
+   review level.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

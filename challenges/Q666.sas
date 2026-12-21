@@ -1,5 +1,8 @@
-/* Q666   6 kyu   Filename tails · Spread report
+/* Q666   6 kyu   A sliding caption frame
    Group extremes · filename tails
+
+   The framer orders rails to suit the collection. Report the full adjustment needed between the
+   shortest and longest name in each batch.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

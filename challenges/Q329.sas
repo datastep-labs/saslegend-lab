@@ -1,5 +1,8 @@
-/* Q329   4 kyu   Radio towers · Sliding totals
+/* Q329   4 kyu   The last three calls
    Three-row moving windows · radio towers
+
+   A radio operator judges recent coverage from the replies to the three latest calls. Old replies
+   eventually leave the display.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

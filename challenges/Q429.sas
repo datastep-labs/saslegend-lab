@@ -1,5 +1,8 @@
-/* Q429   4 kyu   Street signs · Sliding totals
+/* Q429   4 kyu   Three signs on a trolley
    Three-row moving windows · street signs
+
+   An installer carries the letters for the latest three signs in a divided trolley. How many letter
+   pieces occupy each load?
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

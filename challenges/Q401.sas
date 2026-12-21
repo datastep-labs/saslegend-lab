@@ -1,5 +1,8 @@
-/* Q401   6 kyu   Solar panels · Previous record
+/* Q401   6 kyu   After the shadow passed
    Previous observations and group boundaries · solar panels
+
+   An engineer is tracking the change in displayed solar output from test to test. The next roof
+   begins a new sequence.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

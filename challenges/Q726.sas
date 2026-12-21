@@ -1,5 +1,8 @@
-/* Q726   6 kyu   Days left · Spread report
+/* Q726   6 kyu   A deadline that moves
    Group extremes · days left
+
+   The editor suspects one desk has wildly different amounts of time to spare. Check the narrowest
+   and widest windows and the gap between them.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

@@ -1,5 +1,8 @@
-/* Q685   3 kyu   First anomaly · Winner and reserve
+/* Q685   3 kyu   Two jams to replay
    Stable tie-breaking and selection · first anomaly
+
+   The workshop can replay two events per reader. Choose the largest stop readings, naming a first
+   and a second card for each demonstration.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

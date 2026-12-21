@@ -1,5 +1,8 @@
-/* Q932   4 kyu   Hidden vowels · Silent crews
+/* Q932   4 kyu   The class on a field trip
    Outer joins with zero counts · hidden vowels
+
+   The head teacher asks how many words reached each class target. One class took its cards on a
+   trip and sent no scores.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

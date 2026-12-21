@@ -1,5 +1,8 @@
-/* Q385   3 kyu   Score recovery · Longest stretch
+/* Q385   3 kyu   The streak after the replay
    Consecutive qualifying rows · score recovery
+
+   Several consecutive games seemed good enough for a bonus until one was rescored. Find the longest
+   qualifying run that survives review.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

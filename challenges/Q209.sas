@@ -1,5 +1,8 @@
-/* Q209   6 kyu   Filename tails · Above the floor
+/* Q209   6 kyu   Tiles under a photograph
    Expanding one observation into many · filename tails
+
+   The curator sets filenames in rows of letter tiles. Number every full row so an assistant can
+   fetch the matching trays.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

@@ -1,5 +1,8 @@
-/* Q777   4 kyu   Ticket booth · Silent crews
+/* Q777   4 kyu   Which booth met its goal?
    Outer joins with zero counts · ticket booth
+
+   An outdoor booth closed when the rain started. The treasurer needs results for every scheduled
+   booth, even those with no customers.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

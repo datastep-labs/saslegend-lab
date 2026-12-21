@@ -1,5 +1,8 @@
-/* Q970   2 kyu   Night ferry · Limited capacity
+/* Q970   2 kyu   The charter closes at dawn
    Greedy allocation within groups · night ferry
+
+   Each captain has a limited number of sailing hours left on a charter. Try the longest trips first
+   and keep any shorter voyages that still fit.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

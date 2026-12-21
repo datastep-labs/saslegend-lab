@@ -1,5 +1,8 @@
-/* Q390   3 kyu   Tide changes · Longest stretch
+/* Q390   3 kyu   A rough stretch at sea
    Consecutive qualifying rows · tide changes
+
+   The ferry office needs to know how long large tide movements persisted without relief. Select the
+   earliest of any equally long spells.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

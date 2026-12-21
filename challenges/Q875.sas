@@ -1,5 +1,8 @@
-/* Q875   3 kyu   Laser gates · Limited capacity
+/* Q875   3 kyu   Review the opening frames
    Greedy allocation within groups · laser gates
+
+   The video desk reviews each clip through its first break. Fit complete reviews into the frame
+   allowance, starting with the longest ones.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

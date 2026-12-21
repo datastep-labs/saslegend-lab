@@ -1,5 +1,8 @@
-/* Q275   4 kyu   Watch changes · Nearest mark
+/* Q275   4 kyu   Nearly on the hour
    Group minimum and ties · watch changes
+
+   The union wants examples of relief arriving close to the agreed hour. Choose the closest logged
+   hour on either side at each post.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Within each crew, keep every id closest to 4. Return crew, id and the absolute distance as gap.

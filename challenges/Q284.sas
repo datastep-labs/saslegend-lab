@@ -1,5 +1,8 @@
-/* Q284   6 kyu   Market weeks · Above the floor
+/* Q284   6 kyu   A shopper’s bundle of tokens
    Expanding one observation into many · market weeks
+
+   Shoppers earn one token on Sunday, two on Monday and so on. The prize desk needs a numbered
+   ticket for every complete bundle in a visit.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

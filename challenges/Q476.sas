@@ -1,5 +1,8 @@
-/* Q476   6 kyu   Token stacks · Previous record
+/* Q476   6 kyu   The cutter slides back
    Previous observations and group boundaries · token stacks
+
+   A print operator sets the blade to the end of one order, then adjusts it for the next. How much
+   does it move in either direction?
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

@@ -1,5 +1,8 @@
-/* Q465   3 kyu   Mixed counters · Longest stretch
+/* Q465   3 kyu   The line that would not shrink
    Consecutive qualifying rows · mixed counters
+
+   Every large group delays ticket checks. Find where the house faced its longest succession of
+   large arrivals at each door.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

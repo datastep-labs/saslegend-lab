@@ -1,5 +1,8 @@
-/* Q576   6 kyu   Backup bids · Spread report
+/* Q576   6 kyu   One dependable auction room
    Group extremes · backup bids
+
+   A seller values consistency in the backup bids. Show the difference between the strongest and
+   weakest fallback in each room.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

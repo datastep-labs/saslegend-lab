@@ -1,5 +1,8 @@
-/* Q383   5 kyu   Score recovery · New records
+/* Q383   5 kyu   Whose record survived review?
    Retained maxima · score recovery
+
+   The club keeps an archive of performances that set a new high. Some early marks may disappear
+   once the later verdicts are used.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

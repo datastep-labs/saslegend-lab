@@ -1,5 +1,8 @@
-/* Q456   6 kyu   Badge suffixes · Previous record
+/* Q456   6 kyu   The next guest in line
    Previous observations and group boundaries · badge suffixes
+
+   A server adjusts a tray between visitors. How many more or fewer meals does the next badge
+   request at the same gate?
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

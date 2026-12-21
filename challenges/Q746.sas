@@ -1,5 +1,8 @@
-/* Q746   6 kyu   Harvest seasons · Spread report
+/* Q746   6 kyu   The harvest calendar stretches
    Group extremes · harvest seasons
+
+   The buyer wants to know how far apart the early and late deliveries fall on the four-quarter
+   calendar at each farm.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

@@ -1,5 +1,8 @@
-/* Q681   6 kyu   First anomaly · Spread report
+/* Q681   6 kyu   A loose stop sensor
    Group extremes · first anomaly
+
+   The mechanic needs the low and high readings on each feeder before adjusting the sensor. Include
+   its zero reading for a clean pass.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

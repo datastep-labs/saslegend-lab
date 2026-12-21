@@ -1,5 +1,8 @@
-/* Q539   3 kyu   Signal quorum · Sliding totals
+/* Q539   3 kyu   The last three launches
    Three-row moving windows · signal quorum
+
+   The controller watches the total number of clear readings over the latest three tests. Recreate
+   the display as each team sends up its balloons.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

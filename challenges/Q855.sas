@@ -1,5 +1,8 @@
-/* Q855   3 kyu   Return policy · Limited capacity
+/* Q855   3 kyu   A fund for waived days
    Greedy allocation within groups · return policy
+
+   Each branch can forgive a limited number of overdue days. Review the largest full waivers first
+   and carry unused allowance to later requests.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

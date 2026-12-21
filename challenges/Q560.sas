@@ -1,5 +1,8 @@
-/* Q560   4 kyu   Radio towers · Winner and reserve
+/* Q560   4 kyu   Primary and backup towers
    Stable tie-breaking and selection · radio towers
+
+   A festival needs two towers from each district. The one with the strongest coverage goes live,
+   with another standing by.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

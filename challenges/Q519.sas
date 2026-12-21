@@ -1,5 +1,8 @@
-/* Q519   4 kyu   Harvest seasons · Sliding totals
+/* Q519   4 kyu   The last three growers in line
    Three-row moving windows · harvest seasons
+
+   The cooperative collects a fee equal to the quarter number on each delivery. A cashier audits the
+   latest three payments at each desk.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

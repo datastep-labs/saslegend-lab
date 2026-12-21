@@ -1,5 +1,8 @@
-/* Q799   3 kyu   Wind tunnel · All close pairs
+/* Q799   3 kyu   A control for each experiment
    Self-joins without duplicates · wind tunnel
+
+   The team wants pairs of tunnel runs close enough in gust range for a fair comparison of wing
+   shapes.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

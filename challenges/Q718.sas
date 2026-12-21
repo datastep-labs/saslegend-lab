@@ -1,5 +1,8 @@
-/* Q718   4 kyu   Billing boundaries · Dense ladder
+/* Q718   4 kyu   The largest claims first
    Dense ranking within groups · billing boundaries
+
+   A payment error affected every monthly charge. Rank contracts for refunds by how many renewals
+   were billed, giving equal claims the same priority.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

@@ -1,5 +1,8 @@
-/* Q845   3 kyu   Score recovery · Limited capacity
+/* Q845   3 kyu   A limited supply of prize chips
    Greedy allocation within groups · score recovery
+
+   Each player claims chips equal to the latest score. The desk honors the largest complete claims
+   first and checks smaller ones with the remaining supply.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

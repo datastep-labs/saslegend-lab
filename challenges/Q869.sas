@@ -1,5 +1,8 @@
-/* Q869   2 kyu   Crate tariffs · All close pairs
+/* Q869   2 kyu   Comparable bills for an appeal
    Self-joins without duplicates · crate tariffs
+
+   The freight office needs examples of shipments with nearly identical bills. List all appropriate
+   pairs without repeating either direction.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

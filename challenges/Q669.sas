@@ -1,5 +1,8 @@
-/* Q669   4 kyu   Filename tails · Against the crowd
+/* Q669   4 kyu   A crowded title card
    Comparing a row with its peers · filename tails
+
+   A projectionist suspects a filename is wider than its three companions on a title card usually
+   are. Judge each without its own contribution.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

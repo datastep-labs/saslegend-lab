@@ -1,5 +1,8 @@
-/* Q149   6 kyu   Loaded pallets · Above the floor
+/* Q149   6 kyu   Credit for careful packing
    Expanding one observation into many · loaded pallets
+
+   A carrier awards a credit for each full block of percentage points filled. Print a separate
+   voucher for every earned credit.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

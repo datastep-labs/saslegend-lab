@@ -1,5 +1,8 @@
-/* Q880   2 kyu   Echo chamber · Limited capacity
+/* Q880   2 kyu   A limited reel of tape
    Greedy allocation within groups · echo chamber
+
+   The studio saves complete clips through their last reflections. Keep the longest clips first and
+   use any space left for shorter ones.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

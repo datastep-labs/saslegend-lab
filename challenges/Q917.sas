@@ -1,5 +1,8 @@
-/* Q917   4 kyu   Badge suffixes · Silent crews
+/* Q917   4 kyu   A gate that never opened
    Outer joins with zero counts · badge suffixes
+
+   The coordinator counts bookings large enough for a dedicated host at each gate. The closed
+   entrance still belongs in the summary.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

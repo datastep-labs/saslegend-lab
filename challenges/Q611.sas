@@ -1,5 +1,8 @@
-/* Q611   6 kyu   Score recovery · Spread report
+/* Q611   6 kyu   Steady hands after an appeal
    Group extremes · score recovery
+
+   The coach is judging consistency. How wide is the spread from the weakest to strongest official
+   score in each group?
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

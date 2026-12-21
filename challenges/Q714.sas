@@ -1,5 +1,8 @@
-/* Q714   4 kyu   Calendar nights · Against the crowd
+/* Q714   4 kyu   A regular at the guesthouse
    Comparing a row with its peers · calendar nights
+
+   An owner writes thank-you notes to guests who stayed longer than the other three bookings
+   average. Check each guest without counting their own nights.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    For each id, sum the other three values in its crew as others. Set ahead to 1 if this value is

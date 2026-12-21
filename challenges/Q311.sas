@@ -1,5 +1,8 @@
-/* Q311   6 kyu   Freight desk · Previous record
+/* Q311   6 kyu   After the fork broke
    Previous observations and group boundaries · freight desk
+
+   The forklift was repaired between two deliveries. The supervisor wants to see where each crew’s
+   usable load rose or fell.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

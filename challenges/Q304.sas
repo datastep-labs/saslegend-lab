@@ -1,5 +1,8 @@
-/* Q304   5 kyu   Courier overlap · Above the floor
+/* Q304   5 kyu   Lessons in the second seat
    Expanding one observation into many · courier overlap
+
+   Two couriers can finish a training course only in a full block of days together. Number the
+   complete courses that fit each shared schedule.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

@@ -1,5 +1,8 @@
-/* Q761   5 kyu   Courier overlap · Spread report
+/* Q761   5 kyu   A fair chance at each route
    Group extremes · courier overlap
+
+   A driver complains that some recruits get much more help than others. Compare the longest and
+   shortest periods of shared work at each depot.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

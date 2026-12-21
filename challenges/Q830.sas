@@ -1,5 +1,8 @@
-/* Q830   3 kyu   Spare tiles · Limited capacity
+/* Q830   3 kyu   What fits in the salvage van?
    Greedy allocation within groups · spare tiles
+
+   There is a limit to the tiles each crew can transport. Collect the largest lots first and take
+   only complete lots.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

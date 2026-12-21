@@ -1,5 +1,8 @@
-/* Q616   6 kyu   Tide changes · Spread report
+/* Q616   6 kyu   A predictable landing
    Group extremes · tide changes
+
+   Some docks experience nearly the same movement every watch. Show how far the largest movement
+   sits above the smallest at each site.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

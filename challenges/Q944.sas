@@ -1,5 +1,8 @@
-/* Q944   3 kyu   Calendar nights · All close pairs
+/* Q944   3 kyu   Room swaps for travelling friends
    Self-joins without duplicates · calendar nights
+
+   An inn can arrange a swap between bookings of similar duration. Make a list of possible pairs
+   before the manager checks the room calendars.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Form every pair of different records from the same crew whose values differ by at most 4. Include

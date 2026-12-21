@@ -1,5 +1,8 @@
-/* Q986   4 kyu   Port windows · Local targets
+/* Q986   4 kyu   A request for extra berth days
    Many-to-one merge · port windows
+
+   Every yard has its own minimum time for a refit. Find how many extra operating days the captain
+   would have to negotiate on each offer.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

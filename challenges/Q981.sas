@@ -1,5 +1,8 @@
-/* Q981   4 kyu   Year tracker · Local targets
+/* Q981   4 kyu   Too soon for the spring festival
    Many-to-one merge · year tracker
+
+   Each district opens its festival on an agreed day number. How many more days would early arrivals
+   have to wait for the gates to open?
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

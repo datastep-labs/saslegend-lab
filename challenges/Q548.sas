@@ -1,5 +1,8 @@
-/* Q548   5 kyu   Ticket booth · Dense ladder
+/* Q548   5 kyu   A board for the sponsors
    Dense ranking within groups · ticket booth
+
+   A patron wants a list of the highest-paying bookings at each counter. Matching payments should
+   receive equal billing on the display.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

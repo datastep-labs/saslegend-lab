@@ -1,5 +1,8 @@
-/* Q221   6 kyu   First anomaly · Raw readings
+/* Q221   6 kyu   The first bad punch
    Row calculation · first anomaly
+
+   A card reader stops on the first mark it cannot read. The repair log uses zero for a card that
+   went straight through.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

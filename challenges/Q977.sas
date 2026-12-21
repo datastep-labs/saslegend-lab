@@ -1,5 +1,8 @@
-/* Q977   4 kyu   Harvest seasons · Silent crews
+/* Q977   4 kyu   The cooperative’s fallow field
    Outer joins with zero counts · harvest seasons
+
+   Management counts harvests that met the quarter requirement at each farm. One farm planted
+   nothing this year and still expects an entry.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

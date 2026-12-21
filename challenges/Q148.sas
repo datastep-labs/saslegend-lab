@@ -1,5 +1,8 @@
-/* Q148   6 kyu   Loaded pallets · Three bands
+/* Q148   6 kyu   The loading light
    Character length and categories · loaded pallets
+
+   A color sensor directs pallets to three staging areas. Exactly meeting the marked fill percentage
+   sends one to the center lane.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

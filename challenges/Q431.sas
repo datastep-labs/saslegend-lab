@@ -1,5 +1,8 @@
-/* Q431   6 kyu   Route depth · Previous record
+/* Q431   6 kyu   One corridor deeper
    Previous observations and group boundaries · route depth
+
+   A catalog editor is redrawing a contents page. Show how far to shift each new entry left or right
+   from the previous one.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

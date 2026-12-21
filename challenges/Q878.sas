@@ -1,5 +1,8 @@
-/* Q878   3 kyu   Echo chamber · Paired rounds
+/* Q878   3 kyu   The two rehearsal rooms
    Pairing by position · echo chamber
+
+   Engineers made matching sound checks in two halls. Compare the final echo positions on each take
+   and mark the longer one.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

@@ -1,5 +1,8 @@
-/* Q454   3 kyu   First anomaly · Sliding totals
+/* Q454   3 kyu   Three cards between oil checks
    Three-row moving windows · first anomaly
+
+   A service light responds to rewind travel over the latest three cards. Reconstruct the reading
+   after each card passes.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

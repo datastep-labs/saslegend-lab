@@ -1,5 +1,8 @@
-/* Q675   4 kyu   Radio bursts · Winner and reserve
+/* Q675   4 kyu   Broadcast and backup
    Stable tie-breaking and selection · radio bursts
+
+   The maritime museum needs a clear recording for visitors and a spare for busy days. Pick the two
+   richest in beacon calls per archive.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

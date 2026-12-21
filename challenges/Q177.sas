@@ -1,5 +1,8 @@
-/* Q177   6 kyu   Crate tariffs · On the line
+/* Q177   6 kyu   A supervisor’s signature
    Filtering a calculated value · crate tariffs
+
+   The shipping office needs approval for every charge that reaches the signing limit. Check the
+   bill after both tariff bands have been applied.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

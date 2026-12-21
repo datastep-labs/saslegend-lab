@@ -1,5 +1,8 @@
-/* Q484   4 kyu   Calendar nights · Sliding totals
+/* Q484   4 kyu   Three stays on the laundry bill
    Three-row moving windows · calendar nights
+
+   Every day the laundry reviews the nights billed on the last three bookings. Rebuild the figures
+   from the inn’s reservations in booking order.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Read each crew in increasing id order. Return id and rolling, the sum of the current value and up

@@ -1,5 +1,8 @@
-/* Q568   5 kyu   Wind tunnel · Dense ladder
+/* Q568   5 kyu   An afternoon of stress tests
    Dense ranking within groups · wind tunnel
+
+   An engineer will examine the most turbulent runs first. Give trials with identical swings the
+   same priority at each tunnel.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

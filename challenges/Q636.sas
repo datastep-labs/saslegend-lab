@@ -1,5 +1,8 @@
-/* Q636   6 kyu   Crate tariffs · Spread report
+/* Q636   6 kyu   The spread in the invoices
    Group extremes · crate tariffs
+
+   A supplier claims two loading crews handle similar freight. Compare the gap between each crew’s
+   smallest and largest shipping bill.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

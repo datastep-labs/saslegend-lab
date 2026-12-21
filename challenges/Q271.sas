@@ -1,5 +1,8 @@
-/* Q271   6 kyu   Watch changes · Raw readings
+/* Q271   6 kyu   The relief boat arrives
    Row calculation · watch changes
+
+   A lighthouse keeper logs the exact instant the relief boat ties up. The duty board has a single
+   square for each hour, including midnight.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Keep each id and its value, one row per input record.

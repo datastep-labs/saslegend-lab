@@ -1,5 +1,8 @@
-/* Q558   5 kyu   Radio towers · Dense ladder
+/* Q558   5 kyu   Who hears the most?
    Dense ranking within groups · radio towers
+
+   The broadcast center lists towers by how many receivers answer. Several masts can share the same
+   position in the directory.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

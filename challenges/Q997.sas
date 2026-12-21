@@ -1,5 +1,8 @@
-/* Q997   3 kyu   Signal quorum · Silent crews
+/* Q997   3 kyu   Silence on the third ridge
    Outer joins with zero counts · signal quorum
+
+   One station never sent a test file. Leave it on the report that counts how often each ridge
+   reached its own receiver requirement.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

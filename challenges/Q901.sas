@@ -1,5 +1,8 @@
-/* Q901   5 kyu   Radio bursts · Local targets
+/* Q901   5 kyu   The cost of a repeat request
    Many-to-one merge · radio bursts
+
+   Every post expects a different minimum number of calls. Which recordings are short and how many
+   more calls must the ship send?
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

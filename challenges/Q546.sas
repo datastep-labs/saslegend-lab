@@ -1,5 +1,8 @@
-/* Q546   6 kyu   Ticket booth · Spread report
+/* Q546   6 kyu   A box of smaller notes
    Group extremes · ticket booth
+
+   One ticket booth needs a wider variety of notes for change. Compare the smallest and largest
+   payments each counter has handled.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

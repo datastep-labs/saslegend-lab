@@ -1,5 +1,8 @@
-/* Q1000   1 kyu   Signal quorum · Limited capacity
+/* Q1000   1 kyu   A single radio for two crews
    Shared hash and separate budgets · signal quorum
+
+   Two teams bid for the same pool of radios. The strongest requests go first, but a team cannot
+   spend its rival’s credits and a radio can leave the depot only once.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

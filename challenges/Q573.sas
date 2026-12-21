@@ -1,5 +1,8 @@
-/* Q573   5 kyu   Judge panel · Dense ladder
+/* Q573   5 kyu   A shared place in the spotlight
    Dense ranking within groups · judge panel
+
+   Festival rules give equal performances the same place. The next score should follow immediately
+   on the board without an empty line.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

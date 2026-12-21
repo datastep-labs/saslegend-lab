@@ -1,5 +1,8 @@
-/* Q296   6 kyu   Port windows · Raw readings
+/* Q296   6 kyu   Both ends of the tide table
    Row calculation · port windows
+
+   A dry dock rents space by the day. A ship that checks in and out on the same date owes a day’s
+   rent, but a cancelled slot owes nothing.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

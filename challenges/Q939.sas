@@ -1,5 +1,8 @@
-/* Q939   3 kyu   Token stacks · All close pairs
+/* Q939   3 kyu   Two streamers for a bicycle
    Self-joins without duplicates · token stacks
+
+   A parade marshal wants a pair of streamers of similar length on each bicycle. Find all possible
+   matches within each stall’s orders.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

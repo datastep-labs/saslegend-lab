@@ -1,5 +1,8 @@
-/* Q280   4 kyu   Night ferry · Nearest mark
+/* Q280   4 kyu   A voyage for the new cadets
    Group minimum and ties · night ferry
+
+   An instructor wants a crossing near a target number of sailing hours. Offer every equally close
+   trip from each boat’s log.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

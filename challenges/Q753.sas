@@ -1,5 +1,8 @@
-/* Q753   4 kyu   Year tracker · Dense ladder
+/* Q753   4 kyu   Last to break the ice
    Dense ranking within groups · year tracker
+
+   A competition rewards the pond that thaws furthest into the year. Rank the recorded dates without
+   letting the calendar year decide a tie.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

@@ -1,5 +1,8 @@
-/* Q395   3 kyu   Return policy · Longest stretch
+/* Q395   3 kyu   A run of overdue rentals
    Consecutive qualifying rows · return policy
+
+   The director wants the longest sequence of late items severe enough to trigger a review. One
+   prompt return can end it.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

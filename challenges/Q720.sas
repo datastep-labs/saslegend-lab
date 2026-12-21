@@ -1,5 +1,8 @@
-/* Q720   3 kyu   Billing boundaries · Winner and reserve
+/* Q720   3 kyu   The two thickest case files
    Stable tie-breaking and selection · billing boundaries
+
+   The legal desk has time to inspect two contracts from each branch. Start with the most renewal
+   entries and name a second file to bring along.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

@@ -1,5 +1,8 @@
-/* Q990   2 kyu   Port windows · Limited capacity
+/* Q990   2 kyu   The dredging fund runs low
    Greedy allocation within groups · port windows
+
+   Each port has limited credits to keep a channel open. Start with the longest windows and finance
+   whole windows until no remaining one will fit.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

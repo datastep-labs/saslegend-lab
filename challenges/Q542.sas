@@ -1,5 +1,8 @@
-/* Q542   5 kyu   Freight desk · Count once
+/* Q542   5 kyu   Reusable packing plans
    Distinct values and duplicates · freight desk
+
+   A packaging clerk keeps a diagram for each shipment size. How many diagrams are needed, and how
+   often can one be reused?
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

@@ -1,5 +1,8 @@
-/* Q167   7 kyu   Battery limits · On the line
+/* Q167   7 kyu   Ready for a rental
    Filtering a calculated value · battery limits
+
+   The rental desk releases a battery only when its display reaches the departure mark. Apply the
+   display limits before handing over a key.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

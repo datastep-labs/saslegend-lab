@@ -1,5 +1,8 @@
-/* Q399   4 kyu   Battery limits · Sliding totals
+/* Q399   4 kyu   The last three packs
    Three-row moving windows · battery limits
+
+   A courier draws on the latest three battery packs at a station. Estimate their combined displayed
+   charge as each one is added.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

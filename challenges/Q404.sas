@@ -1,5 +1,8 @@
-/* Q404   4 kyu   Solar panels · Sliding totals
+/* Q404   4 kyu   A short sunny spell
    Three-row moving windows · solar panels
+
+   Watch the recent total from three successive output measurements. The first measurements on a
+   different roof deserve their own starting window.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

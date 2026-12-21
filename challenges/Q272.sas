@@ -1,5 +1,8 @@
-/* Q272   6 kyu   Watch changes · On the line
+/* Q272   6 kyu   The harbour office opens
    Filtering a calculated value · watch changes
+
+   Early boats use a night hatch and later arrivals report to the office. Find the boats whose hour
+   falls within the staffed part of the morning.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Keep each id and value at or above 4. Include the exact cutoff.

@@ -1,5 +1,8 @@
-/* Q835   2 kyu   Clockwise dial · Limited capacity
+/* Q835   2 kyu   A drawer of prize tickets
    Greedy allocation within groups · clockwise dial
+
+   Each winning spin claims the printed number of tickets. Pay the largest complete claims first and
+   save any spare tickets for smaller claims.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

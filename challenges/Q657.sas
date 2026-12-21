@@ -1,5 +1,8 @@
-/* Q657   5 kyu   Street signs · Count once
+/* Q657   5 kyu   The stencil cupboard
    Distinct values and duplicates · street signs
+
+   A single backing board can serve several signs with the same letter count. Separate new board
+   sizes from repeat demand.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

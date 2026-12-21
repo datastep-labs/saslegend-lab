@@ -1,5 +1,8 @@
-/* Q164   6 kyu   Return policy · Above the floor
+/* Q164   6 kyu   The weekly fine book
    Expanding one observation into many · return policy
+
+   The library records one fine unit per complete block of days beyond grace. Print a separate
+   numbered entry for each unit owed.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

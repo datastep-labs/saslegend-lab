@@ -1,5 +1,8 @@
-/* Q832   3 kyu   Clockwise dial · Silent crews
+/* Q832   3 kyu   A wheel that never turned
    Outer joins with zero counts · clockwise dial
+
+   The fair closes with one booth unused. The prize desk needs a count of qualifying spins from
+   every registered booth.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

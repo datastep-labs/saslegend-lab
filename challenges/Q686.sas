@@ -1,5 +1,8 @@
-/* Q686   6 kyu   Badge suffixes · Spread report
+/* Q686   6 kyu   The smallest and largest bookings
    Group extremes · badge suffixes
+
+   The steward wants to know how much seating demand varies between badge holders. Report both
+   extremes and the difference at each gate.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

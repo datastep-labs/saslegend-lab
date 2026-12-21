@@ -1,5 +1,8 @@
-/* Q97   7 kyu   Radio towers · On the line
+/* Q97   7 kyu   Permission to broadcast
    Filtering a calculated value · radio towers
+
+   A technician can release a test broadcast only from towers with enough receivers reporting.
+   Clearing the boundary by one is unnecessary.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

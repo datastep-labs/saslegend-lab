@@ -1,5 +1,8 @@
-/* Q973   3 kyu   Market weeks · Paired rounds
+/* Q973   3 kyu   Two calendars on the noticeboard
    Pairing by position · market weeks
+
+   The manager pins two market schedules side by side. Compare the weekday numbers on matching lines
+   to see which stall trades later in its week.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

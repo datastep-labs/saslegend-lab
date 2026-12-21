@@ -1,5 +1,8 @@
-/* Q710   4 kyu   Token stacks · Winner and reserve
+/* Q710   4 kyu   A banner above each gate
    Stable tie-breaking and selection · token stacks
+
+   The longest banner from each printer will fly above a festival gate. Name a second choice in case
+   the first tears in the wind.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

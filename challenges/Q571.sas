@@ -1,5 +1,8 @@
-/* Q571   6 kyu   Judge panel · Spread report
+/* Q571   6 kyu   Did the panels agree on quality?
    Group extremes · judge panel
+
+   A reviewer wants the distance between the strongest and weakest performances in each program
+   before choosing a mixed showcase.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

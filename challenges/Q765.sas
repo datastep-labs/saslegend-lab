@@ -1,5 +1,8 @@
-/* Q765   3 kyu   Courier overlap · Winner and reserve
+/* Q765   3 kyu   Two pairs to train the recruits
    Stable tie-breaking and selection · courier overlap
+
+   The school needs one demonstration team and a reserve at each depot. Choose the pairs with the
+   longest stretches of shared work.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

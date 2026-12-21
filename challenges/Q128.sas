@@ -1,5 +1,8 @@
-/* Q128   7 kyu   Parcel batches · Three bands
+/* Q128   7 kyu   The three exit lanes
    Character length and categories · parcel batches
+
+   A depot reserves its center exit for standard convoys. Smaller departures take the left lane and
+   larger ones need an escort on the right.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

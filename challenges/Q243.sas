@@ -1,5 +1,8 @@
-/* Q243   7 kyu   Hidden vowels · Three bands
+/* Q243   7 kyu   The middle bowl
    Character length and categories · hidden vowels
+
+   Children drop word cards into three bowls by their vowel count. The middle bowl is reserved for
+   an exact match.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

@@ -1,5 +1,8 @@
-/* Q994   2 kyu   Courier overlap · All close pairs
+/* Q994   2 kyu   A joint class for two teams
    Self-joins without duplicates · courier overlap
+
+   An instructor can teach two courier teams together if their training periods are similar in
+   length. List every possible pair within each depot.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

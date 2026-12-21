@@ -1,5 +1,8 @@
-/* Q95   5 kyu   Rain gauges · Nearest mark
+/* Q95   5 kyu   A fair day to test sprinklers
    Group minimum and ties · rain gauges
+
+   A groundskeeper wants a day with rainfall close to the test specification. Several days on either
+   side might work equally well.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

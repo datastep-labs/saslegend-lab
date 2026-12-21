@@ -1,5 +1,8 @@
-/* Q507   6 kyu   Night ferry · Running line
+/* Q507   6 kyu   The engineer’s hour meter
    Running totals by group · night ferry
+
+   A faulty meter stopped recording whole sailing hours. Restore the running reading for each boat
+   from its departure and docking times.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

@@ -1,5 +1,8 @@
-/* Q310   4 kyu   Signal quorum · Nearest mark
+/* Q310   4 kyu   A demonstration for the school
    Group minimum and ties · signal quorum
+
+   A teacher wants a real burst heard by about the right number of receivers. Give her all the
+   equally close examples from each team.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

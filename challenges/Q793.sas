@@ -1,5 +1,8 @@
-/* Q793   4 kyu   Empty berths · Paired rounds
+/* Q793   4 kyu   A race for parking
    Pairing by position · empty berths
+
+   Two entrances report at the same stages of an evening rush. Compare the room left on each side
+   after every round.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

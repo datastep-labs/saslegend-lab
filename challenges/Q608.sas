@@ -1,5 +1,8 @@
-/* Q608   4 kyu   Loaded pallets · Dense ladder
+/* Q608   4 kyu   Make room on the leaderboard
    Dense ranking within groups · loaded pallets
+
+   The warehouse ranks each pallet by fill percentage within its team. Different pallet sizes can
+   still earn the same place.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

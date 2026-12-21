@@ -1,5 +1,8 @@
-/* Q491   6 kyu   Member milestones · Previous record
+/* Q491   6 kyu   Passing the club flag
    Previous observations and group boundaries · member milestones
+
+   A flag moves from member to member in register order. How many years of experience does each
+   handover add or lose for the next leg?
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

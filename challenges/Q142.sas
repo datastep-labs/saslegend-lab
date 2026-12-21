@@ -1,5 +1,8 @@
-/* Q142   6 kyu   Clockwise dial · On the line
+/* Q142   6 kyu   The bright half of the wheel
    Filtering a calculated value · clockwise dial
+
+   A stage lamp turns on only in a specified sector of its dial. Check the pointer’s final position
+   after the technician moves it.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

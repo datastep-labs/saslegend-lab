@@ -1,5 +1,8 @@
-/* Q708   5 kyu   Token stacks · Dense ladder
+/* Q708   5 kyu   A line for the drying rack
    Dense ranking within groups · token stacks
+
+   The longest prints need the most drying time. Rank the jobs so the staff can begin those first
+   and treat equal lengths alike.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

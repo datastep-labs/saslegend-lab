@@ -1,5 +1,8 @@
-/* Q350   2 kyu   Backup bids · Longest stretch
+/* Q350   2 kyu   A room full of serious bidders
    Consecutive qualifying rows · backup bids
+
+   The dealer wants the longest stretch of lots with convincing second offers. One thinly supported
+   lot ends a streak.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

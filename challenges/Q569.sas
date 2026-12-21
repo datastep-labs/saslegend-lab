@@ -1,5 +1,8 @@
-/* Q569   4 kyu   Wind tunnel · Against the crowd
+/* Q569   4 kyu   One rough ride
    Comparing a row with its peers · wind tunnel
+
+   A fan may have stuttered during a particular test. Compare each run with the other trials from
+   the same crew.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

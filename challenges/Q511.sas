@@ -1,5 +1,8 @@
-/* Q511   6 kyu   Market weeks · Previous record
+/* Q511   6 kyu   A moving market stall
    Previous observations and group boundaries · market weeks
+
+   The stall number follows the day of the week, starting at one on Sunday. The porter needs to know
+   how far to move the stall between bookings.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

@@ -1,5 +1,8 @@
-/* Q883   4 kyu   Printed serials · Paired rounds
+/* Q883   4 kyu   A relay at the print fair
    Pairing by position · printed serials
+
+   Two printers run a label at every bell. The spectator board compares how many digits each machine
+   managed in that round.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

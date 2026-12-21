@@ -1,5 +1,8 @@
-/* Q157   7 kyu   Tide changes · On the line
+/* Q157   7 kyu   Send a harbor patrol
    Filtering a calculated value · tide changes
+
+   The harbor master inspects the moorings when the water moves far enough in either direction. A
+   drop can matter as much as a rise.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

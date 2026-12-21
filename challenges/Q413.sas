@@ -1,5 +1,8 @@
-/* Q413   5 kyu   Laser gates · New records
+/* Q413   5 kyu   Farthest down the lane
    Retained maxima · laser gates
+
+   A coach reviews the first start and every later trial that pushes the first break farther along
+   the sensor strip. Find the footage.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

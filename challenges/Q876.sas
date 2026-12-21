@@ -1,5 +1,8 @@
-/* Q876   4 kyu   Echo chamber · Local targets
+/* Q876   4 kyu   A little more reverberation
    Many-to-one merge · echo chamber
+
+   Each room has a desired echo length for a concert. Find the number of positions still missing
+   from the measured score.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

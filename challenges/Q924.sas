@@ -1,5 +1,8 @@
-/* Q924   3 kyu   Mixed counters · All close pairs
+/* Q924   3 kyu   A double act in the foyer
    Self-joins without duplicates · mixed counters
+
+   Two groups will play opposite each other during an interval game. The organiser wants every
+   pairing with reasonably balanced numbers.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

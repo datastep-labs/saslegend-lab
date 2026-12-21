@@ -1,5 +1,8 @@
-/* Q347   6 kyu   Backup bids · Running line
+/* Q347   6 kyu   The guarantee ledger
    Running totals by group · backup bids
+
+   The auctioneer measures how much the sale could raise from second bidders alone. Update the
+   running guarantee after each lot.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

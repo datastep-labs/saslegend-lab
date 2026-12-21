@@ -1,5 +1,8 @@
-/* Q449   3 kyu   Abandoned bins · Sliding totals
+/* Q449   3 kyu   The last three racks in line
    Three-row moving windows · abandoned bins
+
+   A van stages up to three consecutive racks at once. Count the slots on board after every new rack
+   arrives.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

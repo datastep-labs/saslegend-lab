@@ -1,5 +1,8 @@
-/* Q132   7 kyu   Bakery trays · On the line
+/* Q132   7 kyu   A wholesale order at dawn
    Filtering a calculated value · bakery trays
+
+   The hotel is accepting deliveries only from batches large enough for its breakfast buffet. Which
+   batches have enough full trays?
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

@@ -1,5 +1,8 @@
-/* Q353   4 kyu   Dispatch delays · New records
+/* Q353   4 kyu   The longest delay yet
    Retained maxima · dispatch delays
+
+   The trouble desk saves a case whenever the standby wait gets worse than all previous waits on the
+   same watch. Which calls made the file?
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

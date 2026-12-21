@@ -1,5 +1,8 @@
-/* Q377   6 kyu   Loaded pallets · Running line
+/* Q377   6 kyu   A score for every loading crew
    Running totals by group · loaded pallets
+
+   The warehouse awards points equal to the displayed fill percentage for every pallet. Keep each
+   team’s running score for the noticeboard.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

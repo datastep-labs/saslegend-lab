@@ -1,5 +1,8 @@
-/* Q626   6 kyu   Battery limits · Spread report
+/* Q626   6 kyu   A charger with a fault
    Group extremes · battery limits
+
+   A workshop suspects one charging rack produces inconsistent results. Compare the difference
+   between its highest and lowest displayed readings with other racks.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

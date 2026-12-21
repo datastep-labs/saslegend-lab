@@ -1,5 +1,8 @@
-/* Q237   7 kyu   Padded codes · On the line
+/* Q237   7 kyu   When the ticket will not fit
    Filtering a calculated value · padded codes
+
+   A station needs to flag large ticket numbers for a second printer. Padding alone should never
+   send a passenger to the longer line.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

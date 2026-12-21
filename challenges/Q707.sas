@@ -1,5 +1,8 @@
-/* Q707   5 kyu   Token stacks · Count once
+/* Q707   5 kyu   Repeat orders in disguise
    Distinct values and duplicates · token stacks
+
+   Two patterns can have the same printed length even when the words look nothing alike. Find how
+   many cutting settings each stall can reuse.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

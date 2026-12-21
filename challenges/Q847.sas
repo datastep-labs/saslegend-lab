@@ -1,5 +1,8 @@
-/* Q847   4 kyu   Tide changes · Silent crews
+/* Q847   4 kyu   The missing watch report
    Outer joins with zero counts · tide changes
+
+   A storm kept one boat in port. Count warning-level movements from every watch team, including one
+   that filed no readings.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

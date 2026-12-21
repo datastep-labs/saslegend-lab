@@ -1,5 +1,8 @@
-/* Q270   4 kyu   Days left · Nearest mark
+/* Q270   4 kyu   Choose the launch date
    Group minimum and ties · days left
+
+   A shop wants its campaign to run for a particular number of days after launch. Which trial dates
+   come closest before the calendar changes?
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

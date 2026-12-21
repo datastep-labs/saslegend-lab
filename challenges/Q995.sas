@@ -1,5 +1,8 @@
-/* Q995   2 kyu   Courier overlap · Limited capacity
+/* Q995   2 kyu   The training premium runs out
    Greedy allocation within groups · courier overlap
+
+   The depot can pay a premium for only a few more shared days. Give full funding to the longest
+   plans that fit and consider the rest in turn.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

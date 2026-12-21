@@ -1,5 +1,8 @@
-/* Q378   4 kyu   Loaded pallets · New records
+/* Q378   4 kyu   A personal packing best
    Retained maxima · loaded pallets
+
+   The shift lead puts a star on the first load and every later load that beats the crew’s best
+   displayed percentage.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

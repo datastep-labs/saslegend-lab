@@ -1,5 +1,8 @@
-/* Q751   6 kyu   Year tracker · Spread report
+/* Q751   6 kyu   The range of opening dates
    Group extremes · year tracker
+
+   Festival organisers compare opening dates across years by their positions on the calendar. Show
+   how far apart the extremes fall for each festival.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

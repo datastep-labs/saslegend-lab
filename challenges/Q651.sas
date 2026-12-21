@@ -1,5 +1,8 @@
-/* Q651   6 kyu   Printed serials · Spread report
+/* Q651   6 kyu   A telescoping number plate
    Group extremes · printed serials
+
+   A supplier promises one adjustable mount per print line. How far apart are the shortest and
+   longest numeric fields it must hold?
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

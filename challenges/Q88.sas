@@ -1,5 +1,8 @@
-/* Q88   7 kyu   Ticket booth · Three bands
+/* Q88   7 kyu   Cash drawer signals
    Character length and categories · ticket booth
+
+   A new till flashes a different signal for a payment below, at or above the cash handling limit.
+   The manager wants to test all three.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

@@ -1,5 +1,8 @@
-/* Q258   6 kyu   Billing boundaries · Three bands
+/* Q258   6 kyu   A bundle of monthly credits
    Character length and categories · billing boundaries
+
+   A rental package covers a fixed number of monthly renewals. Customers want to know whether they
+   have credit left, used it up or owe more.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

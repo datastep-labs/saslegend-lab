@@ -1,5 +1,8 @@
-/* Q659   4 kyu   Street signs · Against the crowd
+/* Q659   4 kyu   How unusual is this street?
    Comparing a row with its peers · street signs
+
+   An editor wants names with more letters than the other three signs on their route average. Never
+   count the candidate in its own comparison.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

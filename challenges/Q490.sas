@@ -1,5 +1,8 @@
-/* Q490   2 kyu   Billing boundaries · Longest stretch
+/* Q490   2 kyu   A queue of complicated invoices
    Consecutive qualifying rows · billing boundaries
+
+   Long renewal histories slow the desk down. Find the longest sequence of contracts that all met
+   the threshold for additional checks.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

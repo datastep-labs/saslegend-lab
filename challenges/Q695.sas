@@ -1,5 +1,8 @@
-/* Q695   4 kyu   Mixed counters · Winner and reserve
+/* Q695   4 kyu   Two moments for the newsreel
    Stable tie-breaking and selection · mixed counters
+
+   A filmmaker wants the two biggest arrivals at each entrance. Pick the first clip and a spare
+   before the film goes back into storage.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

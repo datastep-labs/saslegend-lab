@@ -1,5 +1,8 @@
-/* Q764   3 kyu   Courier overlap · Against the crowd
+/* Q764   3 kyu   An unusually generous handover
    Comparing a row with its peers · courier overlap
+
+   A supervisor checks whether any pair has more time together than the other three pairs at its
+   depot average. Test every rota in turn.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

@@ -1,5 +1,8 @@
-/* Q352   6 kyu   Dispatch delays · Running line
+/* Q352   6 kyu   A lost morning
    Running totals by group · dispatch delays
+
+   Each dispatch team keeps its own log of minutes spent waiting for backup. Add the delay after
+   each call so the supervisor can follow the loss.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

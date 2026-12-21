@@ -1,5 +1,8 @@
-/* Q850   3 kyu   Tide changes · Limited capacity
+/* Q850   3 kyu   Rope on the supply launch
    Greedy allocation within groups · tide changes
+
+   The launch carries a limited length of rope for each pier. Cover the largest complete adjustments
+   first and keep smaller requests in consideration.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

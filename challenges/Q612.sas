@@ -1,5 +1,8 @@
-/* Q612   5 kyu   Score recovery · Count once
+/* Q612   5 kyu   Ties in the revised results
    Distinct values and duplicates · score recovery
+
+   The awards clerk needs one ribbon color per distinct official score. Several corrected cards may
+   now share a color.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

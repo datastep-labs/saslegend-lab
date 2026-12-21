@@ -1,5 +1,8 @@
-/* Q759   3 kyu   Port windows · Against the crowd
+/* Q759   3 kyu   The generous harbourmaster
    Comparing a row with its peers · port windows
+
+   A broker calls an offer generous if it lasts longer than the other three windows at that port
+   average. Which offers can carry the label?
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

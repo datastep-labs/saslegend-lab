@@ -1,5 +1,8 @@
-/* Q418   4 kyu   Echo chamber · New records
+/* Q418   4 kyu   The longest tail yet
    Retained maxima · echo chamber
+
+   A studio engineer stars each test that leaves the last echo farther down the tape than any
+   earlier test in that room.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

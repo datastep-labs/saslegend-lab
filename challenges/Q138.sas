@@ -1,5 +1,8 @@
-/* Q138   7 kyu   Spare tiles · Three bands
+/* Q138   7 kyu   Fill the sample frame
    Character length and categories · spare tiles
+
+   The showroom has a frame with room for a set number of loose tiles. Mark jobs leaving too few,
+   exactly enough or too many.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

@@ -1,5 +1,8 @@
-/* Q955   2 kyu   Member milestones · Limited capacity
+/* Q955   2 kyu   The silversmith’s last tray
    Greedy allocation within groups · member milestones
+
+   A club orders one silver stud for every completed year of service on a member’s pin. Allocate
+   whole pins, starting with the longest service.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

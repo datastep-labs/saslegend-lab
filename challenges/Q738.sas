@@ -1,5 +1,8 @@
-/* Q738   4 kyu   Night ferry · Dense ladder
+/* Q738   4 kyu   Priority at the fuel dock
    Dense ranking within groups · night ferry
+
+   The longest voyages earn first use of the fuel pump. Give equal sailing hours the same position
+   in the queue.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

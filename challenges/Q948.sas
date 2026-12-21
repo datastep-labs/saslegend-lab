@@ -1,5 +1,8 @@
-/* Q948   3 kyu   Billing boundaries · Paired rounds
+/* Q948   3 kyu   Two desks at closing time
    Pairing by position · billing boundaries
+
+   Two billing clerks process one contract apiece each round. Compare how many renewals each had to
+   post before drawing the next file.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

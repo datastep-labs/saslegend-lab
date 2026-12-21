@@ -1,5 +1,8 @@
-/* Q531   5 kyu   Courier overlap · Previous record
+/* Q531   5 kyu   The next driver arrives
    Previous observations and group boundaries · courier overlap
+
+   A supervisor is worried that new drivers get less time with a partner. Track the change in shared
+   days from one handover to the next.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

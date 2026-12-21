@@ -1,5 +1,8 @@
-/* Q536   6 kyu   Signal quorum · Previous record
+/* Q536   6 kyu   The wind shifts on the ridge
    Previous observations and group boundaries · signal quorum
+
+   A gust tilts an antenna between launches. How many clear receivers did each team gain or lose on
+   the next test?
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

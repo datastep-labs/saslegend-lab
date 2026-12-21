@@ -1,5 +1,8 @@
-/* Q398   5 kyu   Battery limits · New records
+/* Q398   5 kyu   The strongest battery so far
    Retained maxima · battery limits
+
+   Each mechanic labels the first battery tested and replaces that label only when a stronger
+   reading arrives. Track those changes.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

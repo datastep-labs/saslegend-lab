@@ -1,5 +1,8 @@
-/* Q410   2 kyu   Crate tariffs · Longest stretch
+/* Q410   2 kyu   An expensive stretch of trade
    Consecutive qualifying rows · crate tariffs
+
+   A merchant remembers several high transport charges in a row. Find the longest string of bills
+   reaching the expensive rate threshold.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

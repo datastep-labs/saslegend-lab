@@ -1,5 +1,8 @@
-/* Q785   3 kyu   Rain gauges · Limited capacity
+/* Q785   3 kyu   Barrels before the storm
    Greedy allocation within groups · rain gauges
+
+   Each shed has limited tank space. Route the largest complete barrel loads first, then see which
+   smaller ones still fit.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

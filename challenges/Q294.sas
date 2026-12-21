@@ -1,5 +1,8 @@
-/* Q294   6 kyu   Year tracker · Above the floor
+/* Q294   6 kyu   Stitching the day books
    Expanding one observation into many · year tracker
+
+   A binder starts a page on January 1 and makes one every day through the last entry. List each
+   complete section ready to stitch in each book.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

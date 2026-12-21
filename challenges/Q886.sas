@@ -1,5 +1,8 @@
-/* Q886   5 kyu   Street signs · Local targets
+/* Q886   5 kyu   Space for the town emblem
    Many-to-one merge · street signs
+
+   A council template reserves a minimum number of letter spaces per sign. Work out how many blank
+   tiles each order still needs.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

@@ -1,5 +1,8 @@
-/* Q189   6 kyu   Echo chamber · Above the floor
+/* Q189   6 kyu   Reel labels for the sound room
    Expanding one observation into many · echo chamber
+
+   The archivist stores recordings only through the last reflection. Number each complete block of
+   tape used in that portion.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

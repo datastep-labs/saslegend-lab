@@ -1,5 +1,8 @@
-/* Q135   5 kyu   Bakery trays · Nearest mark
+/* Q135   5 kyu   The baker’s practice batch
    Group minimum and ties · bakery trays
+
+   A new baker needs a batch close to the usual number of trays. Choose all the nearest examples
+   from each kitchen.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

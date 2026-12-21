@@ -1,5 +1,8 @@
-/* Q114   6 kyu   Judge panel · Above the floor
+/* Q114   6 kyu   Prize tickets on a roll
    Expanding one observation into many · judge panel
+
+   A contestant gets a ticket for each complete block of points awarded by the panel. The raffle
+   needs a numbered record for every ticket.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

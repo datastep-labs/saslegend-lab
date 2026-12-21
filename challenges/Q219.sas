@@ -1,5 +1,8 @@
-/* Q219   6 kyu   Abandoned bins · Above the floor
+/* Q219   6 kyu   New panels for the bins
    Expanding one observation into many · abandoned bins
+
+   A carpenter replaces complete sections of shelving on each rack. Work out the panel order,
+   leaving partial sections for hand repair.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

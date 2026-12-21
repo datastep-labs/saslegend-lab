@@ -1,5 +1,8 @@
-/* Q365   3 kyu   Bakery trays · Longest stretch
+/* Q365   3 kyu   A reliable breakfast supplier
    Consecutive qualifying rows · bakery trays
+
+   The hotel remembers the longest stretch in which every batch produced enough trays for breakfast.
+   One short morning spoils the run.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

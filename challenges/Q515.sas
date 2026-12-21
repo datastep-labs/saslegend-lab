@@ -1,5 +1,8 @@
-/* Q515   2 kyu   Market weeks · Longest stretch
+/* Q515   2 kyu   The busy end of the week
    Consecutive qualifying rows · market weeks
+
+   Late-week bookings need an extra traffic warden. Find the longest run of such bookings in each
+   trader’s reservation book.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

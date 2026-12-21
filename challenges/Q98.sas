@@ -1,5 +1,8 @@
-/* Q98   7 kyu   Radio towers · Three bands
+/* Q98   7 kyu   A steady light on the mast
    Character length and categories · radio towers
+
+   The control box shows one color for too few replies, another for the target and a third for extra
+   coverage.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

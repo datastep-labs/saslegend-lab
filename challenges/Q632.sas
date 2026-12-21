@@ -1,5 +1,8 @@
-/* Q632   5 kyu   Solar panels · Count once
+/* Q632   5 kyu   Repeat values on the display
    Distinct values and duplicates · solar panels
+
+   The engineer is checking how much detail disappears when readings are rounded. Count the distinct
+   displayed values and the extra copies.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

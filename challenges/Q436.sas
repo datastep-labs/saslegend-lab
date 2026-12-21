@@ -1,5 +1,8 @@
-/* Q436   6 kyu   Filename tails · Previous record
+/* Q436   6 kyu   Slide the end marker
    Previous observations and group boundaries · filename tails
+
+   A photo clerk moves the right margin after printing each name. How far, and in which direction,
+   should it move on the next print?
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

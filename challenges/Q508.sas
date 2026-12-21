@@ -1,5 +1,8 @@
-/* Q508   4 kyu   Night ferry · New records
+/* Q508   4 kyu   A record night at sea
    Retained maxima · night ferry
+
+   The harbour paper announces a new endurance record only when a voyage beats all earlier trips by
+   whole hours. Rebuild the announcements.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

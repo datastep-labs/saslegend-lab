@@ -1,5 +1,8 @@
-/* Q646   6 kyu   Echo chamber · Spread report
+/* Q646   6 kyu   What changed in the auditorium?
    Group extremes · echo chamber
+
+   The technician suspects the final echo varies with audience size. Compare the earliest and latest
+   ending scores for each hall.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

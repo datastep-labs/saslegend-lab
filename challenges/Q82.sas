@@ -1,5 +1,8 @@
-/* Q82   7 kyu   Freight desk · On the line
+/* Q82   7 kyu   A stop worth making
    Filtering a calculated value · freight desk
+
+   An extra stop delays the entire route. The driver will turn off the highway only for shipments
+   large enough to justify the detour.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

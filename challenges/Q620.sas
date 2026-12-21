@@ -1,5 +1,8 @@
-/* Q620   4 kyu   Tide changes · Winner and reserve
+/* Q620   4 kyu   Two watches for the engineer
    Stable tie-breaking and selection · tide changes
+
+   The bridge engineer wants footage from the two largest water movements at each site. A large drop
+   deserves the same attention as a rise.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

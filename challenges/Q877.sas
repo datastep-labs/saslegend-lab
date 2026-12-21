@@ -1,5 +1,8 @@
-/* Q877   3 kyu   Echo chamber · Silent crews
+/* Q877   3 kyu   An auditorium without a test
    Outer joins with zero counts · echo chamber
+
+   A renovation kept one room closed. Include it when counting recordings whose final echo lasts at
+   least as long as required.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

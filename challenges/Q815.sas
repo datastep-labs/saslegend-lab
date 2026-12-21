@@ -1,5 +1,8 @@
-/* Q815   2 kyu   Dispatch delays · Limited capacity
+/* Q815   2 kyu   A limited review shift
    Greedy allocation within groups · dispatch delays
+
+   Replaying a delay takes as many minutes as the original wait. Review the longest calls first and
+   fit shorter calls into the time left.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

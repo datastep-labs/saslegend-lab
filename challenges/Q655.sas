@@ -1,5 +1,8 @@
-/* Q655   4 kyu   Printed serials · Winner and reserve
+/* Q655   4 kyu   A pair for the stress test
    Stable tie-breaking and selection · printed serials
+
+   Two radios from each line will test the new digit reader. Send the most demanding sample first
+   and name its backup.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

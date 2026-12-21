@@ -1,5 +1,8 @@
-/* Q530   2 kyu   Port windows · Longest stretch
+/* Q530   2 kyu   When a refit looked possible
    Consecutive qualifying rows · port windows
+
+   The owner remembers a run of offers long enough for a full repair. Find the longest stretch in
+   the order the proposals arrived.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

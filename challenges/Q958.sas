@@ -1,5 +1,8 @@
-/* Q958   3 kyu   Days left · Paired rounds
+/* Q958   3 kyu   The race to get ahead
    Pairing by position · days left
+
+   Two offices file applications in rounds. Compare who leaves more calendar days after each filing
+   and measure the difference.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

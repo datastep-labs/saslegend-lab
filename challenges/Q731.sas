@@ -1,5 +1,8 @@
-/* Q731   6 kyu   Watch changes · Spread report
+/* Q731   6 kyu   A timetable in need of repair
    Group extremes · watch changes
+
+   A skipper wants to judge how much the relief schedule varies. Show the earliest and latest clock
+   hours and the spread for each route.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Produce one row per crew with its smallest and largest values. Set spread to the largest minus

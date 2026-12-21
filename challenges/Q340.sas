@@ -1,5 +1,8 @@
-/* Q340   3 kyu   Wind tunnel · Longest stretch
+/* Q340   3 kyu   How long did the fan misbehave?
    Consecutive qualifying rows · wind tunnel
+
+   The repair crew wants the longest sequence of tests with consistently wide swings. An isolated
+   gust should not extend the sequence.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

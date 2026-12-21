@@ -1,5 +1,8 @@
-/* Q286   7 kyu   Harvest seasons · Raw readings
+/* Q286   7 kyu   Four colours in the barn
    Row calculation · harvest seasons
+
+   A cooperative paints a different colour on the crates for each calendar quarter. A harvest on the
+   last day of September has started an argument.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

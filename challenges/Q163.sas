@@ -1,5 +1,8 @@
-/* Q163   7 kyu   Return policy · Three bands
+/* Q163   7 kyu   One day from escalation
    Character length and categories · return policy
+
+   A branch manager wants late returns separated into those below the intervention point, exactly
+   there and beyond it.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

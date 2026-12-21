@@ -1,5 +1,8 @@
-/* Q342   6 kyu   Judge panel · Running line
+/* Q342   6 kyu   A running team score
    Running totals by group · judge panel
+
+   Two companies are performing in turns. The scoreboard needs to add the points awarded to each
+   company without carrying over the other’s score.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

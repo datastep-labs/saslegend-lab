@@ -1,5 +1,8 @@
-/* Q87   7 kyu   Ticket booth · On the line
+/* Q87   7 kyu   A free program
    Filtering a calculated value · ticket booth
+
+   The theatre gives away a program when the final bill reaches a certain amount. A customer’s
+   voucher could put the purchase just below it.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

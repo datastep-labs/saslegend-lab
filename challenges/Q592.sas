@@ -1,5 +1,8 @@
-/* Q592   5 kyu   Bakery trays · Count once
+/* Q592   5 kyu   A pattern for each stack
    Distinct values and duplicates · bakery trays
+
+   The bakery sells sleeves sized to the height of a tray stack. Count the unique stack heights and
+   the orders that can reuse a sleeve pattern.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

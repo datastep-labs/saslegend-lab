@@ -1,5 +1,8 @@
-/* Q360   3 kyu   Parcel batches · Longest stretch
+/* Q360   3 kyu   The convoy season
    Consecutive qualifying rows · parcel batches
+
+   A second crew stays on standby through consecutive large departures. Determine the longest time
+   they would have been kept on call.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

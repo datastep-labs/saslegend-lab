@@ -1,5 +1,8 @@
-/* Q678   4 kyu   Abandoned bins · Dense ladder
+/* Q678   4 kyu   The widest rack goes first
    Dense ranking within groups · abandoned bins
+
+   Loading starts with the widest racks. Assign equal priority when the frames have the same number
+   of slots, even if one is empty.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

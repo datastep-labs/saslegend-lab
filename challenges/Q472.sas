@@ -1,5 +1,8 @@
-/* Q472   6 kyu   Hidden vowels · Running line
+/* Q472   6 kyu   A chalkboard of vowels
    Running totals by group · hidden vowels
+
+   A bell rings every time a vowel scores. Rebuild the score on each team’s chalkboard as the words
+   come out of the hat.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

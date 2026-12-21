@@ -1,5 +1,8 @@
-/* Q892   4 kyu   Route depth · Silent crews
+/* Q892   4 kyu   A wing still under construction
    Outer joins with zero counts · route depth
+
+   The board wants a count of tours that reach the promised depth. Include the wing whose routes
+   have yet to open.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

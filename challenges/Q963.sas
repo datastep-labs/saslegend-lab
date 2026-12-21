@@ -1,5 +1,8 @@
-/* Q963   3 kyu   Watch changes · Paired rounds
+/* Q963   3 kyu   The race to leave the watch
    Pairing by position · watch changes
+
+   Two keepers record their handovers at different posts. Pair their watches in order and show which
+   relief came in the later hour.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Number records within each crew by increasing id, starting at 1. Pair the two first records, the

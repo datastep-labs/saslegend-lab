@@ -1,5 +1,8 @@
-/* Q663   5 kyu   Route depth · Dense ladder
+/* Q663   5 kyu   Deep links get first aid
    Dense ranking within groups · route depth
+
+   A migration team starts with the most deeply buried pages. Give pages at the same depth a shared
+   priority.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

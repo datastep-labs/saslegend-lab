@@ -1,5 +1,8 @@
-/* Q297   6 kyu   Port windows · On the line
+/* Q297   6 kyu   A berth for the research ship
    Filtering a calculated value · port windows
+
+   A crew needs a minimum number of operating days to refit a research vessel. Pull the offers long
+   enough to finish the job.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

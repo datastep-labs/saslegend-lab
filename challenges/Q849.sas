@@ -1,5 +1,8 @@
-/* Q849   3 kyu   Tide changes · All close pairs
+/* Q849   3 kyu   A matching test for dock hinges
    Self-joins without duplicates · tide changes
+
+   An engineer needs pairs of observations with similar tidal travel. Match by size even if the
+   water moved in opposite directions.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

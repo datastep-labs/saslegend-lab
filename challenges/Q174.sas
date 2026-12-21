@@ -1,5 +1,8 @@
-/* Q174   6 kyu   Solar panels · Above the floor
+/* Q174   6 kyu   A block of solar credits
    Expanding one observation into many · solar panels
+
+   The energy cooperative awards one certificate per complete block of output points. Each
+   certificate has to be numbered against its panel.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

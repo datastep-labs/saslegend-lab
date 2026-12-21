@@ -1,5 +1,8 @@
-/* Q654   4 kyu   Printed serials · Against the crowd
+/* Q654   4 kyu   One label eats the space
    Comparing a row with its peers · printed serials
+
+   A designer suspects one serial needs more numeric space than its three neighbors usually do.
+   Compare each label with its neighbors.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

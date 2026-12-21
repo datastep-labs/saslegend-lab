@@ -1,5 +1,8 @@
-/* Q566   6 kyu   Wind tunnel · Spread report
+/* Q566   6 kyu   Steady or temperamental?
    Group extremes · wind tunnel
+
+   Two tunnels can reach the same maximum speed yet differ in repeatability. Compare each team’s
+   widest and narrowest swings.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

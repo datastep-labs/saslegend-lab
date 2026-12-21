@@ -1,5 +1,8 @@
-/* Q212   7 kyu   Radio bursts · On the line
+/* Q212   7 kyu   A message worth relaying
    Filtering a calculated value · radio bursts
+
+   The harbour relays a warning only after enough copies of the call come through. Find the
+   recordings that qualify.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

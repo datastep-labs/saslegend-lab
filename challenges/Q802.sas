@@ -1,5 +1,8 @@
-/* Q802   4 kyu   Judge panel · Silent crews
+/* Q802   4 kyu   A stage that never opened
    Outer joins with zero counts · judge panel
+
+   One stage was closed by a power cut. The director needs the number of qualifying acts from every
+   stage that was scheduled.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

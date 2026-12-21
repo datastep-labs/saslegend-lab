@@ -1,5 +1,8 @@
-/* Q914   2 kyu   First anomaly · All close pairs
+/* Q914   2 kyu   Matching the wear marks
    Self-joins without duplicates · first anomaly
+
+   A technician is looking for a recurring fault. Find pairs on the same machine with stop readings
+   close enough to inspect together.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

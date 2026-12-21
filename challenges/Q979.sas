@@ -1,5 +1,8 @@
-/* Q979   3 kyu   Harvest seasons · All close pairs
+/* Q979   3 kyu   Blending the harvest
    Self-joins without duplicates · harvest seasons
+
+   A cider maker will try fruit from two lots when their calendar quarters are close enough. Find
+   all candidate blends in each orchard.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

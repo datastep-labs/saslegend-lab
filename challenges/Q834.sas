@@ -1,5 +1,8 @@
-/* Q834   2 kyu   Clockwise dial · All close pairs
+/* Q834   2 kyu   A close contest on the dial
    Self-joins without duplicates · clockwise dial
+
+   The referee wants pairs of spins with similar point awards. Measure the gap in score, even if the
+   pointer crossed zero.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

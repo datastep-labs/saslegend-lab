@@ -1,5 +1,8 @@
-/* Q161   7 kyu   Return policy · Raw readings
+/* Q161   7 kyu   Monday at the returns desk
    Row calculation · return policy
+
+   The tool library gives every borrower a few extra days to return an item. The clerk needs to know
+   how much lateness remains after that allowance.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

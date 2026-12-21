@@ -1,5 +1,8 @@
-/* Q137   7 kyu   Spare tiles · On the line
+/* Q137   7 kyu   Enough for a house number
    Filtering a calculated value · spare tiles
+
+   An artist makes a small house number from leftover tiles. Which jobs leave enough pieces to make
+   one without opening a new box?
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

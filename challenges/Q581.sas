@@ -1,5 +1,8 @@
-/* Q581   6 kyu   Dispatch delays · Spread report
+/* Q581   6 kyu   How predictable is backup?
    Group extremes · dispatch delays
+
+   The courier office is revising its standby promise. Compare the shortest and longest fallback
+   waits recorded by each team.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

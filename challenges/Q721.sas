@@ -1,5 +1,8 @@
-/* Q721   6 kyu   Member milestones · Spread report
+/* Q721   6 kyu   The age of a club roster
    Group extremes · member milestones
+
+   A coach wants to know the gap in club service between the newest and longest-standing members.
+   Compare whole years for every squad.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

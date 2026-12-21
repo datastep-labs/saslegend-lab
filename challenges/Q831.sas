@@ -1,5 +1,8 @@
-/* Q831   4 kyu   Clockwise dial · Local targets
+/* Q831   4 kyu   A few points from a prize
    Many-to-one merge · clockwise dial
+
+   Each team is playing for a different score. Show the shortfall in points on each spin using the
+   final dial number.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

@@ -1,5 +1,8 @@
-/* Q665   4 kyu   Route depth · Winner and reserve
+/* Q665   4 kyu   Two paths for a usability test
    Stable tie-breaking and selection · route depth
+
+   A visitor panel has time to walk two routes per site. Book the deepest path first and hold the
+   next deepest in reserve.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

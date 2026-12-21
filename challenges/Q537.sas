@@ -1,5 +1,8 @@
-/* Q537   6 kyu   Signal quorum · Running line
+/* Q537   6 kyu   The station tally
    Running totals by group · signal quorum
+
+   A sponsor pays for every receiver that hears a test above or at the required strength.
+   Reconstruct the running total of payable readings by team.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

@@ -1,5 +1,8 @@
-/* Q400   3 kyu   Battery limits · Longest stretch
+/* Q400   3 kyu   A string of ready scooters
    Consecutive qualifying rows · battery limits
+
+   A station can keep the rental queue moving when charged scooters arrive in sequence. Find the
+   longest run of ready units.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

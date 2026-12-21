@@ -1,5 +1,8 @@
-/* Q822   4 kyu   Bakery trays · Silent crews
+/* Q822   4 kyu   Which kitchen kept its promise?
    Outer joins with zero counts · bakery trays
+
+   The hotel records how often a kitchen delivered the promised full trays. One kitchen had no
+   bookings and still needs a line.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

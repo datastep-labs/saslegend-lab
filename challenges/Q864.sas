@@ -1,5 +1,8 @@
-/* Q864   3 kyu   Solar panels · All close pairs
+/* Q864   3 kyu   Balancing a solar experiment
    Self-joins without duplicates · solar panels
+
+   The school wants pairs of panels producing nearly the same rounded output before it adds a shade
+   screen to one.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

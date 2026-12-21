@@ -1,5 +1,8 @@
-/* Q582   4 kyu   Dispatch delays · Count once
+/* Q582   4 kyu   A timetable of excuses
    Distinct values and duplicates · dispatch delays
+
+   Several call slips give exactly the same delay. How many different standby estimates appear in
+   the log and how many entries repeat one?
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

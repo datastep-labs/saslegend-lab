@@ -1,5 +1,8 @@
-/* Q762   4 kyu   Courier overlap · Count once
+/* Q762   4 kyu   A booklet for each lesson plan
    Distinct values and duplicates · courier overlap
+
+   An instructor writes one lesson plan for each number of shared days. How many different plans
+   will she need, and how often can one be reused?
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

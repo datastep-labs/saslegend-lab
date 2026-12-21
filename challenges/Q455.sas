@@ -1,5 +1,8 @@
-/* Q455   2 kyu   First anomaly · Longest stretch
+/* Q455   2 kyu   A streak of late failures
    Consecutive qualifying rows · first anomaly
+
+   The manufacturer suspects a run of cards jammed late in the feed. Identify the longest such
+   sequence on each machine.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

@@ -1,5 +1,8 @@
-/* Q255   5 kyu   Calendar nights · Nearest mark
+/* Q255   5 kyu   A weekend for the brochure
    Group minimum and ties · calendar nights
+
+   An inn wants to feature real bookings close to its advertised length of stay. Give each branch
+   all the bookings that come equally close.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Within each crew, keep every id closest to 6. Return crew, id and the absolute distance as gap.

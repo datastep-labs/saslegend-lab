@@ -1,5 +1,8 @@
-/* Q644   4 kyu   Laser gates · Against the crowd
+/* Q644   4 kyu   Ahead of the training group
    Comparing a row with its peers · laser gates
+
+   A sprinter wants to know which starts scored above the other attempts on that lane. Recompute the
+   comparison for each start.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

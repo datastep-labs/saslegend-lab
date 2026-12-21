@@ -1,5 +1,8 @@
-/* Q474   4 kyu   Hidden vowels · Sliding totals
+/* Q474   4 kyu   The spelling relay
    Three-row moving windows · hidden vowels
+
+   A team’s relay score comes from its latest three words. The audience wants to see the score from
+   the very first turn.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

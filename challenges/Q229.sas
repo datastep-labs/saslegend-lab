@@ -1,5 +1,8 @@
-/* Q229   6 kyu   Badge suffixes · Above the floor
+/* Q229   6 kyu   Vouchers into lunch boxes
    Expanding one observation into many · badge suffixes
+
+   The kitchen seals meals in complete boxes for each badge holder. Number the full boxes and let
+   the counter handle loose meals.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

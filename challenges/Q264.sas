@@ -1,5 +1,8 @@
-/* Q264   6 kyu   Member milestones · Above the floor
+/* Q264   6 kyu   Stripes on a blazer
    Expanding one observation into many · member milestones
+
+   The tailor sews on a stripe for every complete period of membership. Give her a numbered list of
+   stripes to attach to each blazer.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

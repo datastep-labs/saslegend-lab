@@ -1,5 +1,8 @@
-/* Q437   6 kyu   Filename tails · Running line
+/* Q437   6 kyu   Lettering for the contact sheet
    Running totals by group · filename tails
+
+   Each photographer pays separately for the letters in a contact sheet. Add the final names as each
+   new image comes in.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

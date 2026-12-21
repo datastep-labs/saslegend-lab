@@ -1,5 +1,8 @@
-/* Q649   3 kyu   Echo chamber · Against the crowd
+/* Q649   3 kyu   A clip that rings longer
    Comparing a row with its peers · echo chamber
+
+   The technician is hunting for tests with an unusually late echo. Compare each final position
+   against the rest of the same room’s recordings.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

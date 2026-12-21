@@ -1,5 +1,8 @@
-/* Q925   3 kyu   Mixed counters · Limited capacity
+/* Q925   3 kyu   Standing room at the premiere
    Greedy allocation within groups · mixed counters
+
+   The main house has sold out. Each door has a small quota of standing places and the manager will
+   admit only whole parties.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

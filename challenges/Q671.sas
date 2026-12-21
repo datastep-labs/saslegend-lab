@@ -1,5 +1,8 @@
-/* Q671   6 kyu   Radio bursts · Spread report
+/* Q671   6 kyu   How erratic is the aerial?
    Group extremes · radio bursts
+
+   Two shore posts disagree about reception. Compare the weakest and strongest recordings and the
+   gap between them for each post.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

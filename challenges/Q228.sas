@@ -1,5 +1,8 @@
-/* Q228   7 kyu   Badge suffixes · Three bands
+/* Q228   7 kyu   The standard lunch pack
    Character length and categories · badge suffixes
+
+   The caterer prepares a standard number of lunches per badge. Identify orders with leftovers,
+   exact matches and extra demand.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

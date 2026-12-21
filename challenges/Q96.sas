@@ -1,5 +1,8 @@
-/* Q96   7 kyu   Radio towers · Raw readings
+/* Q96   7 kyu   Silence or a zero?
    Row calculation · radio towers
+
+   The radio crew is replacing receivers that never answer a test call. An answer of zero still
+   proves a receiver is alive.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

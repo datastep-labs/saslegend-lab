@@ -1,5 +1,8 @@
-/* Q313   5 kyu   Freight desk · New records
+/* Q313   5 kyu   A new mark on the wall
    Retained maxima · freight desk
+
+   The loading crew chalks its best shipment on the canteen wall. Matching the old number earns a
+   cheer but no new mark.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

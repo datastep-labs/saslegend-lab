@@ -1,5 +1,8 @@
-/* Q180   4 kyu   Crate tariffs · Nearest mark
+/* Q180   4 kyu   A sample invoice for the clerk
    Group minimum and ties · crate tariffs
+
+   The trainer wants examples of freight bills nearest a particular amount. Different crate weights
+   can put a bill on either side.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

@@ -1,5 +1,8 @@
-/* Q680   3 kyu   Abandoned bins · Winner and reserve
+/* Q680   3 kyu   Two racks to anchor an aisle
    Stable tie-breaking and selection · abandoned bins
+
+   The two widest racks will stand at opposite ends of each aisle. Name the entrance rack and the
+   one that goes by the exit.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

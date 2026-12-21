@@ -1,5 +1,8 @@
-/* Q781   5 kyu   Rain gauges · Local targets
+/* Q781   5 kyu   Top up the allotments
    Many-to-one merge · rain gauges
+
+   Each garden has a different watering requirement. How much water still needs to come from the tap
+   after today’s rain?
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

@@ -1,5 +1,8 @@
-/* Q891   5 kyu   Route depth · Local targets
+/* Q891   5 kyu   A guided tour ends early
    Many-to-one merge · route depth
+
+   Each museum wing promises a minimum number of rooms on a tour. Work out how many stops each route
+   needs to add.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

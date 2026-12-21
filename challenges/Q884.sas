@@ -1,5 +1,8 @@
-/* Q884   3 kyu   Printed serials · All close pairs
+/* Q884   3 kyu   Sharing a cutting jig
    Self-joins without duplicates · printed serials
+
+   A cutting jig can handle two numeric fields together only if their sizes are close. Find every
+   pairing the shop could try.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

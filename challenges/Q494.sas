@@ -1,5 +1,8 @@
-/* Q494   3 kyu   Member milestones · Sliding totals
+/* Q494   3 kyu   Three hands on deck
    Three-row moving windows · member milestones
+
+   The watch rotates one place at a time. Find the combined membership years of the latest three
+   sailors to report to each boat.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

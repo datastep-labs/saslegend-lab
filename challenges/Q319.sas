@@ -1,5 +1,8 @@
-/* Q319   4 kyu   Ticket booth · Sliding totals
+/* Q319   4 kyu   How much change is moving?
    Three-row moving windows · ticket booth
+
+   The manager uses the most recent three sales to judge the pace at a counter. The new booth has
+   handled only two customers so far.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

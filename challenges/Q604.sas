@@ -1,5 +1,8 @@
-/* Q604   3 kyu   Clockwise dial · Against the crowd
+/* Q604   3 kyu   Better than the other spins?
    Comparing a row with its peers · clockwise dial
+
+   A player wants to know which spins beat the average of all the team’s other turns. Keep the
+   current spin out of the comparison.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

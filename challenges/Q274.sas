@@ -1,5 +1,8 @@
-/* Q274   6 kyu   Watch changes · Above the floor
+/* Q274   6 kyu   Tokens for the night watch
    Expanding one observation into many · watch changes
+
+   A watch starts at midnight. The keeper earns one token for each complete block of hours served
+   before relief, with partial hours left off.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Split each value into complete blocks of 6. Write one row per full block with id and block

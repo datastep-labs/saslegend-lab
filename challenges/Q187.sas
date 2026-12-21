@@ -1,5 +1,8 @@
-/* Q187   6 kyu   Echo chamber · On the line
+/* Q187   6 kyu   A lingering echo
    Filtering a calculated value · echo chamber
+
+   Long reflections spoil spoken lines. The theatre wants recordings whose final reflection lands at
+   or beyond the review point.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

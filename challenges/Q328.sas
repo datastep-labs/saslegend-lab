@@ -1,5 +1,8 @@
-/* Q328   5 kyu   Radio towers · New records
+/* Q328   5 kyu   The best reception yet
    Retained maxima · radio towers
+
+   A field engineer noted each occasion when a mast had more working receivers than on any earlier
+   test in that area.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

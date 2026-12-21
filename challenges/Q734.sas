@@ -1,5 +1,8 @@
-/* Q734   3 kyu   Watch changes · Against the crowd
+/* Q734   3 kyu   One unusually long watch
    Comparing a row with its peers · watch changes
+
+   A steward compares each relief hour with the average hour of the three other handovers at that
+   post. Which watches ended later by this measure?
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    For each id, sum the other three values in its crew as others. Set ahead to 1 if this value is

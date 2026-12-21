@@ -1,5 +1,8 @@
-/* Q369   4 kyu   Spare tiles · Sliding totals
+/* Q369   4 kyu   One bucket for three jobs
    Three-row moving windows · spare tiles
+
+   A tiler empties recent leftovers into a bucket for the next mosaic. Estimate the supply from at
+   most the last three jobs.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

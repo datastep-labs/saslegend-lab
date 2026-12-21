@@ -1,5 +1,8 @@
-/* Q552   5 kyu   Rain gauges · Count once
+/* Q552   5 kyu   A few familiar rainfall totals
    Distinct values and duplicates · rain gauges
+
+   The data logger may be rounding readings. A technician wants a count of the different daily
+   totals and how often the same numbers recur.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

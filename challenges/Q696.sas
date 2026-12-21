@@ -1,5 +1,8 @@
-/* Q696   6 kyu   Padded codes · Spread report
+/* Q696   6 kyu   A frame with room to slide
    Group extremes · padded codes
+
+   The museum will order one ticket frame per collection. A maker needs the shortest and longest
+   unpadded widths and the gap between them.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

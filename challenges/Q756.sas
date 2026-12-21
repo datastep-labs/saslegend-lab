@@ -1,5 +1,8 @@
-/* Q756   6 kyu   Port windows · Spread report
+/* Q756   6 kyu   A port with room to spare
    Group extremes · port windows
+
+   The operator wants to understand how much berth offers vary. Compare the shortest opening to the
+   longest one at every quay.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

@@ -1,5 +1,8 @@
-/* Q625   4 kyu   Return policy · Winner and reserve
+/* Q625   4 kyu   Two borrowers to contact
    Stable tie-breaking and selection · return policy
+
+   The branch can make two follow-up calls. Pick the longest adjusted delays and use the case order
+   when several borrowers tie.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

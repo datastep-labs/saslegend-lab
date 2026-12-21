@@ -1,5 +1,8 @@
-/* Q245   5 kyu   Hidden vowels · Nearest mark
+/* Q245   5 kyu   A puzzle for the school paper
    Group minimum and ties · hidden vowels
+
+   The editor needs a word as close as possible to the puzzle’s vowel target. A tie means the
+   readers get a choice.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

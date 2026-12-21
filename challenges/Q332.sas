@@ -1,5 +1,8 @@
-/* Q332   6 kyu   Empty berths · Running line
+/* Q332   6 kyu   What is left on this level?
    Running totals by group · empty berths
+
+   An attendant checks the garage one row at a time. The entrance sign should update after every
+   row, then start afresh at the next level.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

@@ -1,5 +1,8 @@
-/* Q265   4 kyu   Member milestones · Nearest mark
+/* Q265   4 kyu   The anniversary speaker
    Group minimum and ties · member milestones
+
+   The committee wants a speaker whose time at the club comes closest to the occasion being
+   celebrated. Save ties for a vote.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

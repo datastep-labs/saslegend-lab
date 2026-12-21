@@ -1,5 +1,8 @@
-/* Q841   5 kyu   Score recovery · Local targets
+/* Q841   5 kyu   Points after the appeal
    Many-to-one merge · score recovery
+
+   Each team has its own qualifying target. Give the athletes a record of what they still lack after
+   the appeal board’s decision.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

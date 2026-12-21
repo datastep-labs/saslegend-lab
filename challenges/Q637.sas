@@ -1,5 +1,8 @@
-/* Q637   4 kyu   Crate tariffs · Count once
+/* Q637   4 kyu   How many different tariffs appeared?
    Distinct values and duplicates · crate tariffs
+
+   A bookkeeper checks charges against a lookup sheet. Several crates may need the same line, so
+   count unique invoices by amount and repeats.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

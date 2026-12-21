@@ -1,5 +1,8 @@
-/* Q158   7 kyu   Tide changes · Three bands
+/* Q158   7 kyu   The painted line on the pier
    Character length and categories · tide changes
+
+   A harbor crew compares the size of each tide movement with a marked limit. A movement right on
+   the line earns its own entry.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

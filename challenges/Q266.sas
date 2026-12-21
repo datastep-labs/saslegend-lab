@@ -1,5 +1,8 @@
-/* Q266   6 kyu   Days left · Raw readings
+/* Q266   6 kyu   The pass expires at month end
    Row calculation · days left
+
+   A ticket office sells passes valid through the end of the month. A passenger on the last train
+   tonight asks how many more days she gets.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

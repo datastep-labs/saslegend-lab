@@ -1,5 +1,8 @@
-/* Q363   5 kyu   Bakery trays · New records
+/* Q363   5 kyu   A record in the bakehouse
    Retained maxima · bakery trays
+
+   The bakery pins a photograph above the counter each time a batch fills more trays than ever
+   before in that kitchen.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

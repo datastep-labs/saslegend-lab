@@ -1,5 +1,8 @@
-/* Q224   6 kyu   First anomaly · Above the floor
+/* Q224   6 kyu   Charge the rewind motor
    Expanding one observation into many · first anomaly
+
+   After a fault, the reader rewinds as many teeth as the reported position. Log every full turn of
+   the gear for the service engineer.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

@@ -1,5 +1,8 @@
-/* Q858   4 kyu   Battery limits · Paired rounds
+/* Q858   4 kyu   Battery benches in a race
    Pairing by position · battery limits
+
+   Two benches run test cycles in parallel. Compare the displayed charge from both benches at each
+   stage of the trial.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

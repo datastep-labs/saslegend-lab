@@ -1,4 +1,4 @@
-/* Q772   4 kyu   Freight desk · Silent crews
+/* Q772   4 kyu   The silent loading bay
    Outer joins with zero counts · freight desk
 
    After a storm, one loading crew has sent no paperwork. Its supervisor still expects a line in the

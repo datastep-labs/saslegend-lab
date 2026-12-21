@@ -1,5 +1,8 @@
-/* Q839   2 kyu   Loaded pallets · All close pairs
+/* Q839   2 kyu   Similar loads for the road test
    Self-joins without duplicates · loaded pallets
+
+   The transport engineer wants to compare restraints on pairs of pallets with similar fill
+   percentages. List each possible pairing once.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

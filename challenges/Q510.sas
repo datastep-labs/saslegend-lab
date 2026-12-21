@@ -1,5 +1,8 @@
-/* Q510   2 kyu   Night ferry · Longest stretch
+/* Q510   2 kyu   A succession of long crossings
    Consecutive qualifying rows · night ferry
+
+   A shipowner remembers night after night of lengthy trips. Identify the longest run that qualified
+   on each route.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

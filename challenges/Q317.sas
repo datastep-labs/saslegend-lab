@@ -1,5 +1,8 @@
-/* Q317   6 kyu   Ticket booth · Running line
+/* Q317   6 kyu   When to empty the till
    Running totals by group · ticket booth
+
+   Ushers collect cash between performances. They need a running figure for each till so they can
+   plan their next round.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

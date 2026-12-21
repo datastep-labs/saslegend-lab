@@ -1,5 +1,8 @@
-/* Q867   3 kyu   Crate tariffs · Silent crews
+/* Q867   3 kyu   The account with no shipments
    Outer joins with zero counts · crate tariffs
+
+   The office counts charges that reached the review threshold. A customer group that shipped
+   nothing still belongs in the ledger.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

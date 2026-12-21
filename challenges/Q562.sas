@@ -1,5 +1,8 @@
-/* Q562   5 kyu   Empty berths · Count once
+/* Q562   5 kyu   A sign for every count
    Distinct values and duplicates · empty berths
+
+   The mechanic needs to test each different number the vacancy sign has shown. Repeating the same
+   display costs time.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

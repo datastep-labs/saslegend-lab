@@ -1,5 +1,8 @@
-/* Q254   6 kyu   Calendar nights · Above the floor
+/* Q254   6 kyu   Stamp the traveller’s card
    Expanding one observation into many · calendar nights
+
+   The inn awards a stamp for every complete block of nights in a booking. A guest has two cards and
+   the clerk must keep each stay separate.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Split each value into complete blocks of 6. Write one row per full block with id and block

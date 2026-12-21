@@ -1,5 +1,8 @@
-/* Q504   3 kyu   Watch changes · Sliding totals
+/* Q504   3 kyu   Three watches without a break
    Three-row moving windows · watch changes
+
+   An officer reviews overnight duty hours across the latest three watches at each lighthouse. Count
+   only complete hours from midnight.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Read each crew in increasing id order. Return id and rolling, the sum of the current value and up

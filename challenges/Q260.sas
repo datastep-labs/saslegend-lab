@@ -1,5 +1,8 @@
-/* Q260   4 kyu   Billing boundaries · Nearest mark
+/* Q260   4 kyu   Choose a specimen invoice
    Group minimum and ties · billing boundaries
+
+   A trainee needs a real contract near a given number of monthly fees. Pick the closest examples at
+   both offices without rounding the dates.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

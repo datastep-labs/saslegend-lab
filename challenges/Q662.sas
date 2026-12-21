@@ -1,5 +1,8 @@
-/* Q662   5 kyu   Route depth · Count once
+/* Q662   5 kyu   A template for every depth
    Distinct values and duplicates · route depth
+
+   A developer creates one page layout per nesting depth. Count how many new layouts each site needs
+   and how many pages can reuse one.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

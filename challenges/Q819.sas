@@ -1,5 +1,8 @@
-/* Q819   3 kyu   Parcel batches · All close pairs
+/* Q819   3 kyu   Combine the briefings
    Self-joins without duplicates · parcel batches
+
+   Two drivers’ briefings can share a room when their convoy sizes are close. Find every suitable
+   pair in each depot.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

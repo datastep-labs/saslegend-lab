@@ -1,5 +1,8 @@
-/* Q438   5 kyu   Filename tails · New records
+/* Q438   5 kyu   The widest caption yet
    Retained maxima · filename tails
+
+   A gallery staffer expands the caption box whenever a wider filename arrives. Record each occasion
+   that calls for a new setting.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

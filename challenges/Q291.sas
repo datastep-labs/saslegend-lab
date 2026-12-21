@@ -1,5 +1,8 @@
-/* Q291   6 kyu   Year tracker · Raw readings
+/* Q291   6 kyu   Page sixty of the almanac
    Row calculation · year tracker
+
+   A printer numbers an almanac from January 1. The proofreader has found two different dates on
+   page sixty of successive editions.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

@@ -1,5 +1,8 @@
-/* Q750   4 kyu   Harvest seasons · Winner and reserve
+/* Q750   4 kyu   Two crops for the winter display
    Stable tie-breaking and selection · harvest seasons
+
+   The latest quarter takes pride of place in each exhibit. Choose a second delivery to bring out if
+   the first crate spoils.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

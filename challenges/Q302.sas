@@ -1,5 +1,8 @@
-/* Q302   5 kyu   Courier overlap · On the line
+/* Q302   5 kyu   Time to learn the back streets
    Filtering a calculated value · courier overlap
+
+   A courier needs several days with an experienced partner before taking a route alone. Which rota
+   pairs give the driver enough time?
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

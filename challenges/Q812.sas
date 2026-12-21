@@ -1,5 +1,8 @@
-/* Q812   3 kyu   Dispatch delays · Silent crews
+/* Q812   3 kyu   A report for every district
    Outer joins with zero counts · dispatch delays
+
+   Count dispatches whose standby wait reached the warning level. A district with no calls should
+   report a clear zero.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

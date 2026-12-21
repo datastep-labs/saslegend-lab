@@ -1,5 +1,8 @@
-/* Q470   3 kyu   Padded codes · Longest stretch
+/* Q470   3 kyu   When the old punch fell behind
    Consecutive qualifying rows · padded codes
+
+   A long number slows down an antique punch. Find the longest run of tickets that made the queue
+   grow at each booth.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

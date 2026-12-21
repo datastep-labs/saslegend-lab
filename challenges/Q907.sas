@@ -1,5 +1,8 @@
-/* Q907   3 kyu   Abandoned bins · Silent crews
+/* Q907   3 kyu   A warehouse without stock
    Outer joins with zero counts · abandoned bins
+
+   Head office counts racks meeting the new width standard. Keep the warehouse that has yet to
+   report a single rack.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

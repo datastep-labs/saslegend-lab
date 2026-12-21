@@ -1,5 +1,8 @@
-/* Q806   4 kyu   Backup bids · Local targets
+/* Q806   4 kyu   A gap in the guarantee
    Many-to-one merge · backup bids
+
+   Different auction rooms have different minimum backup bids. Calculate how far each lot still
+   falls short of its room’s promise.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

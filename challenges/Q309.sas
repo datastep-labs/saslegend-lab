@@ -1,5 +1,8 @@
-/* Q309   6 kyu   Signal quorum · Above the floor
+/* Q309   6 kyu   Certificates from the control room
    Expanding one observation into many · signal quorum
+
+   Each complete set of clear receiver readings on a test earns a numbered certificate. Incomplete
+   sets cannot be carried into another flight.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

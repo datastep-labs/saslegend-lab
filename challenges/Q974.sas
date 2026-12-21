@@ -1,5 +1,8 @@
-/* Q974   2 kyu   Market weeks · All close pairs
+/* Q974   2 kyu   Pair up the pie stalls
    Self-joins without duplicates · market weeks
+
+   A baker wants bookings close together on the same printed weekly calendar. Offer every pairing
+   within each market, treating Sunday as the first day.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

@@ -1,5 +1,8 @@
-/* Q109   6 kyu   Wind tunnel · Above the floor
+/* Q109   6 kyu   Steps on the test dial
    Expanding one observation into many · wind tunnel
+
+   The calibration dial moves only in fixed increments. Write a work order for each full step
+   required to reproduce a recorded speed range.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

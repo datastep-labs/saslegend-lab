@@ -1,5 +1,8 @@
-/* Q661   6 kyu   Route depth · Spread report
+/* Q661   6 kyu   How far should the legend stretch?
    Group extremes · route depth
+
+   A publisher wants a folding legend for each archive map. Find the shallowest and deepest entry
+   and how much the legend must expand.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

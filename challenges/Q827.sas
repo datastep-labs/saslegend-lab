@@ -1,5 +1,8 @@
-/* Q827   4 kyu   Spare tiles · Silent crews
+/* Q827   4 kyu   The spare tile guarantee
    Outer joins with zero counts · spare tiles
+
+   A warranty office wants the number of jobs that left enough matching tiles for repairs. Include
+   every contractor on the roster.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

@@ -1,5 +1,8 @@
-/* Q856   5 kyu   Battery limits · Local targets
+/* Q856   5 kyu   Back to the charger
    Many-to-one merge · battery limits
+
+   The departure threshold varies by station. Show how many more display units each battery needs
+   before it can leave.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

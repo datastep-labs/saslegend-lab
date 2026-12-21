@@ -1,5 +1,8 @@
-/* Q489   3 kyu   Billing boundaries · Sliding totals
+/* Q489   3 kyu   Three contracts under review
    Three-row moving windows · billing boundaries
+
+   A reviewer checks the combined renewal count on the last three files at each desk. Work out what
+   the counter should show after every file.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

@@ -1,5 +1,8 @@
-/* Q679   3 kyu   Abandoned bins · Against the crowd
+/* Q679   3 kyu   A rack blocking the view
    Comparing a row with its peers · abandoned bins
+
+   A floor planner suspects a rack is wider than its three immediate alternatives average. Test the
+   claim for every rack in the section.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

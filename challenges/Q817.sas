@@ -1,5 +1,8 @@
-/* Q817   4 kyu   Parcel batches · Silent crews
+/* Q817   4 kyu   Was a marshal required?
    Outer joins with zero counts · parcel batches
+
+   Each yard has its own convoy threshold. The district wants the count of departures meeting that
+   threshold, even for an idle yard.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

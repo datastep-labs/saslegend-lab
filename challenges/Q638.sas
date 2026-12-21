@@ -1,5 +1,8 @@
-/* Q638   4 kyu   Crate tariffs · Dense ladder
+/* Q638   4 kyu   The costliest crates first
    Dense ranking within groups · crate tariffs
+
+   The auditor starts with the highest bills. Crates paying the same amount should face the same
+   review priority.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

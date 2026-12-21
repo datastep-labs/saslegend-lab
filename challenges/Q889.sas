@@ -1,5 +1,8 @@
-/* Q889   3 kyu   Street signs · All close pairs
+/* Q889   3 kyu   Signs for a double frame
    Self-joins without duplicates · street signs
+
+   A heritage walk pairs signs with similar lettering loads in each district. A sign may suit
+   several other signs, so list all possibilities.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

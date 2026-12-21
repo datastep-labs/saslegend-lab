@@ -1,5 +1,8 @@
-/* Q355   2 kyu   Dispatch delays · Longest stretch
+/* Q355   2 kyu   A string of late pickups
    Consecutive qualifying rows · dispatch delays
+
+   A service manager wants to investigate the longest series of delays above the warning level. A
+   prompt pickup interrupts that series.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

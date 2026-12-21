@@ -1,5 +1,8 @@
-/* Q487   6 kyu   Billing boundaries · Running line
+/* Q487   6 kyu   Fees at the storage yard
    Running totals by group · billing boundaries
+
+   An accountant finds a bundle of closed storage contracts. Reconstruct the running total of
+   renewal fees for each rental desk.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

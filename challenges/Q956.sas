@@ -1,5 +1,8 @@
-/* Q956   4 kyu   Days left · Local targets
+/* Q956   4 kyu   An extension from the landlord
    Many-to-one merge · days left
+
+   Each building promises a minimum number of days after a tenant signs. Where does month end cut
+   that promise short, and by how much?
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

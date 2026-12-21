@@ -1,5 +1,8 @@
-/* Q953   3 kyu   Member milestones · Paired rounds
+/* Q953   3 kyu   A regatta by experience
    Pairing by position · member milestones
+
+   Rival crews line up by entry order. The commentator wants the difference in completed membership
+   years between the sailors in matching positions.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

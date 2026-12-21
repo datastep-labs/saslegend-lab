@@ -1,5 +1,8 @@
-/* Q435   3 kyu   Route depth · Longest stretch
+/* Q435   3 kyu   When visitors kept getting lost
    Consecutive qualifying rows · route depth
+
+   A guide marks routes that take too many turns. Find the longest series of visitors sent down
+   those winding paths.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

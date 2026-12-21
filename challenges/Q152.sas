@@ -1,5 +1,8 @@
-/* Q152   7 kyu   Score recovery · On the line
+/* Q152   7 kyu   Back on the qualifying list
    Filtering a calculated value · score recovery
+
+   The appeals desk has finished restoring scores. Who belongs in the competition after the latest
+   available verdict takes effect?
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

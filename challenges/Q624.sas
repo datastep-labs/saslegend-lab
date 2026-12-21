@@ -1,5 +1,8 @@
-/* Q624   4 kyu   Return policy · Against the crowd
+/* Q624   4 kyu   A case outside the ordinary
    Comparing a row with its peers · return policy
+
+   The manager wants to flag returns with a greater delay than the other cases at that desk
+   typically had. Use the adjusted delays.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

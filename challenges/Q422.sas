@@ -1,5 +1,8 @@
-/* Q422   6 kyu   Printed serials · Running line
+/* Q422   6 kyu   How much foil went through?
    Running totals by group · printed serials
+
+   Only the digits on each serial receive silver foil. Two presses share a meter book and need
+   separate running readings.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

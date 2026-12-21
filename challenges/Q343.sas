@@ -1,5 +1,8 @@
-/* Q343   5 kyu   Judge panel · New records
+/* Q343   5 kyu   Standing ovations
    Retained maxima · judge panel
+
+   The stage manager rings a small bell for a new best performance on that stage. A tied score
+   leaves the bell quiet.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

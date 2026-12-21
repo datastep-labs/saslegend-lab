@@ -1,5 +1,8 @@
-/* Q593   5 kyu   Bakery trays · Dense ladder
+/* Q593   5 kyu   Biggest bake of the day
    Dense ranking within groups · bakery trays
+
+   An apprentice ranks each kitchen’s production runs by complete trays. When two ovens deliver
+   equally, both bakers share the place.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

@@ -1,5 +1,8 @@
-/* Q307   6 kyu   Signal quorum · On the line
+/* Q307   6 kyu   Clearance for another flight
    Filtering a calculated value · signal quorum
+
+   The flight director needs enough receivers to hear a burst clearly before approving a trial.
+   Which tests meet the required count?
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

@@ -1,5 +1,8 @@
-/* Q780   3 kyu   Ticket booth · Limited capacity
+/* Q780   3 kyu   Refunds before closing
    Greedy allocation within groups · ticket booth
+
+   A canceled show leaves each booth with limited cash. Start with the largest refund and keep
+   looking for smaller ones that can still be paid.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

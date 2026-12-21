@@ -1,5 +1,8 @@
-/* Q737   4 kyu   Night ferry · Count once
+/* Q737   4 kyu   The ferry fare board
    Distinct values and duplicates · night ferry
+
+   The operator sets a fare for each whole-hour duration. How many different fare lines does each
+   route need, and how many trips reuse a line?
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

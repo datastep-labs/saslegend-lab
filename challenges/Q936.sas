@@ -1,5 +1,8 @@
-/* Q936   5 kyu   Token stacks · Local targets
+/* Q936   5 kyu   The blank end of a wristband
    Many-to-one merge · token stacks
+
+   Each festival gate requires its own minimum print length. Count the unprinted positions that
+   still need to be filled on each order.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

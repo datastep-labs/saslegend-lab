@@ -1,5 +1,8 @@
-/* Q574   4 kyu   Judge panel · Against the crowd
+/* Q574   4 kyu   An act that stood out
    Comparing a row with its peers · judge panel
+
+   The producer wants to know whether each act beat the average of its fellow performers. Each act
+   gets a comparison of its own.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

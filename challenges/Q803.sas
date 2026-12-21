@@ -1,5 +1,8 @@
-/* Q803   4 kyu   Judge panel · Paired rounds
+/* Q803   4 kyu   A duel at the festival
    Pairing by position · judge panel
+
+   The first act from one stage meets the first from another. Continue in program order and record
+   the margin for each duel.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

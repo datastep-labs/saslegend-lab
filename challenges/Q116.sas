@@ -1,5 +1,8 @@
-/* Q116   6 kyu   Backup bids · Raw readings
+/* Q116   6 kyu   When a bidder walks away
    Row calculation · backup bids
+
+   The auction house has lost another top bidder. What price would the next bidder have offered for
+   each lot, even if the two offers matched?
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

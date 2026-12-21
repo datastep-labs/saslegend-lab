@@ -1,5 +1,8 @@
-/* Q748   5 kyu   Harvest seasons · Dense ladder
+/* Q748   5 kyu   Late fruit for the winter fair
    Dense ranking within groups · harvest seasons
+
+   The organiser gives crops from later calendar quarters first claim on the winter display. Fruit
+   from the same quarter shares a place.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

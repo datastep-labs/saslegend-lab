@@ -1,5 +1,8 @@
-/* Q565   4 kyu   Empty berths · Winner and reserve
+/* Q565   4 kyu   A fallback for the parade
    Stable tie-breaking and selection · empty berths
+
+   Each parking team must nominate its roomiest section and a second one. A blocked entrance could
+   put the first choice out of reach.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

@@ -1,5 +1,8 @@
-/* Q462   6 kyu   Mixed counters · Running line
+/* Q462   6 kyu   The missing box office ledger
    Running totals by group · mixed counters
+
+   A drink spilled on the ledger. Rebuild the running attendance at each door from the slips still
+   in the counters.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

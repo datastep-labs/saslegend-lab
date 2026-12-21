@@ -1,5 +1,8 @@
-/* Q584   3 kyu   Dispatch delays · Against the crowd
+/* Q584   3 kyu   Was that queue unusual?
    Comparing a row with its peers · dispatch delays
+
+   A driver blames one long delay on routine traffic. Test each wait against the other calls handled
+   by that team.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

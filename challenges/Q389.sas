@@ -1,5 +1,8 @@
-/* Q389   4 kyu   Tide changes · Sliding totals
+/* Q389   4 kyu   Wear on the latest watches
    Three-row moving windows · tide changes
+
+   The harbor master estimates recent wear from the total travel across the three latest watches.
+   Each pier starts its own tally.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

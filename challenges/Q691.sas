@@ -1,5 +1,8 @@
-/* Q691   6 kyu   Mixed counters · Spread report
+/* Q691   6 kyu   A rope across the lobby
    Group extremes · mixed counters
+
+   A steward can move the ropes to accommodate changing party sizes. Find the smallest and largest
+   groups and how far apart they are.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

@@ -1,5 +1,8 @@
-/* Q517   6 kyu   Harvest seasons · Running line
+/* Q517   6 kyu   The harvest levy
    Running totals by group · harvest seasons
+
+   A cooperative collects one coin on a first-quarter delivery, two in the second and so on. The
+   treasurer needs running totals for each depot.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

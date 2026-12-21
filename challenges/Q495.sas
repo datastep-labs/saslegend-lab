@@ -1,5 +1,8 @@
-/* Q495   2 kyu   Member milestones · Longest stretch
+/* Q495   2 kyu   A line of veteran volunteers
    Consecutive qualifying rows · member milestones
+
+   Veterans can run registration without a supervisor. Find the longest run of shifts a club could
+   have staffed entirely with experienced members.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

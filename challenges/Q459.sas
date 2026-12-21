@@ -1,5 +1,8 @@
-/* Q459   4 kyu   Badge suffixes · Sliding totals
+/* Q459   4 kyu   Three groups by the counter
    Three-row moving windows · badge suffixes
+
+   Each gate has a waiting area for its three most recent groups. Keep track of their combined meal
+   orders as the line moves.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

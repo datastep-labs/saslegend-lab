@@ -1,5 +1,8 @@
-/* Q613   5 kyu   Score recovery · Dense ladder
+/* Q613   5 kyu   A new podium order
    Dense ranking within groups · score recovery
+
+   The panel has released the corrected scores. Rebuild the placings without leaving holes where
+   players tie.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

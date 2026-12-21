@@ -1,5 +1,8 @@
-/* Q194   6 kyu   Printed serials · Above the floor
+/* Q194   6 kyu   The punch operator
    Expanding one observation into many · printed serials
+
+   An operator feeds the numeric part of each serial into a punch that handles one full strip at a
+   time. Short ends go into a tray.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

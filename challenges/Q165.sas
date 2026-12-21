@@ -1,5 +1,8 @@
-/* Q165   5 kyu   Return policy · Nearest mark
+/* Q165   5 kyu   A disputed return
    Group minimum and ties · return policy
+
+   A librarian is reviewing a case near the appeal deadline. Find comparable returns with the
+   nearest chargeable delays.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

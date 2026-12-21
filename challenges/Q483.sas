@@ -1,5 +1,8 @@
-/* Q483   5 kyu   Calendar nights · New records
+/* Q483   5 kyu   A new record at the guesthouse
    Retained maxima · calendar nights
+
+   The front desk keeps a guestbook for the longest stay so far. A guest who checks out after the
+   same number of nights cannot replace the entry.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    In increasing id order within each crew, keep its first record and any later record strictly

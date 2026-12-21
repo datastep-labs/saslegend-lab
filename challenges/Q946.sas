@@ -1,5 +1,8 @@
-/* Q946   4 kyu   Billing boundaries · Local targets
+/* Q946   4 kyu   How close to a free month?
    Many-to-one merge · billing boundaries
+
+   Every office has its own renewal requirement for a loyalty bonus. Show each customer how many
+   more billing dates they need to cross.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

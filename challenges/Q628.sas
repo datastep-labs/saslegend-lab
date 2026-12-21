@@ -1,5 +1,8 @@
-/* Q628   5 kyu   Battery limits · Dense ladder
+/* Q628   5 kyu   First choice at the charging rack
    Dense ranking within groups · battery limits
+
+   A rider wants the batteries with the most usable charge first. All readings above the display
+   maximum should fall into the same group.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

@@ -1,5 +1,8 @@
-/* Q118   6 kyu   Backup bids · Three bands
+/* Q118   6 kyu   The auctioneer’s colored cards
    Character length and categories · backup bids
+
+   The assistant raises a different card when a backup bid falls short of reserve, matches it or
+   clears it. Prepare the cards before the sale.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

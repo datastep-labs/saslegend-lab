@@ -1,5 +1,8 @@
-/* Q862   4 kyu   Solar panels · Silent crews
+/* Q862   4 kyu   A roof waiting for inspection
    Outer joins with zero counts · solar panels
+
+   The regulator’s report includes every scheduled roof. Count successful tests even if an
+   installation had no completed readings.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

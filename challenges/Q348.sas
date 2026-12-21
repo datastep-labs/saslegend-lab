@@ -1,5 +1,8 @@
-/* Q348   4 kyu   Backup bids · New records
+/* Q348   4 kyu   New confidence in the room
    Retained maxima · backup bids
+
+   A specialist notes each time competition behind a leading bid reaches a new high. A tie confirms
+   the level without raising it.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

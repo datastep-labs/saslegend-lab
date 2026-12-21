@@ -1,5 +1,8 @@
-/* Q648   4 kyu   Echo chamber · Dense ladder
+/* Q648   4 kyu   A listening order
    Dense ranking within groups · echo chamber
+
+   The sound designer plays the most persistent echoes first. Equal final positions belong at the
+   same place in the playlist.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

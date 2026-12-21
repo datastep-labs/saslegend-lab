@@ -1,5 +1,8 @@
-/* Q285   4 kyu   Market weeks · Nearest mark
+/* Q285   4 kyu   The market photographer
    Group minimum and ties · market weeks
+
+   A photographer visits on a fixed weekday. Which bookings come closest on the printed
+   Sunday-to-Saturday timetable, without wrapping into next week?
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

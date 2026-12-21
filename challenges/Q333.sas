@@ -1,5 +1,8 @@
-/* Q333   5 kyu   Empty berths · New records
+/* Q333   5 kyu   The quietest inspection yet
    Retained maxima · empty berths
+
+   A night guard logs a new low in occupancy whenever more bays stand vacant than at any earlier
+   check on the same route.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

@@ -1,5 +1,8 @@
-/* Q460   3 kyu   Badge suffixes · Longest stretch
+/* Q460   3 kyu   The midday rush of large parties
    Consecutive qualifying rows · badge suffixes
+
+   Big parties keep the catering crew off the floor. Identify the longest uninterrupted run of big
+   parties at each entrance.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

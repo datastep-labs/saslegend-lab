@@ -1,5 +1,8 @@
-/* Q697   5 kyu   Padded codes · Count once
+/* Q697   5 kyu   Widths in the type drawer
    Distinct values and duplicates · padded codes
+
+   The printer sets aside one tray for each useful number width. A return to a width already seen
+   means one fewer tray to buy.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

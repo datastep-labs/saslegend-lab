@@ -1,5 +1,8 @@
-/* Q555   4 kyu   Rain gauges · Winner and reserve
+/* Q555   4 kyu   Two days to inspect the drains
    Stable tie-breaking and selection · rain gauges
+
+   Engineers can inspect photographs from just two rainy days per site. They want the heaviest rain
+   and a second example for comparison.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

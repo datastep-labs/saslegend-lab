@@ -1,5 +1,8 @@
-/* Q704   4 kyu   Hidden vowels · Against the crowd
+/* Q704   4 kyu   The word that carried the team
    Comparing a row with its peers · hidden vowels
+
+   A reporter wants to feature every word that outscored the average of its three teammates. It must
+   earn the place on its own.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

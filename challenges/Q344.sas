@@ -1,5 +1,8 @@
-/* Q344   4 kyu   Judge panel · Sliding totals
+/* Q344   4 kyu   A strong finish to the set
    Three-row moving windows · judge panel
+
+   The producer compares the energy of recent acts using the combined verdicts for the three latest
+   performances. Keep stages separate.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

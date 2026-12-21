@@ -1,5 +1,8 @@
-/* Q902   4 kyu   Radio bursts · Silent crews
+/* Q902   4 kyu   A mast lost in the fog
    Outer joins with zero counts · radio bursts
+
+   A harbour report counts reliable samples at each mast. The mast that sent no recordings still
+   needs a line on the report.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

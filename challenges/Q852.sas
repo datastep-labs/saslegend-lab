@@ -1,5 +1,8 @@
-/* Q852   4 kyu   Return policy · Silent crews
+/* Q852   4 kyu   The branch with no returns
    Outer joins with zero counts · return policy
+
+   The board wants a count of escalated cases from every branch on the roster. A closed branch must
+   still be visible.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

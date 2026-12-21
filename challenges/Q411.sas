@@ -1,5 +1,8 @@
-/* Q411   6 kyu   Laser gates · Previous record
+/* Q411   6 kyu   A shift in the starting point
    Previous observations and group boundaries · laser gates
+
+   The athletes move the blocks between trials. Track how far the first recorded break shifts along
+   the lane for each training group.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

@@ -1,5 +1,8 @@
-/* Q742   4 kyu   Market weeks · Count once
+/* Q742   4 kyu   The days customers came back
    Distinct values and duplicates · market weeks
+
+   A seller prints a separate flyer for every weekday she trades. Which markets require the most
+   designs, and how many dates reuse one?
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

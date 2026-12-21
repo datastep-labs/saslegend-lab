@@ -1,5 +1,8 @@
-/* Q330   3 kyu   Radio towers · Longest stretch
+/* Q330   3 kyu   Stay on the air
    Consecutive qualifying rows · radio towers
+
+   A mast earns a longer broadcast slot after sustained coverage. A single weak test can break an
+   otherwise promising run.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

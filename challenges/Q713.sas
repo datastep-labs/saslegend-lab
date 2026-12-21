@@ -1,5 +1,8 @@
-/* Q713   5 kyu   Calendar nights · Dense ladder
+/* Q713   5 kyu   Long stays get the courtyard
    Dense ranking within groups · calendar nights
+
+   The inn assigns its quietest rooms to the longest stays first. Guests staying equally long have
+   the same claim on the courtyard.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Rank the values separately within each crew. Highest gets place 1. Equal values share a place,

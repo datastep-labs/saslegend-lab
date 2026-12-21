@@ -1,5 +1,8 @@
-/* Q984   2 kyu   Year tracker · All close pairs
+/* Q984   2 kyu   Matching pages across years
    Self-joins without duplicates · year tracker
+
+   An archivist wants dates near each other in successive editions of a diary. Find the pairs in
+   each collection with close day numbers.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

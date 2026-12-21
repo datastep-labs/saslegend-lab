@@ -1,5 +1,8 @@
-/* Q732   4 kyu   Watch changes · Count once
+/* Q732   4 kyu   The alarm clock cupboard
    Distinct values and duplicates · watch changes
+
+   A keeper sets a separate clock for each distinct handover hour. Count the clocks each station
+   needs and the times an existing setting will do.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    For each crew, count distinct values as kinds. Set extras to the number of observations left

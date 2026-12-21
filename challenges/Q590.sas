@@ -1,5 +1,8 @@
-/* Q590   4 kyu   Parcel batches · Winner and reserve
+/* Q590   4 kyu   Two mornings for extra staff
    Stable tie-breaking and selection · parcel batches
+
+   The union can send two relief teams to each yard. Assign them to the two departures requiring the
+   most drivers.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

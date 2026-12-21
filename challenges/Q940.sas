@@ -1,5 +1,8 @@
-/* Q940   3 kyu   Token stacks · Limited capacity
+/* Q940   3 kyu   The final spool of the fair
    Greedy allocation within groups · token stacks
+
+   Each stall has only a short piece of paper left. The vendor tries the longest orders first and
+   prints only those that fit in full.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

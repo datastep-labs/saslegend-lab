@@ -1,5 +1,8 @@
-/* Q601   6 kyu   Clockwise dial · Spread report
+/* Q601   6 kyu   A wheel with a favorite number?
    Group extremes · clockwise dial
+
+   A stallholder suspects the results are clustering. Show the difference between the smallest and
+   largest labels reached by each wheel.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

@@ -1,5 +1,8 @@
-/* Q630   4 kyu   Battery limits · Winner and reserve
+/* Q630   4 kyu   A radio and a spare pack
    Stable tie-breaking and selection · battery limits
+
+   Each field team needs two different batteries with the strongest displayed charge. The older
+   record wins when two readings are tied.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

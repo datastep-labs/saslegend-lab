@@ -1,5 +1,8 @@
-/* Q676   6 kyu   Abandoned bins · Spread report
+/* Q676   6 kyu   One set of rails per aisle
    Group extremes · abandoned bins
+
+   A sliding shelf has to take every rack in the aisle. How much adjustment is needed between the
+   narrowest and widest?
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

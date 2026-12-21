@@ -1,5 +1,8 @@
-/* Q372   6 kyu   Clockwise dial · Running line
+/* Q372   6 kyu   Add the spins
    Running totals by group · clockwise dial
+
+   A carnival team earns the printed number of points at the end of every turn. Update each team’s
+   total as the wheel stops.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

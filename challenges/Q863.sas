@@ -1,5 +1,8 @@
-/* Q863   4 kyu   Solar panels · Paired rounds
+/* Q863   4 kyu   A race through the clouds
    Pairing by position · solar panels
+
+   Two sites recorded their panels in matching rounds. Compare the rounded output to find which site
+   led in each round.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

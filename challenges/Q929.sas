@@ -1,5 +1,8 @@
-/* Q929   3 kyu   Padded codes · All close pairs
+/* Q929   3 kyu   Numbers for a matching display
    Self-joins without duplicates · padded codes
+
+   A collector pairs tickets in a narrow cabinet. Find all pairs in each drawer whose useful widths
+   would sit well next to each other.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

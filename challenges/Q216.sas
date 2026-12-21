@@ -1,5 +1,8 @@
-/* Q216   6 kyu   Abandoned bins · Raw readings
+/* Q216   6 kyu   Empty slots at the depot
    Row calculation · abandoned bins
+
+   A night crew emptied half the bins on a rack. Its comma-separated inventory still has to tell the
+   contractor how many spaces to repaint.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

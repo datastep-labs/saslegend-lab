@@ -1,5 +1,8 @@
-/* Q213   7 kyu   Radio bursts · Three bands
+/* Q213   7 kyu   Set the receiver dial
    Character length and categories · radio bursts
+
+   An engineer expects a fixed number of calls in every sample. Sort the recordings into too few,
+   right on cue and more than expected.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

@@ -1,5 +1,8 @@
-/* Q323   5 kyu   Rain gauges · New records
+/* Q323   5 kyu   A record on the garden gate
    Retained maxima · rain gauges
+
+   Children keep a list of the wettest days so far in each garden. They add a date only when the old
+   record is broken.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

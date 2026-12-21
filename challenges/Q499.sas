@@ -1,5 +1,8 @@
-/* Q499   3 kyu   Days left · Sliding totals
+/* Q499   3 kyu   The last three advertising contracts
    Three-row moving windows · days left
+
+   A sales desk promises an advert every day after signing until month end. How many placements did
+   the latest three contracts commit it to?
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

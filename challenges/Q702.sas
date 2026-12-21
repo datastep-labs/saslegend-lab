@@ -1,5 +1,8 @@
-/* Q702   5 kyu   Hidden vowels · Count once
+/* Q702   5 kyu   The prize wheel
    Distinct values and duplicates · hidden vowels
+
+   The teacher paints one space on a prize wheel for each vowel count that appeared. How many
+   different spaces and repeat landings were there?
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

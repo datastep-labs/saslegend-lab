@@ -1,5 +1,8 @@
-/* Q719   3 kyu   Billing boundaries · Against the crowd
+/* Q719   3 kyu   Should this invoice stand out?
    Comparing a row with its peers · billing boundaries
+
+   The auditor suspects one file was renewed more times than its three companions normally were.
+   Check that suspicion for every contract.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

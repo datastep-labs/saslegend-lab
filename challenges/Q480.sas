@@ -1,5 +1,8 @@
-/* Q480   3 kyu   Token stacks · Longest stretch
+/* Q480   3 kyu   The stretch that wore out the ink
    Consecutive qualifying rows · token stacks
+
+   Long jobs use up ink quickly. The print manager wants the first and longest uninterrupted
+   sequence of them at each stall.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

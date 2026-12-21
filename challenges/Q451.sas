@@ -1,5 +1,8 @@
-/* Q451   6 kyu   First anomaly · Previous record
+/* Q451   6 kyu   A fault that moves
    Previous observations and group boundaries · first anomaly
+
+   The service desk wants to know whether the first bad mark is moving toward the edge. Report how
+   far the stop reading shifts on each card.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

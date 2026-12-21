@@ -1,5 +1,8 @@
-/* Q417   6 kyu   Echo chamber · Running line
+/* Q417   6 kyu   A reel of reflected sound
    Running totals by group · echo chamber
+
+   The editor joins clips cut at their last echo. Show the length of the reel after each clip is
+   added in its recording room.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

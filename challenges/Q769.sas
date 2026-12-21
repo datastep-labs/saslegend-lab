@@ -1,5 +1,8 @@
-/* Q769   3 kyu   Signal quorum · Against the crowd
+/* Q769   3 kyu   One burst above the rest
    Comparing a row with its peers · signal quorum
+
+   A pilot claims a burst reached more receivers than the other three tests usually did. Check every
+   burst against its three companions.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

@@ -1,5 +1,8 @@
-/* Q766   6 kyu   Signal quorum · Spread report
+/* Q766   6 kyu   How steady is the antenna?
    Group extremes · signal quorum
+
+   Engineers compare the worst and best counts of clear receivers on each ridge. A large gap may
+   justify a second inspection.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

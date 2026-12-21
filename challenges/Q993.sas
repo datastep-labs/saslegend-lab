@@ -1,5 +1,8 @@
-/* Q993   3 kyu   Courier overlap · Paired rounds
+/* Q993   3 kyu   The morning rota race
    Pairing by position · courier overlap
+
+   Two depots submit their first handover plan, then their second, and so on. Which depot offers
+   more shared days at each round?
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

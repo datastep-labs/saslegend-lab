@@ -1,5 +1,8 @@
-/* Q559   4 kyu   Radio towers · Against the crowd
+/* Q559   4 kyu   A mast above its neighbors
    Comparing a row with its peers · radio towers
+
+   The engineer wants to identify towers that hear more receivers than the surrounding sites
+   typically do. Leave the tower under review out of its benchmark.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

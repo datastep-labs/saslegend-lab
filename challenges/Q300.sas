@@ -1,5 +1,8 @@
-/* Q300   4 kyu   Port windows · Nearest mark
+/* Q300   4 kyu   The visiting tall ship
    Group minimum and ties · port windows
+
+   A tall ship wants a berth for a fixed number of days. Which openings at each quay come closest to
+   the dates requested in length?
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

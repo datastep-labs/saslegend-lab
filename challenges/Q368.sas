@@ -1,5 +1,8 @@
-/* Q368   5 kyu   Spare tiles · New records
+/* Q368   5 kyu   The fullest offcut box
    Retained maxima · spare tiles
+
+   A shop manager remembers the first job and each later one that left a new record number of
+   spares. Rebuild that list.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

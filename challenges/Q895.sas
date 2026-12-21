@@ -1,5 +1,8 @@
-/* Q895   3 kyu   Route depth · Limited capacity
+/* Q895   3 kyu   The last hour of indexing
    Greedy allocation within groups · route depth
+
+   Every folder visit costs the crawler a credit. Try the deepest routes first and use what is left
+   on shorter routes in the same archive.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

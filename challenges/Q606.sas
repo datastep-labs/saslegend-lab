@@ -1,5 +1,8 @@
-/* Q606   6 kyu   Loaded pallets · Spread report
+/* Q606   6 kyu   Room for improvement on the dock
    Group extremes · loaded pallets
+
+   One loading crew claims to pack more consistently. Compare each crew’s range in rounded
+   percentage points before deciding.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

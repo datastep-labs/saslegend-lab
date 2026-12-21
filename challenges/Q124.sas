@@ -1,5 +1,8 @@
-/* Q124   6 kyu   Dispatch delays · Above the floor
+/* Q124   6 kyu   Compensation for the wait
    Expanding one observation into many · dispatch delays
+
+   A stalled pickup earns a voucher for each complete period of backup delay. The payment office
+   needs to issue each voucher separately.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

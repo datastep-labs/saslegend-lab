@@ -1,5 +1,8 @@
-/* Q119   6 kyu   Backup bids · Above the floor
+/* Q119   6 kyu   Split the deposit
    Expanding one observation into many · backup bids
+
+   The cashier takes a deposit in full blocks of credit against the backup offer. Each complete
+   block needs its own numbered receipt.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

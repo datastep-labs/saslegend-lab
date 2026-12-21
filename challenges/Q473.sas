@@ -1,5 +1,8 @@
-/* Q473   5 kyu   Hidden vowels · New records
+/* Q473   5 kyu   The word to beat
    Retained maxima · hidden vowels
+
+   A champion’s card stays on the easel until another word wins more vowel points. Which cards got a
+   turn in the spotlight?
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

@@ -1,5 +1,8 @@
-/* Q744   3 kyu   Market weeks · Against the crowd
+/* Q744   3 kyu   An unusually late booking
    Comparing a row with its peers · market weeks
+
+   A manager suspects a stall has a booking far later in the week than usual. Compare each weekday
+   number with the other three at its market.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

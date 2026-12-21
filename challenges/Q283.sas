@@ -1,5 +1,8 @@
-/* Q283   6 kyu   Market weeks · Three bands
+/* Q283   6 kyu   The day the bakers arrive
    Character length and categories · market weeks
+
+   On a fixed day each week the bread stalls move into the square. Separate bookings before the
+   move, on the day and after it.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

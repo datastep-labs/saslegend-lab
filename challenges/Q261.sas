@@ -1,5 +1,8 @@
-/* Q261   6 kyu   Member milestones · Raw readings
+/* Q261   6 kyu   One day shy of a medal
    Row calculation · member milestones
+
+   A sailing club awards pins on membership anniversaries. Someone who joined in December insists
+   that January makes a full year.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

@@ -1,5 +1,8 @@
-/* Q603   4 kyu   Clockwise dial · Dense ladder
+/* Q603   4 kyu   Places by the printed number
    Dense ranking within groups · clockwise dial
+
+   A competition ranks spins by the number below the final pointer. Two identical landings should
+   sit on the same rung.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

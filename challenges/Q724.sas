@@ -1,5 +1,8 @@
-/* Q724   3 kyu   Member milestones · Against the crowd
+/* Q724   3 kyu   A sailor among newcomers
    Comparing a row with its peers · member milestones
+
+   The skipper wants to spot members who have served longer than their three crewmates average.
+   Check each sailor against the others on the boat.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

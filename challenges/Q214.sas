@@ -1,5 +1,8 @@
-/* Q214   6 kyu   Radio bursts · Above the floor
+/* Q214   6 kyu   Bundle the beacon calls
    Expanding one observation into many · radio bursts
+
+   A radio operator files one confirmation for every complete bundle of calls in a recording. Spare
+   calls cannot carry into the next recording.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

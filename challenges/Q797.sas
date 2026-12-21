@@ -1,5 +1,8 @@
-/* Q797   4 kyu   Wind tunnel · Silent crews
+/* Q797   4 kyu   A tunnel without results
    Outer joins with zero counts · wind tunnel
+
+   The test director needs to know how often each team reached its target. A closed tunnel should
+   still have a place on the list.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

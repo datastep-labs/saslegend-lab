@@ -1,5 +1,8 @@
-/* Q331   6 kyu   Empty berths · Previous record
+/* Q331   6 kyu   A space opens up
    Previous observations and group boundaries · empty berths
+
+   The parking office wants to see whether spaces were filling up or becoming available between
+   successive inspections on the same beat.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

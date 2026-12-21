@@ -1,5 +1,8 @@
-/* Q860   3 kyu   Battery limits · Limited capacity
+/* Q860   3 kyu   Space in the reserve bank
    Greedy allocation within groups · battery limits
+
+   A depot can accept only whole packs into its remaining storage allowance. Admit the highest
+   charge first, then try the rest in order.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

@@ -1,5 +1,8 @@
-/* Q549   4 kyu   Ticket booth · Against the crowd
+/* Q549   4 kyu   Did one party spend more?
    Comparing a row with its peers · ticket booth
+
+   A producer is comparing each booking with the other parties at that booth. A large family should
+   not raise its own benchmark.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

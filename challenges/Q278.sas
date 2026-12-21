@@ -1,5 +1,8 @@
-/* Q278   6 kyu   Night ferry · Three bands
+/* Q278   6 kyu   The standard fuel allowance
    Character length and categories · night ferry
+
+   A company budgets fuel by whole sailing hours. Find trips under the standard allowance, right on
+   it and over it.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

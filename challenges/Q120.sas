@@ -1,5 +1,8 @@
-/* Q120   4 kyu   Backup bids · Nearest mark
+/* Q120   4 kyu   A comparable lot
    Group minimum and ties · backup bids
+
+   A valuer needs examples where the next bidder’s offer came closest to a reference price. Keep
+   equally close examples for discussion.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

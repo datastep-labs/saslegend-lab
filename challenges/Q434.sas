@@ -1,5 +1,8 @@
-/* Q434   4 kyu   Route depth · Sliding totals
+/* Q434   4 kyu   The guide remembers three trips
    Three-row moving windows · route depth
+
+   A kiosk stores the menu steps from its three most recent tours. Estimate how many entries it
+   needs to keep as each tour ends.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

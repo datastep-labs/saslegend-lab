@@ -1,5 +1,8 @@
-/* Q873   4 kyu   Laser gates · Paired rounds
+/* Q873   4 kyu   The synchronized start
    Pairing by position · laser gates
+
+   Two teams made their starts in the same round order. Compare where each first beam broke and
+   record any ties.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

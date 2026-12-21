@@ -1,5 +1,8 @@
-/* Q693   5 kyu   Mixed counters · Dense ladder
+/* Q693   5 kyu   The busiest entrance slots
    Dense ranking within groups · mixed counters
+
+   The theatre has to assign its fastest ticket takers to the largest arrivals. Give equal crowds an
+   equal claim on the staff.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

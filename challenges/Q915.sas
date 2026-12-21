@@ -1,5 +1,8 @@
-/* Q915   2 kyu   First anomaly · Limited capacity
+/* Q915   2 kyu   The workshop has one hour
    Greedy allocation within groups · first anomaly
+
+   Replaying a scan costs one credit per position rewound. Try the longest rewinds first and fit in
+   shorter jobs before closing.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

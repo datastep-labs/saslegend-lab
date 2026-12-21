@@ -1,5 +1,8 @@
-/* Q672   5 kyu   Radio bursts · Count once
+/* Q672   5 kyu   A drawer of calibration tapes
    Distinct values and duplicates · radio bursts
+
+   A radio school wants an example of every call count. How many different lessons and how many
+   spare tapes does each set offer?
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

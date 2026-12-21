@@ -1,5 +1,8 @@
-/* Q796   5 kyu   Wind tunnel · Local targets
+/* Q796   5 kyu   How far from the stress target?
    Many-to-one merge · wind tunnel
+
+   A wing test needs a minimum speed swing. Calculate how much more variation each trial would have
+   needed under its own specification.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

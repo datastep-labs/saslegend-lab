@@ -1,5 +1,8 @@
-/* Q770   3 kyu   Signal quorum · Winner and reserve
+/* Q770   3 kyu   The main recording and the spare
    Stable tie-breaking and selection · signal quorum
+
+   A science show wants two recordings per team with the most clear receivers. Decide which one to
+   play first and which one to keep in reserve.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

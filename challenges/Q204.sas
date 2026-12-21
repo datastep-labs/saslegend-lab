@@ -1,5 +1,8 @@
-/* Q204   6 kyu   Route depth · Above the floor
+/* Q204   6 kyu   Rest stops in the archive
    Expanding one observation into many · route depth
+
+   Each complete stretch of folder levels earns a return shortcut. Draw up a numbered list of
+   shortcuts to install on each route.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

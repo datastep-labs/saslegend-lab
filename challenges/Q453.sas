@@ -1,5 +1,8 @@
-/* Q453   4 kyu   First anomaly · New records
+/* Q453   4 kyu   The furthest stop yet
    Retained maxima · first anomaly
+
+   A technician chalks the first stop reading on each feeder, then changes it only when a later
+   reading is greater.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

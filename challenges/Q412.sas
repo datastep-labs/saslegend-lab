@@ -1,5 +1,8 @@
-/* Q412   6 kyu   Laser gates · Running line
+/* Q412   6 kyu   A relay of beam scores
    Running totals by group · laser gates
+
+   Each team earns points equal to the position of its first broken beam. The scoreboard needs a
+   running total as runners finish.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

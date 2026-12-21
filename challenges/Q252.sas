@@ -1,5 +1,8 @@
-/* Q252   7 kyu   Calendar nights · On the line
+/* Q252   7 kyu   The innkeeper’s discount
    Filtering a calculated value · calendar nights
+
+   The inn promises a free breakfast for stays reaching a minimum length. A guest who crosses New
+   Year wants to know if the booking qualifies.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Keep each id and value at or above 4. Include the exact cutoff.

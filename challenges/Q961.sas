@@ -1,5 +1,8 @@
-/* Q961   4 kyu   Watch changes · Local targets
+/* Q961   4 kyu   An early arrival at the pier
    Many-to-one merge · watch changes
+
+   Every pier has a scheduled relief hour. Show how many clock hours early the new keeper arrived,
+   giving no early credit for a late arrival.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Find the target for each row’s crew in work.sl_rules. Set shortfall to the extra amount needed to

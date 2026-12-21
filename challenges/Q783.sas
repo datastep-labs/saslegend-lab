@@ -1,5 +1,8 @@
-/* Q783   4 kyu   Rain gauges · Paired rounds
+/* Q783   4 kyu   Rain across the valley
    Pairing by position · rain gauges
+
+   Two observers read on matching rounds from opposite hillsides. The forecaster wants to know which
+   side got more rain each time.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

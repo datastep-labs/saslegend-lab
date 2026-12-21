@@ -1,5 +1,8 @@
-/* Q716   6 kyu   Billing boundaries · Spread report
+/* Q716   6 kyu   How far apart are the fees?
    Group extremes · billing boundaries
+
+   The storage owner is considering a flat fee. Compare the smallest and largest renewal counts at
+   each yard before she decides.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

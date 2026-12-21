@@ -1,5 +1,8 @@
-/* Q384   4 kyu   Score recovery · Sliding totals
+/* Q384   4 kyu   Form over the last three games
    Three-row moving windows · score recovery
+
+   The team selects its line-up using recent points. Recreate the three-game form table after the
+   appeals are settled.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

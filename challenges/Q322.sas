@@ -1,5 +1,8 @@
-/* Q322   6 kyu   Rain gauges · Running line
+/* Q322   6 kyu   A season in the cistern
    Running totals by group · rain gauges
+
+   Each allotment stores its own rainwater. The keeper wants to see how quickly the recorded supply
+   builds up over the season.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

@@ -1,5 +1,8 @@
-/* Q575   4 kyu   Judge panel · Winner and reserve
+/* Q575   4 kyu   An encore and an understudy
    Stable tie-breaking and selection · judge panel
+
+   One act per stage earns the encore. A second performer needs to stay nearby in case the winner
+   leaves early.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

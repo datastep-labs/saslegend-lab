@@ -1,5 +1,8 @@
-/* Q227   7 kyu   Badge suffixes · On the line
+/* Q227   7 kyu   A seat at the banquet
    Filtering a calculated value · badge suffixes
+
+   Guests with enough meal vouchers can book a banquet seat. Find every badge that qualifies,
+   including one right on the minimum.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

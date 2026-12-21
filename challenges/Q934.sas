@@ -1,5 +1,8 @@
-/* Q934   3 kyu   Hidden vowels · All close pairs
+/* Q934   3 kyu   Balanced cards for a rematch
    Self-joins without duplicates · hidden vowels
+
+   A teacher wants closely matched pairs for a second word game. Give her all the pairings she can
+   make from each team’s pile.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

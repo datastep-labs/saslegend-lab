@@ -1,5 +1,8 @@
-/* Q570   4 kyu   Wind tunnel · Winner and reserve
+/* Q570   4 kyu   Footage for the design review
    Stable tie-breaking and selection · wind tunnel
+
+   The team will show the trial with the widest speed swing. Pick a second clip too, in case the
+   first was recorded out of focus.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

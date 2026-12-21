@@ -1,5 +1,8 @@
-/* Q547   5 kyu   Ticket booth · Count once
+/* Q547   5 kyu   Preset buttons on the till
    Distinct values and duplicates · ticket booth
+
+   Cashiers ask for a shortcut button for each different bill. Count the buttons needed and the
+   repeat bookings they would speed up.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

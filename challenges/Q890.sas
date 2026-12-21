@@ -1,5 +1,8 @@
-/* Q890   3 kyu   Street signs · Limited capacity
+/* Q890   3 kyu   The night before the parade
    Greedy allocation within groups · street signs
+
+   Each district has a crate of brass letters left. Install the longest names that fit and keep
+   looking after an order proves too big.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

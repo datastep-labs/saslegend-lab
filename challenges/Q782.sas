@@ -1,5 +1,8 @@
-/* Q782   4 kyu   Rain gauges · Silent crews
+/* Q782   4 kyu   Can the pump stay off?
    Outer joins with zero counts · rain gauges
+
+   The council counts days when rainfall alone met the watering target. The report must also show
+   gardens with no readings.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

@@ -1,5 +1,8 @@
-/* Q987   3 kyu   Port windows · Silent crews
+/* Q987   3 kyu   A port behind a sandbar
    Outer joins with zero counts · port windows
+
+   A new sandbar kept one yard from offering any berths. Include that yard when counting the
+   openings long enough for local repair work.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

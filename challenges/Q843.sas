@@ -1,5 +1,8 @@
-/* Q843   4 kyu   Score recovery · Paired rounds
+/* Q843   4 kyu   The replay trophy
    Pairing by position · score recovery
+
+   Two teams competed over matching rounds. Compare their restored scores and find the winning
+   margin for each round.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

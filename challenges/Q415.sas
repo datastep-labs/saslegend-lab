@@ -1,5 +1,8 @@
-/* Q415   3 kyu   Laser gates · Longest stretch
+/* Q415   3 kyu   Holding a long approach
    Consecutive qualifying rows · laser gates
+
+   A qualifying start needs the first break far enough along the strip. How many times in a row
+   could each group achieve it?
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

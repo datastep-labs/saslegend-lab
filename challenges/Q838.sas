@@ -1,5 +1,8 @@
-/* Q838   3 kyu   Loaded pallets · Paired rounds
+/* Q838   3 kyu   At opposite ends of the belt
    Pairing by position · loaded pallets
+
+   Two teams each pack a pallet on every turn. Find the lead in percentage points after rounding
+   both displayed readings.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

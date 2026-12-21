@@ -1,5 +1,8 @@
-/* Q126   7 kyu   Parcel batches · Raw readings
+/* Q126   7 kyu   No parcel left on the dock
    Row calculation · parcel batches
+
+   A freight clerk filled the first few trucks and went home. The last handful of parcels may still
+   need a whole vehicle.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

@@ -1,5 +1,8 @@
-/* Q698   5 kyu   Padded codes · Dense ladder
+/* Q698   5 kyu   Which ticket needs the big press?
    Dense ranking within groups · padded codes
+
+   The station lends its widest press to the longest unpadded numbers first. Padding must have no
+   say in the queue.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

@@ -1,5 +1,8 @@
-/* Q345   3 kyu   Judge panel · Longest stretch
+/* Q345   3 kyu   The winning streak on stage
    Consecutive qualifying rows · judge panel
+
+   A sponsor rewards a run of strong performances. An act falling just below the required mark
+   breaks the streak for that company.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

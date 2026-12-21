@@ -1,5 +1,8 @@
-/* Q688   5 kyu   Badge suffixes · Dense ladder
+/* Q688   5 kyu   First call for the banquet tables
    Dense ranking within groups · badge suffixes
+
+   Larger parties get earlier seating priority. The hall should give equal bookings the same place
+   in the queue.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

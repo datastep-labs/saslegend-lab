@@ -1,5 +1,8 @@
-/* Q402   6 kyu   Solar panels · Running line
+/* Q402   6 kyu   Roof by roof power estimates
    Running totals by group · solar panels
+
+   The installer adds each panel’s rounded contribution to a running figure for that roof. Workers
+   need to see the estimate after each connection.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

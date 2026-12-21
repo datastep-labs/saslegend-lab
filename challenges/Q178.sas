@@ -1,5 +1,8 @@
-/* Q178   6 kyu   Crate tariffs · Three bands
+/* Q178   6 kyu   Three queues at customs
    Character length and categories · crate tariffs
+
+   The cargo desk routes bills according to whether the final charge is below, exactly on or over
+   the usual allowance.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

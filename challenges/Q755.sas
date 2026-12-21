@@ -1,5 +1,8 @@
-/* Q755   3 kyu   Year tracker · Winner and reserve
+/* Q755   3 kyu   The two latest first flowers
    Stable tie-breaking and selection · year tracker
+
+   An editor wants two photographs per garden of first blooms that took the longest to appear after
+   New Year. Select a cover shot and its backup.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

@@ -1,5 +1,8 @@
-/* Q882   4 kyu   Printed serials · Silent crews
+/* Q882   4 kyu   A recall with no returns
    Outer joins with zero counts · printed serials
+
+   Every station owes the recall team a count of readable serials. Keep the station that never
+   received a shipment on the report.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

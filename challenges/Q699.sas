@@ -1,5 +1,8 @@
-/* Q699   4 kyu   Padded codes · Against the crowd
+/* Q699   4 kyu   One number hogs the display
    Comparing a row with its peers · padded codes
+
+   A museum volunteer suspects one ticket needs unusually many positions. Compare its useful width
+   to the other three on that stand.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

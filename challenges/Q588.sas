@@ -1,5 +1,8 @@
-/* Q588   5 kyu   Parcel batches · Dense ladder
+/* Q588   5 kyu   The departure board
    Dense ranking within groups · parcel batches
+
+   Heavy convoys leave before short ones while the access road is clear. Number the fleet sizes in
+   order and show ties together.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

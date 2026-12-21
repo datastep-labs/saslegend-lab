@@ -1,5 +1,8 @@
-/* Q668   5 kyu   Filename tails · Dense ladder
+/* Q668   5 kyu   First into the renaming queue
    Dense ranking within groups · filename tails
+
+   The photo editor reviews the longest names first. A number and a word of equal length should
+   receive equal priority.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

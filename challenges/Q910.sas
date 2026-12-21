@@ -1,5 +1,8 @@
-/* Q910   2 kyu   Abandoned bins · Limited capacity
+/* Q910   2 kyu   The last wall in the storeroom
    Greedy allocation within groups · abandoned bins
+
+   Each crew has a limited run of wall space. Mount whole racks from the widest down and keep trying
+   when a long rack will not fit.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

@@ -1,5 +1,8 @@
-/* Q279   6 kyu   Night ferry · Above the floor
+/* Q279   6 kyu   The ferry watch rota
    Expanding one observation into many · night ferry
+
+   A crossing can fit several complete watches between departure and docking. Number each full watch
+   and leave short spells to the captain.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

@@ -1,5 +1,8 @@
-/* Q373   4 kyu   Clockwise dial · New records
+/* Q373   4 kyu   The lucky spin
    Retained maxima · clockwise dial
+
+   The crowd cheers the first score of the day and every new high. Landing on the same number twice
+   is good for just one record.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

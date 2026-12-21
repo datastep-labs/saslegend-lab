@@ -1,5 +1,8 @@
-/* Q337   6 kyu   Wind tunnel · Running line
+/* Q337   6 kyu   How much turbulence so far?
    Running totals by group · wind tunnel
+
+   The lab uses cumulative speed swing as a simple test workload measure. Each crew has its own
+   meter to reset.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

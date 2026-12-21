@@ -1,5 +1,8 @@
-/* Q230   5 kyu   Badge suffixes · Nearest mark
+/* Q230   5 kyu   A guest for the tasting
    Group minimum and ties · badge suffixes
+
+   The organisers need a test order as close as possible to a sample size. Find all equally suitable
+   badge holders at each gate.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

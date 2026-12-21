@@ -1,5 +1,8 @@
-/* Q868   3 kyu   Crate tariffs · Paired rounds
+/* Q868   3 kyu   A race to clear the docks
    Pairing by position · crate tariffs
+
+   Two crews released crates in matching rounds. Show which crew generated the greater charge on
+   each round and by how much.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

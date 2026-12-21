@@ -1,5 +1,8 @@
-/* Q241   7 kyu   Hidden vowels · Raw readings
+/* Q241   7 kyu   A bag of red letters
    Row calculation · hidden vowels
+
+   A classroom game gives one red tile for every vowel in a word. Someone has put Y in the red bag
+   and the scorekeeper wants a recount.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

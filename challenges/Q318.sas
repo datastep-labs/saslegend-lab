@@ -1,5 +1,8 @@
-/* Q318   5 kyu   Ticket booth · New records
+/* Q318   5 kyu   Biggest booking so far
    Retained maxima · ticket booth
+
+   A bell rings whenever a booth takes its largest payment yet. A busy cashier wants to reconstruct
+   which bookings should have rung it.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

@@ -1,5 +1,8 @@
-/* Q736   6 kyu   Night ferry · Spread report
+/* Q736   6 kyu   How steady is the timetable?
    Group extremes · night ferry
+
+   A commuter wants to know the gap between the fastest and slowest crossings. Report both ends of
+   each timetable in whole hours.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

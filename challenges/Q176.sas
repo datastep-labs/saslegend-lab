@@ -1,5 +1,8 @@
-/* Q176   6 kyu   Crate tariffs · Raw readings
+/* Q176   6 kyu   The fifth kilo
    Row calculation · crate tariffs
+
+   A porter has quoted a shipment using one flat rate. The shipping clerk needs the correct charge
+   once the heavier kilos enter a different tariff.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

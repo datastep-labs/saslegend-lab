@@ -1,5 +1,8 @@
-/* Q758   4 kyu   Port windows · Dense ladder
+/* Q758   4 kyu   A waiting list for long repairs
    Dense ranking within groups · port windows
+
+   The port publishes its longest openings first for owners planning large refits. Slots that last
+   equally long belong in the same tier.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

@@ -1,5 +1,8 @@
-/* Q448   4 kyu   Abandoned bins · New records
+/* Q448   4 kyu   The longest rack on the walk
    Retained maxima · abandoned bins
+
+   A forklift driver updates the minimum clearance sign whenever a longer rack turns up. Trace the
+   updates through each aisle.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

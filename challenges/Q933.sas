@@ -1,5 +1,8 @@
-/* Q933   4 kyu   Hidden vowels · Paired rounds
+/* Q933   4 kyu   The buzzer at the word final
    Pairing by position · hidden vowels
+
+   Two teams reveal a word together on each buzzer. Call the higher vowel score and the margin for
+   every turn.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

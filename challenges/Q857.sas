@@ -1,5 +1,8 @@
-/* Q857   4 kyu   Battery limits · Silent crews
+/* Q857   4 kyu   Report the idle charger
    Outer joins with zero counts · battery limits
+
+   The station manager needs a count of batteries ready for use, including a zero for any station
+   that filed no readings.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

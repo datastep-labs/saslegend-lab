@@ -1,5 +1,8 @@
-/* Q416   6 kyu   Echo chamber · Previous record
+/* Q416   6 kyu   After the curtain went up
    Previous observations and group boundaries · echo chamber
+
+   The crew measured the final echo before and after each change of scenery. Track the shift from
+   one reading to the next within each hall.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

@@ -1,5 +1,8 @@
-/* Q526   6 kyu   Port windows · Previous record
+/* Q526   6 kyu   One berth offer to the next
    Previous observations and group boundaries · port windows
+
+   A broker sends offers to the shipowner in order. Does each new window give the yard more or fewer
+   operating days than the previous one?
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

@@ -1,5 +1,8 @@
-/* Q211   7 kyu   Radio bursts · Raw readings
+/* Q211   7 kyu   Two letters from the lighthouse
    Row calculation · radio bursts
+
+   A lighthouse repeats a two-letter call between bursts of static. An old receiver mixes upper and
+   lower case, but the call is the same.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

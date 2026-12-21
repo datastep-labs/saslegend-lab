@@ -1,5 +1,8 @@
-/* Q871   5 kyu   Laser gates · Local targets
+/* Q871   5 kyu   Steps still to go
    Many-to-one merge · laser gates
+
+   Every lane has a different first-break goal. Tell each athlete how many positions still separate
+   the recorded score from that goal.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

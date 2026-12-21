@@ -1,5 +1,8 @@
-/* Q281   6 kyu   Market weeks · Raw readings
+/* Q281   6 kyu   Sunday is stall one
    Row calculation · market weeks
+
+   A market rotates its traders through seven stalls. The first stall opens on Sunday, and a
+   handwritten list gives only the sale dates.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

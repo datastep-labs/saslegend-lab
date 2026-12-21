@@ -1,5 +1,8 @@
-/* Q951   4 kyu   Member milestones · Local targets
+/* Q951   4 kyu   A seat on the committee
    Many-to-one merge · member milestones
+
+   Each chapter has a service requirement for joining its committee. Show applicants how many more
+   anniversaries stand between them and a seat.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

@@ -1,5 +1,8 @@
-/* Q564   4 kyu   Empty berths · Against the crowd
+/* Q564   4 kyu   An unusually quiet corner
    Comparing a row with its peers · empty berths
+
+   The light above one garage row may be broken. Find rows with noticeably more empty bays than
+   their neighbors typically have.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

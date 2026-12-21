@@ -1,5 +1,8 @@
-/* Q633   5 kyu   Solar panels · Dense ladder
+/* Q633   5 kyu   The solar fair rankings
    Dense ranking within groups · solar panels
+
+   A science fair ranks the panels at each school by output. Identical rounded readings share a
+   position on the scoreboard.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

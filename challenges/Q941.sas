@@ -1,5 +1,8 @@
-/* Q941   5 kyu   Calendar nights · Local targets
+/* Q941   5 kyu   Extend the booking
    Many-to-one merge · calendar nights
+
+   Each branch offers a different long-stay deal. A travel agent needs to tell each guest how many
+   more nights would secure it.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Find the target for each row’s crew in work.sl_rules. Set shortfall to the extra amount needed to

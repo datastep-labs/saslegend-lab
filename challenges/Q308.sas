@@ -1,5 +1,8 @@
-/* Q308   6 kyu   Signal quorum · Three bands
+/* Q308   6 kyu   The launch board
    Character length and categories · signal quorum
+
+   A controller compares the number of clear readings with the standard for a launch. A silent
+   receiver cannot cast a vote.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

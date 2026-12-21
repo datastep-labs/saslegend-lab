@@ -1,5 +1,8 @@
-/* Q457   6 kyu   Badge suffixes · Running line
+/* Q457   6 kyu   Lunches claimed at the gate
    Running totals by group · badge suffixes
+
+   A caterer totals the vouchers coming through each gate. Update each gate’s tally after every
+   guest, including a guest asking for none.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

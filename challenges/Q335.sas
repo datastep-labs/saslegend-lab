@@ -1,5 +1,8 @@
-/* Q335   3 kyu   Empty berths · Longest stretch
+/* Q335   3 kyu   Keep the entrance open
    Consecutive qualifying rows · empty berths
+
+   The garage can leave its entrance barrier up while vacancies hold above a safety margin. Find its
+   longest unbroken opening.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

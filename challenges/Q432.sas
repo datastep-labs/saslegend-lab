@@ -1,5 +1,8 @@
-/* Q432   6 kyu   Route depth · Running line
+/* Q432   6 kyu   The cost of walking the tree
    Running totals by group · route depth
+
+   The archive bills two research groups by the number of directories visited. Reopen each route
+   from the top and update the bill.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

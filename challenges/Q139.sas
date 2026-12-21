@@ -1,5 +1,8 @@
-/* Q139   6 kyu   Spare tiles · Above the floor
+/* Q139   6 kyu   Little bags for repairs
    Expanding one observation into many · spare tiles
+
+   The builder returns spare tiles in sealed repair bags. Every complete bag gets a serial number.
+   Loose pieces stay on the bench.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

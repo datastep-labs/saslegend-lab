@@ -1,5 +1,8 @@
-/* Q823   4 kyu   Bakery trays · Paired rounds
+/* Q823   4 kyu   The oven challenge
    Pairing by position · bakery trays
+
+   Two crews baked in matching rounds during the market fair. Find the team with more complete trays
+   and the difference in each round.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

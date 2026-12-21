@@ -1,5 +1,8 @@
-/* Q792   4 kyu   Empty berths · Silent crews
+/* Q792   4 kyu   The unmanned garage
    Outer joins with zero counts · empty berths
+
+   One attendant never sent a vacancy count. The office wants a record of how often each garage met
+   its target, including that one.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

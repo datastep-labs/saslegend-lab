@@ -1,5 +1,8 @@
-/* Q127   7 kyu   Parcel batches · On the line
+/* Q127   7 kyu   Call the convoy marshal
    Filtering a calculated value · parcel batches
+
+   A large departure needs a marshal to clear the gate. Identify every batch that will put enough
+   trucks on the road to require one.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

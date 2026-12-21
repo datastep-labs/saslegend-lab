@@ -1,5 +1,8 @@
-/* Q533   4 kyu   Courier overlap · New records
+/* Q533   4 kyu   The most time to learn
    Retained maxima · courier overlap
+
+   The union saves the first handover plan and any plan that sets a new record for days together.
+   Find those plans in rota order.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

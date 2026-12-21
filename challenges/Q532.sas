@@ -1,5 +1,8 @@
-/* Q532   5 kyu   Courier overlap · Running line
+/* Q532   5 kyu   Two drivers on the payroll
    Running totals by group · courier overlap
+
+   The depot pays a training premium for every day a pair of drivers works together. Rebuild the
+   running total of premium days for each office.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

@@ -1,5 +1,8 @@
-/* Q585   3 kyu   Dispatch delays · Winner and reserve
+/* Q585   3 kyu   Which customers get a call?
    Stable tie-breaking and selection · dispatch delays
+
+   The dispatch lead has time to call back two customers per area. Start with the longest waits and
+   keep the booking order for ties.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

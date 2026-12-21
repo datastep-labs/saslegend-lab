@@ -1,5 +1,8 @@
-/* Q500   2 kyu   Days left · Longest stretch
+/* Q500   2 kyu   The month-end breathing space
    Consecutive qualifying rows · days left
+
+   A print room works more easily when orders leave enough days to spare. Find its longest run of
+   comfortably timed arrivals.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

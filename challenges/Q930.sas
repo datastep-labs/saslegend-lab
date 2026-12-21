@@ -1,5 +1,8 @@
-/* Q930   3 kyu   Padded codes · Limited capacity
+/* Q930   3 kyu   The type runs out at noon
    Greedy allocation within groups · padded codes
+
+   Each bench gets a small box of metal digits. Print whole numbers in order of width, turning to
+   smaller tickets when a long one will not fit.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

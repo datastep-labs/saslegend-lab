@@ -1,5 +1,8 @@
-/* Q238   7 kyu   Padded codes · Three bands
+/* Q238   7 kyu   The brass ticket holder
    Character length and categories · padded codes
+
+   A collector has a brass frame built for a fixed number of significant digits. Some tickets rattle
+   inside it and others stick out.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

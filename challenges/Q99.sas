@@ -1,5 +1,8 @@
-/* Q99   6 kyu   Radio towers · Above the floor
+/* Q99   6 kyu   Build the relay teams
    Expanding one observation into many · radio towers
+
+   The station can form a working relay only from a complete group of responding receivers. The
+   engineer needs one line per relay.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

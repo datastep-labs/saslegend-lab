@@ -1,5 +1,8 @@
-/* Q870   2 kyu   Crate tariffs · Limited capacity
+/* Q870   2 kyu   Pay what fits in the float
    Greedy allocation within groups · crate tariffs
+
+   Each crew has limited credit at customs. Settle the largest complete bills first, then see which
+   smaller crates can still be released.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

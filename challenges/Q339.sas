@@ -1,5 +1,8 @@
-/* Q339   4 kyu   Wind tunnel · Sliding totals
+/* Q339   4 kyu   A gust that lingers
    Three-row moving windows · wind tunnel
+
+   The lab flags instability across recent trials. It needs the combined swing of up to three runs
+   without carrying readings between teams.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

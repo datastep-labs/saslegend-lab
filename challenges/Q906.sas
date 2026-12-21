@@ -1,5 +1,8 @@
-/* Q906   4 kyu   Abandoned bins · Local targets
+/* Q906   4 kyu   How many slots are we short?
    Many-to-one merge · abandoned bins
+
+   Each aisle has its own minimum rack size. Count the new bin positions the carpenter must fit to
+   every undersized frame.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

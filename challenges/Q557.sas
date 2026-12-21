@@ -1,5 +1,8 @@
-/* Q557   5 kyu   Radio towers · Count once
+/* Q557   5 kyu   Settings for the simulator
    Distinct values and duplicates · radio towers
+
+   A training simulator needs one setting for every observed number of live receivers. Repeated
+   settings can share a test script.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

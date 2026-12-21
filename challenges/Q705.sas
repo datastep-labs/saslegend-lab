@@ -1,5 +1,8 @@
-/* Q705   4 kyu   Hidden vowels · Winner and reserve
+/* Q705   4 kyu   The winning word and its understudy
    Stable tie-breaking and selection · hidden vowels
+
+   A child will read out the highest scoring card in each group. Pick another card in case the
+   winner gets lost on the way to assembly.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

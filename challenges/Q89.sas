@@ -1,5 +1,8 @@
-/* Q89   6 kyu   Ticket booth · Above the floor
+/* Q89   6 kyu   Stamps at the box office
    Expanding one observation into many · ticket booth
+
+   Regular visitors earn one stamp for every full block of spending. The printer needs one
+   instruction for each stamp on a purchase.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

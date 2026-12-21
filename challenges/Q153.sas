@@ -1,5 +1,8 @@
-/* Q153   7 kyu   Score recovery · Three bands
+/* Q153   7 kyu   Exactly on the line
    Character length and categories · score recovery
+
+   The scorekeeper needs to tell apart appeals that fell short, matched the benchmark or cleared it.
+   A blank final card sends her back to the replay.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

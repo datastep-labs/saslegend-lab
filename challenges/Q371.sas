@@ -1,5 +1,8 @@
-/* Q371   6 kyu   Clockwise dial · Previous record
+/* Q371   6 kyu   The scorekeeper’s correction
    Previous observations and group boundaries · clockwise dial
+
+   The digital scoreboard records the difference between successive dial scores. The referee wants
+   to know whether the printed score went up or down.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

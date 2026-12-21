@@ -1,5 +1,8 @@
-/* Q853   4 kyu   Return policy · Paired rounds
+/* Q853   4 kyu   Side by side at the desk
    Pairing by position · return policy
+
+   Two branches checked in tools in the same sequence of rounds. Which one recorded the longer
+   adjusted delay each time?
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

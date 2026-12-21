@@ -1,5 +1,8 @@
-/* Q505   2 kyu   Watch changes · Longest stretch
+/* Q505   2 kyu   When relief kept running late
    Consecutive qualifying rows · watch changes
+
+   A supply boat was delayed on several successive nights. Find the longest run of handovers that
+   reached the late hour at each post.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    In increasing id order, find each crew’s longest uninterrupted run of rows with value at least 4.

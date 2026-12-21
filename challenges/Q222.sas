@@ -1,5 +1,8 @@
-/* Q222   6 kyu   First anomaly · On the line
+/* Q222   6 kyu   A fault near the end
    Filtering a calculated value · first anomaly
+
+   A late jam may point to a worn guide rail. Pull cards whose first bad mark sits at or beyond the
+   engineer’s inspection line.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

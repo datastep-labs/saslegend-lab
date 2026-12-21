@@ -1,5 +1,8 @@
-/* Q440   3 kyu   Filename tails · Longest stretch
+/* Q440   3 kyu   The scrolling slideshow
    Consecutive qualifying rows · filename tails
+
+   A long filename makes the viewer pause while text scrolls across the screen. Find the longest
+   string of pauses for each photographer.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

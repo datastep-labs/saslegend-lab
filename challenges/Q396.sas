@@ -1,5 +1,8 @@
-/* Q396   6 kyu   Battery limits · Previous record
+/* Q396   6 kyu   After a night on charge
    Previous observations and group boundaries · battery limits
+
+   A technician recorded successive battery readings at each station. Show where the displayed
+   charge rose or fell after the readings were corrected.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

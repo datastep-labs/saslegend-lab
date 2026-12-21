@@ -1,5 +1,8 @@
-/* Q320   3 kyu   Ticket booth · Longest stretch
+/* Q320   3 kyu   A premium booking streak
    Consecutive qualifying rows · ticket booth
+
+   A sponsor offers a prize for keeping high-value sales going. A single discounted purchase can end
+   a booth’s best streak.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

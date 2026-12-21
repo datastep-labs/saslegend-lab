@@ -1,5 +1,8 @@
-/* Q287   7 kyu   Harvest seasons · On the line
+/* Q287   7 kyu   The late harvest contract
    Filtering a calculated value · harvest seasons
+
+   A grocer has promised shelf space for crops gathered from a particular quarter onwards. Check the
+   delivery notes against the contract.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

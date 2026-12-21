@@ -1,5 +1,8 @@
-/* Q393   5 kyu   Return policy · New records
+/* Q393   5 kyu   A new late record
    Retained maxima · return policy
+
+   The branch archives exceptionally late returns. Which items set a fresh record for days beyond
+   the allowance at that branch?
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

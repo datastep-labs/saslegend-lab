@@ -1,5 +1,8 @@
-/* Q712   5 kyu   Calendar nights · Count once
+/* Q712   5 kyu   Rates on the chalkboard
    Distinct values and duplicates · calendar nights
+
+   A hotel owner writes one package price for each length of stay. How many different prices must
+   fit on the board, and how many guests can reuse one?
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    For each crew, count distinct values as kinds. Set extras to the number of observations left

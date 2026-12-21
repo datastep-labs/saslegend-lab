@@ -1,5 +1,8 @@
-/* Q645   4 kyu   Laser gates · Winner and reserve
+/* Q645   4 kyu   The long approach shortlist
    Stable tie-breaking and selection · laser gates
+
+   The director needs two clips from each lane with the latest first breaks. A tie is decided by
+   recording order.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

@@ -1,5 +1,8 @@
-/* Q250   5 kyu   Token stacks · Nearest mark
+/* Q250   5 kyu   The sample on the counter
    Group minimum and ties · token stacks
+
+   The stallholder wants to display a real order close to a given printed length. Keep every equally
+   good design for her to choose from.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

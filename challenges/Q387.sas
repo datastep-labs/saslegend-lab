@@ -1,5 +1,8 @@
-/* Q387   6 kyu   Tide changes · Running line
+/* Q387   6 kyu   How far did the pontoon travel?
    Running totals by group · tide changes
+
+   A pontoon can rise and fall back to where it started. Its hinges still traveled the full
+   distance, and the engineer needs the running total.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

@@ -1,5 +1,8 @@
-/* Q475   3 kyu   Hidden vowels · Longest stretch
+/* Q475   3 kyu   A run of rich words
    Consecutive qualifying rows · hidden vowels
+
+   A team can keep the microphone while it keeps drawing words with enough vowels. Find its longest
+   spell at the microphone.
 
    Set value to the number of occurrences of A, E, I, O and U in word, ignoring case. Do not count
    Y.

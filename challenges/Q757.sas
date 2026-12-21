@@ -1,5 +1,8 @@
-/* Q757   4 kyu   Port windows · Count once
+/* Q757   4 kyu   An old tariff book
    Distinct values and duplicates · port windows
+
+   The accountant needs one quote template per number of available days. Tell her how many different
+   templates to make and how many offers repeat a length.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

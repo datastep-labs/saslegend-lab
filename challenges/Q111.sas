@@ -1,5 +1,8 @@
-/* Q111   7 kyu   Judge panel · Raw readings
+/* Q111   7 kyu   The judge who always gives ten
    Row calculation · judge panel
+
+   A festival judge is famously generous. The director wants one score per performance that resists
+   a single extreme vote.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

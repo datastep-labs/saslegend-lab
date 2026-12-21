@@ -1,5 +1,8 @@
-/* Q816   5 kyu   Parcel batches · Local targets
+/* Q816   5 kyu   Fill the minimum convoy
    Many-to-one merge · parcel batches
+
+   An escort is booked for a minimum number of trucks at each depot. Show the spare places on the
+   permit for every underfilled departure.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

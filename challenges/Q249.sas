@@ -1,5 +1,8 @@
-/* Q249   6 kyu   Token stacks · Above the floor
+/* Q249   6 kyu   Cut along the dotted line
    Expanding one observation into many · token stacks
+
+   Each order runs off the press as a continuous strip of print. Count off the complete sections a
+   volunteer can cut from each strip.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

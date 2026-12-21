@@ -1,5 +1,8 @@
-/* Q407   6 kyu   Crate tariffs · Running line
+/* Q407   6 kyu   The running customs bill
    Running totals by group · crate tariffs
+
+   A shipping agent adds charges as each crate clears the dock. Separate accounts are kept for the
+   two loading teams.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

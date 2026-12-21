@@ -1,5 +1,8 @@
-/* Q203   7 kyu   Route depth · Three bands
+/* Q203   7 kyu   The kiosk depth limit
    Character length and categories · route depth
+
+   A museum kiosk has room for a fixed number of breadcrumbs. Find paths that fall short, fit the
+   strip or need the scrolling view.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

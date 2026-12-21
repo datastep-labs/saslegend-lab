@@ -1,5 +1,8 @@
-/* Q687   5 kyu   Badge suffixes · Count once
+/* Q687   5 kyu   Different sizes of meal pack
    Distinct values and duplicates · badge suffixes
+
+   A cook makes one sample tray per voucher count. How many trays are needed, and how many guests
+   request a size already covered?
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

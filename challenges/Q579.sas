@@ -1,5 +1,8 @@
-/* Q579   3 kyu   Backup bids · Against the crowd
+/* Q579   3 kyu   Support beyond the headline
    Comparing a row with its peers · backup bids
+
+   The editor wants lots with unusually strong second bids. Measure each against the other sales
+   from its room.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

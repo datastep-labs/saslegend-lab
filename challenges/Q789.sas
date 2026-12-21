@@ -1,5 +1,8 @@
-/* Q789   3 kyu   Radio towers · All close pairs
+/* Q789   3 kyu   A matched antenna trial
    Self-joins without duplicates · radio towers
+
+   Engineers can compare two antenna designs fairly only at sites with similar receiver counts. Find
+   the possible site pairs.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

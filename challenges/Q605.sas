@@ -1,5 +1,8 @@
-/* Q605   3 kyu   Clockwise dial · Winner and reserve
+/* Q605   3 kyu   The wheel’s two finalists
    Stable tie-breaking and selection · clockwise dial
+
+   The two highest spins from each team earn a place in the final. An earlier ticket wins a tie for
+   the last place.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

@@ -1,5 +1,8 @@
-/* Q545   4 kyu   Freight desk · Winner and reserve
+/* Q545   4 kyu   Two loads for the demonstration
    Stable tie-breaking and selection · freight desk
+
+   A visiting buyer wants to see the busiest loading run. Pick a second real shipment in case the
+   first has already gone.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

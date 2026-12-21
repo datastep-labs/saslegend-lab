@@ -1,5 +1,8 @@
-/* Q922   4 kyu   Mixed counters · Silent crews
+/* Q922   4 kyu   The side door stayed shut
    Outer joins with zero counts · mixed counters
+
+   Management counts how often a door admitted a full group. Omit the shut door and the venue will
+   pay for an usher who never worked.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

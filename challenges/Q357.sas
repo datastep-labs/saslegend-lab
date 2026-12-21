@@ -1,5 +1,8 @@
-/* Q357   6 kyu   Parcel batches · Running line
+/* Q357   6 kyu   Keys at the gatehouse
    Running totals by group · parcel batches
+
+   Every truck needs a key from the gatehouse. Show the total number of keys issued after each batch
+   leaves a depot.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

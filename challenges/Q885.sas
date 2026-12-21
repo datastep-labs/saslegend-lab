@@ -1,5 +1,8 @@
-/* Q885   3 kyu   Printed serials · Limited capacity
+/* Q885   3 kyu   The foil roll runs low
    Greedy allocation within groups · printed serials
+
+   Each line has its own roll left. Try the most digit-heavy serials first, then use any remaining
+   foil on smaller jobs.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

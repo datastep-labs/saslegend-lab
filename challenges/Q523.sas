@@ -1,5 +1,8 @@
-/* Q523   4 kyu   Year tracker · New records
+/* Q523   4 kyu   The latest thaw in the notebook
    Retained maxima · year tracker
+
+   A recorder marks the first spring thaw entry and every later entry that falls further into its
+   year than all those before it.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

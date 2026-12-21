@@ -1,5 +1,8 @@
-/* Q954   2 kyu   Member milestones · All close pairs
+/* Q954   2 kyu   Mentors on equal footing
    Self-joins without duplicates · member milestones
+
+   The club asks pairs of similarly experienced sailors to lead workshops together. Which volunteers
+   in the same chapter could team up?
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

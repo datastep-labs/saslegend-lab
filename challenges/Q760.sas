@@ -1,5 +1,8 @@
-/* Q760   3 kyu   Port windows · Winner and reserve
+/* Q760   3 kyu   Two chances to bring her in
    Stable tie-breaking and selection · port windows
+
+   The captain will apply for the longest operating window at each port. Pick a backup slot as well
+   in case another vessel gets there first.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

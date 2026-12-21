@@ -1,5 +1,8 @@
-/* Q656   6 kyu   Street signs · Spread report
+/* Q656   6 kyu   The adjustable stencil rail
    Group extremes · street signs
+
+   A workshop is choosing an adjustable rail for each district. The gap between its smallest and
+   largest lettering jobs determines the travel.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

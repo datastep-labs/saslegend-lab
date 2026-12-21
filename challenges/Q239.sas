@@ -1,5 +1,8 @@
-/* Q239   6 kyu   Padded codes · Above the floor
+/* Q239   6 kyu   A compositor’s bundles
    Expanding one observation into many · padded codes
+
+   The printer packs the useful digits of each old ticket into complete bundles. Leading padding
+   would leave the shop ordering too much type.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

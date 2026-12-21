@@ -1,5 +1,8 @@
-/* Q920   3 kyu   Badge suffixes · Limited capacity
+/* Q920   3 kyu   The kitchen is running out
    Greedy allocation within groups · badge suffixes
+
+   Each entrance has a separate meal allowance. Try to seat large parties first, then offer the
+   remaining places to groups that fit.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

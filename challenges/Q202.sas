@@ -1,5 +1,8 @@
-/* Q202   7 kyu   Route depth · On the line
+/* Q202   7 kyu   Too many clicks for a visitor
    Filtering a calculated value · route depth
+
+   A map designer will add shortcuts to every exhibit buried at least the agreed number of menus
+   down. Which routes need them?
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

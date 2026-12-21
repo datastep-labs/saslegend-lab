@@ -1,5 +1,8 @@
-/* Q589   4 kyu   Parcel batches · Against the crowd
+/* Q589   4 kyu   A shipment that strains the yard
    Comparing a row with its peers · parcel batches
+
+   Compare the truck count of each batch with the other dispatches from the same yard. Which ones
+   need more vehicles than usual?
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

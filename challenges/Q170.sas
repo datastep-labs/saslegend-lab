@@ -1,5 +1,8 @@
-/* Q170   5 kyu   Battery limits · Nearest mark
+/* Q170   5 kyu   Choose a test battery
    Group minimum and ties · battery limits
+
+   An engineer needs batteries close to a given display level. Make a shortlist for each repair
+   bench and preserve equally good matches.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

@@ -1,5 +1,8 @@
-/* Q469   4 kyu   Padded codes · Sliding totals
+/* Q469   4 kyu   The last three fares
    Three-row moving windows · padded codes
+
+   A conductor’s display shows the most recent three ticket numbers together. Find how many useful
+   digit positions were lit after each sale.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

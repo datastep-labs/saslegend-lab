@@ -1,5 +1,8 @@
-/* Q183   7 kyu   Laser gates · Three bands
+/* Q183   7 kyu   On the painted stripe
    Character length and categories · laser gates
+
+   The coach marked a starting stripe on the track. Which first beam breaks occurred before it, on
+   it or beyond it?
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

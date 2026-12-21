@@ -1,5 +1,8 @@
-/* Q722   4 kyu   Member milestones · Count once
+/* Q722   4 kyu   How many anniversary pins?
    Distinct values and duplicates · member milestones
+
+   The jeweller needs one pin design for each number of completed years. Report how many moulds to
+   make and how many pins can reuse one.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

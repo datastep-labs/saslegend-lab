@@ -1,5 +1,8 @@
-/* Q923   4 kyu   Mixed counters · Paired rounds
+/* Q923   4 kyu   A bell at each entrance
    Pairing by position · mixed counters
+
+   The front and rear doors open together on the bell. One usher thinks the front always gets the
+   larger crowd. Check it round by round.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

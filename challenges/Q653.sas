@@ -1,5 +1,8 @@
-/* Q653   5 kyu   Printed serials · Dense ladder
+/* Q653   5 kyu   The queue for hand entry
    Dense ranking within groups · printed serials
+
+   A clerk tackles the most digits first. Give all serials with the same typing load a common place
+   on the priority list.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

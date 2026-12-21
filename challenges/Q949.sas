@@ -1,5 +1,8 @@
-/* Q949   2 kyu   Billing boundaries · All close pairs
+/* Q949   2 kyu   Matching cases for an appeal
    Self-joins without duplicates · billing boundaries
+
+   A merchant wants comparison contracts with similar numbers of monthly charges. Build every
+   eligible pair within each branch for the adviser.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

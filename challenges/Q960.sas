@@ -1,5 +1,8 @@
-/* Q960   2 kyu   Days left · Limited capacity
+/* Q960   2 kyu   The advertising diary is almost full
    Greedy allocation within groups · days left
+
+   Each desk can offer just a few more advert days this month. Try the longest campaigns first and
+   take only bookings that fit in full.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

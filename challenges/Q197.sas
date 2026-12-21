@@ -1,5 +1,8 @@
-/* Q197   7 kyu   Street signs · On the line
+/* Q197   7 kyu   The long names get two painters
    Filtering a calculated value · street signs
+
+   A paint crew asks for a second person once a sign needs enough letters. Find the jobs that
+   qualify for help.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

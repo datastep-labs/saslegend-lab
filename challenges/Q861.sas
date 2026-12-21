@@ -1,5 +1,8 @@
-/* Q861   5 kyu   Solar panels · Local targets
+/* Q861   5 kyu   The last few watts
    Many-to-one merge · solar panels
+
+   Each rooftop has an output target. Estimate how far each displayed panel reading falls below the
+   promise.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

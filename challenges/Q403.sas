@@ -1,5 +1,8 @@
-/* Q403   5 kyu   Solar panels · New records
+/* Q403   5 kyu   Brightest panel on the roof
    Retained maxima · solar panels
+
+   The foreman marks the first panel and any later panel that sets a new high for displayed output.
+   The same reading can occur twice.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

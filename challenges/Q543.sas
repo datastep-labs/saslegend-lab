@@ -1,5 +1,8 @@
-/* Q543   5 kyu   Freight desk · Dense ladder
+/* Q543   5 kyu   Priority for the crane
    Dense ranking within groups · freight desk
+
+   A shared crane will handle large shipments first. Crews with equal loads have asked for the same
+   place in the queue.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

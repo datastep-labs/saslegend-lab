@@ -1,5 +1,8 @@
-/* Q379   3 kyu   Loaded pallets · Sliding totals
+/* Q379   3 kyu   The three-pallet challenge
    Three-row moving windows · loaded pallets
+
+   At a packing contest each team counts the points from its most recent three pallets. Drop old
+   scores as the next truck arrives.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

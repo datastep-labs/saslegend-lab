@@ -1,5 +1,8 @@
-/* Q232   7 kyu   Mixed counters · On the line
+/* Q232   7 kyu   Send an extra usher
    Filtering a calculated value · mixed counters
+
+   The house manager promises help whenever enough patrons arrive together. A torn counter slip is
+   all the doorman has to support his claim.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

@@ -1,5 +1,8 @@
-/* Q121   6 kyu   Dispatch delays · Raw readings
+/* Q121   6 kyu   A standby driver’s promise
    Row calculation · dispatch delays
+
+   Dispatch promises a standby time as well as a fastest time. Two drivers who can arrive together
+   still count as two separate options.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

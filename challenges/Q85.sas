@@ -1,5 +1,8 @@
-/* Q85   5 kyu   Freight desk · Nearest mark
+/* Q85   5 kyu   A trial for the trolley
    Group minimum and ties · freight desk
+
+   The new trolley needs a realistic test load. Each crew has been asked to bring its closest match
+   to the design size.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

@@ -1,5 +1,8 @@
-/* Q324   4 kyu   Rain gauges · Sliding totals
+/* Q324   4 kyu   Will the path be muddy?
    Three-row moving windows · rain gauges
+
+   The grounds crew uses rain over the latest three days to decide when to lay boards. An earlier
+   shower eventually stops counting.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

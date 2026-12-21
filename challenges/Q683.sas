@@ -1,5 +1,8 @@
-/* Q683   4 kyu   First anomaly · Dense ladder
+/* Q683   4 kyu   Longest rewinds first
    Dense ranking within groups · first anomaly
+
+   A supervisor orders the repair queue by the distance the feeder had to reverse. Equal distances
+   get the same attention.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

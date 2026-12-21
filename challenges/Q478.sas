@@ -1,5 +1,8 @@
-/* Q478   5 kyu   Token stacks · New records
+/* Q478   5 kyu   The longest banner in town
    Retained maxima · token stacks
+
+   A festival organiser hangs the first banner at each booth, then replaces it only with a longer
+   one. Trace the changing display.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

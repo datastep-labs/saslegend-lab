@@ -1,5 +1,8 @@
-/* Q967   3 kyu   Night ferry · Silent crews
+/* Q967   3 kyu   The jetty awaiting repairs
    Outer joins with zero counts · night ferry
+
+   A shipping report counts long crossings by route. The route whose jetty was closed for repairs
+   should still appear alongside its neighbours.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

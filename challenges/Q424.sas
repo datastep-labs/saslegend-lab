@@ -1,5 +1,8 @@
-/* Q424   4 kyu   Printed serials · Sliding totals
+/* Q424   4 kyu   The last three warranties
    Three-row moving windows · printed serials
+
+   A desk keeps the digits of its last three registrations visible. How much space did the display
+   need after each sale?
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

@@ -1,5 +1,8 @@
-/* Q735   3 kyu   Watch changes · Winner and reserve
+/* Q735   3 kyu   Two nights in the logbook
    Stable tie-breaking and selection · watch changes
+
+   A harbour hearing has time to review two late handovers per lighthouse. Pick the latest by hour
+   and choose another entry as a backup.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Select two different records per crew. Order by decreasing value, then smaller id first on ties.

@@ -1,5 +1,8 @@
-/* Q201   7 kyu   Route depth · Raw readings
+/* Q201   7 kyu   The hall of doors
    Row calculation · route depth
+
+   A museum’s audio guide charges visitors one tap for each menu they enter. A double slash in the
+   export should never cost a second tap.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

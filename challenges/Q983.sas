@@ -1,5 +1,8 @@
-/* Q983   3 kyu   Year tracker · Paired rounds
+/* Q983   3 kyu   Birdwatchers at opposite ends
    Pairing by position · year tracker
+
+   Observers at two lakes compare their first, second and subsequent entries. Show which sighting
+   fell later in its year and measure the gap.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

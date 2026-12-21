@@ -1,5 +1,8 @@
-/* Q107   7 kyu   Wind tunnel · On the line
+/* Q107   7 kyu   Set aside the rough runs
    Filtering a calculated value · wind tunnel
+
+   The next test is a review of unstable airflow. The lab can afford to replay only runs that
+   reached the agreed speed variation.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

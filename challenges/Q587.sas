@@ -1,5 +1,8 @@
-/* Q587   5 kyu   Parcel batches · Count once
+/* Q587   5 kyu   Standard convoy permits
    Distinct values and duplicates · parcel batches
+
+   The permit office uses a separate form for each fleet size. Can several shipments use copies of
+   the same form?
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

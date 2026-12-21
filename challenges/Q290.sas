@@ -1,5 +1,8 @@
-/* Q290   5 kyu   Harvest seasons · Nearest mark
+/* Q290   5 kyu   The orchard’s anniversary cider
    Group minimum and ties · harvest seasons
+
+   A brewer wants fruit harvested close to a particular calendar quarter. List every equally close
+   option in each orchard’s records.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

@@ -1,5 +1,8 @@
-/* Q631   6 kyu   Solar panels · Spread report
+/* Q631   6 kyu   Sunlight across the roof
    Group extremes · solar panels
+
+   A tree casts shade on part of a building. How far apart are the weakest and strongest rounded
+   results at each installation?
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

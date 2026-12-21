@@ -1,5 +1,8 @@
-/* Q784   3 kyu   Rain gauges · All close pairs
+/* Q784   3 kyu   Twin plots for a field trial
    Self-joins without duplicates · rain gauges
+
+   A grower wants pairs of plots that received similar amounts of water. Too large a difference
+   could swamp the effect of fertilizer.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

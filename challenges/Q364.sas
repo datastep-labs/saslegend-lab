@@ -1,5 +1,8 @@
-/* Q364   4 kyu   Bakery trays · Sliding totals
+/* Q364   4 kyu   The latest oven loads
    Three-row moving windows · bakery trays
+
+   The porter sizes the next pickup from the number of trays ready across three recent bakes. A new
+   kitchen starts a fresh estimate.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

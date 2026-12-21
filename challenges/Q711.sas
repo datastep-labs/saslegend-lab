@@ -1,5 +1,8 @@
-/* Q711   6 kyu   Calendar nights · Spread report
+/* Q711   6 kyu   The shortest and longest guests
    Group extremes · calendar nights
+
+   Two guesthouses are considering a single room package. How far apart are the shortest and longest
+   stays each would need to accommodate?
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Produce one row per crew with its smallest and largest values. Set spread to the largest minus

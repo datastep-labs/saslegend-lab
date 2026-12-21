@@ -1,5 +1,8 @@
-/* Q190   4 kyu   Echo chamber · Nearest mark
+/* Q190   4 kyu   Make it sound like the chapel
    Group minimum and ties · echo chamber
+
+   A director wants a final echo close to a remembered point in a rehearsal track. Which recordings
+   are the nearest match?
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

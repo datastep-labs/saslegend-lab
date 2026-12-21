@@ -1,5 +1,8 @@
-/* Q196   7 kyu   Street signs · Raw readings
+/* Q196   7 kyu   Fresh paint on Union Street
    Row calculation · street signs
+
+   The council pays a sign painter per letter. Numbers and punctuation come from a different kit and
+   should stay off her invoice.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

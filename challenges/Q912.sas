@@ -1,5 +1,8 @@
-/* Q912   3 kyu   First anomaly · Silent crews
+/* Q912   3 kyu   A feeder on standby
    Outer joins with zero counts · first anomaly
+
+   A service report counts late stops against each feeder’s own limit. Include the spare feeder,
+   even if it never took a card.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

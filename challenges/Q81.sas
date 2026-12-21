@@ -1,5 +1,8 @@
-/* Q81   8 kyu   Freight desk · Raw readings
+/* Q81   8 kyu   Safe to dispatch
    Row calculation · freight desk
+
+   A crate arrived with a bent corner. Before the courier signs for it, the shop needs a count of
+   the parcels that survived.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

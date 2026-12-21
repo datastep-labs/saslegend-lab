@@ -1,5 +1,8 @@
-/* Q739   3 kyu   Night ferry · Against the crowd
+/* Q739   3 kyu   One slow boat home
    Comparing a row with its peers · night ferry
+
+   A harbour officer flags crossings that took more whole hours than their three companions
+   averaged. A long voyage must not raise its own benchmark.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

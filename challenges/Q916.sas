@@ -1,5 +1,8 @@
-/* Q916   5 kyu   Badge suffixes · Local targets
+/* Q916   5 kyu   A voucher top-up
    Many-to-one merge · badge suffixes
+
+   A sponsor promises every exhibitor a minimum number of meals. Use each gate’s agreement to
+   calculate how many vouchers to add.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

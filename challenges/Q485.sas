@@ -1,5 +1,8 @@
-/* Q485   3 kyu   Calendar nights · Longest stretch
+/* Q485   3 kyu   When weekenders stopped coming
    Consecutive qualifying rows · calendar nights
+
+   The owner recalls a stretch of long stays without a short visit between them. Which bookings made
+   up the longest stretch in each register?
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    In increasing id order, find each crew’s longest uninterrupted run of rows with value at least 6.

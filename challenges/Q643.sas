@@ -1,5 +1,8 @@
-/* Q643   5 kyu   Laser gates · Dense ladder
+/* Q643   5 kyu   The beam challenge
    Dense ranking within groups · laser gates
+
+   The highest first-break score leads each team. A shared score should occupy a single place when
+   the judge posts the ranking.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

@@ -1,5 +1,8 @@
-/* Q501   6 kyu   Watch changes · Previous record
+/* Q501   6 kyu   Later than yesterday?
    Previous observations and group boundaries · watch changes
+
+   A keeper claims his relief has been arriving later every watch. Compare the clock hour of
+   successive handovers at each lighthouse.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Read each crew in increasing id order. Return id and change, the current value minus the previous

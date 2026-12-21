@@ -1,5 +1,8 @@
-/* Q117   6 kyu   Backup bids · On the line
+/* Q117   6 kyu   A reliable reserve
    Filtering a calculated value · backup bids
+
+   A dealer will consign a lot only when two bidders support the reserve price. Which lots have
+   enough depth behind their best offer?
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

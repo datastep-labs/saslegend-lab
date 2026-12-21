@@ -1,5 +1,8 @@
-/* Q316   6 kyu   Ticket booth · Previous record
+/* Q316   6 kyu   From one sale to the next
    Previous observations and group boundaries · ticket booth
+
+   The ticket manager suspects an abrupt change in spending after the matinee. Compare each payment
+   with the last one at that booth.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

@@ -1,5 +1,8 @@
-/* Q486   6 kyu   Billing boundaries · Previous record
+/* Q486   6 kyu   The next bill in the tray
    Previous observations and group boundaries · billing boundaries
+
+   Clerks open contracts in file order. How much does the number of monthly fees change between
+   consecutive files on the same desk?
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

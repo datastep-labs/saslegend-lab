@@ -1,5 +1,8 @@
-/* Q207   7 kyu   Filename tails · On the line
+/* Q207   7 kyu   Names that need a marquee
    Filtering a calculated value · filename tails
+
+   The photo booth scrolls a name once it takes up enough characters. Find the paths that should
+   switch the display into motion.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

@@ -1,5 +1,8 @@
-/* Q292   6 kyu   Year tracker · On the line
+/* Q292   6 kyu   A late start to the planting season
    Filtering a calculated value · year tracker
+
+   A seed trial flags first shoots from a particular day of the year onwards. Leap day has made last
+   year’s calendar an unreliable guide.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

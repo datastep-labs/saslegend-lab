@@ -1,5 +1,8 @@
-/* Q391   6 kyu   Return policy · Previous record
+/* Q391   6 kyu   Is the queue getting worse?
    Previous observations and group boundaries · return policy
+
+   The returns manager wants to know whether the extra delay was longer or shorter on each
+   successive item handled at a branch.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

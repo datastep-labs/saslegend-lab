@@ -1,5 +1,8 @@
-/* Q433   5 kyu   Route depth · New records
+/* Q433   5 kyu   A new underground floor
    Retained maxima · route depth
+
+   A cartographer tests the first route in each map and every route that reaches deeper than the
+   ones already tested.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

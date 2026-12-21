@@ -1,5 +1,8 @@
-/* Q634   4 kyu   Solar panels · Against the crowd
+/* Q634   4 kyu   A roof worth studying
    Comparing a row with its peers · solar panels
+
+   The maintenance team wants to spot panels doing better than the rest of the same installation.
+   Compare each panel against its neighbors.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

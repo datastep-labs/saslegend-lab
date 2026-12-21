@@ -1,5 +1,8 @@
-/* Q192   7 kyu   Printed serials · On the line
+/* Q192   7 kyu   The recall scanner
    Filtering a calculated value · printed serials
+
+   The factory has a new scanner that needs a minimum number of digits to verify a recall. Which
+   labels can go straight through?
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

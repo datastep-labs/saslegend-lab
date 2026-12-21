@@ -1,5 +1,8 @@
-/* Q439   4 kyu   Filename tails · Sliding totals
+/* Q439   4 kyu   Three thumbnails on screen
    Three-row moving windows · filename tails
+
+   A filmstrip carries the latest three filenames in plain text. Track the combined space they take
+   up as a new image comes into view.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

@@ -1,5 +1,8 @@
-/* Q481   6 kyu   Calendar nights · Previous record
+/* Q481   6 kyu   The next name in the register
    Previous observations and group boundaries · calendar nights
+
+   The clerk thinks recent bookings have grown shorter. Check the change in nights from one
+   reservation to the next in each book.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Read each crew in increasing id order. Return id and change, the current value minus the previous

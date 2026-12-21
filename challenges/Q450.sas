@@ -1,5 +1,8 @@
-/* Q450   2 kyu   Abandoned bins · Longest stretch
+/* Q450   2 kyu   Too long for the side door
    Consecutive qualifying rows · abandoned bins
+
+   Wide racks have to be carried to the front entrance. Find the longest series of these detours for
+   each crew.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

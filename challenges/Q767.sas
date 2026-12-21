@@ -1,5 +1,8 @@
-/* Q767   4 kyu   Signal quorum · Count once
+/* Q767   4 kyu   The test patterns return
    Distinct values and duplicates · signal quorum
+
+   A training deck needs one card for every different count of clear receivers that occurred. How
+   many new cards and repeat examples does each team have?
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

@@ -1,5 +1,8 @@
-/* Q921   5 kyu   Mixed counters · Local targets
+/* Q921   5 kyu   Unsold seats on the group pass
    Many-to-one merge · mixed counters
+
+   A sponsor buys a minimum block of seats for each group at a door. How many tickets could be
+   handed to the waiting list after each arrival?
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

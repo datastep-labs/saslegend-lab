@@ -1,5 +1,8 @@
-/* Q443   5 kyu   Radio bursts · New records
+/* Q443   5 kyu   The strongest tape to date
    Retained maxima · radio bursts
+
+   A radio club saves the first sample from each antenna and replaces its benchmark only when more
+   calls come through.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

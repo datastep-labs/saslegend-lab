@@ -1,5 +1,8 @@
-/* Q854   3 kyu   Return policy · All close pairs
+/* Q854   3 kyu   Find a precedent
    Self-joins without duplicates · return policy
+
+   A borrower asks whether anyone else faced a similar delay. Find pairs within each branch that the
+   appeals panel should compare.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

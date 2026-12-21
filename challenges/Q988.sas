@@ -1,5 +1,8 @@
-/* Q988   3 kyu   Port windows · Paired rounds
+/* Q988   3 kyu   The harbour auction
    Pairing by position · port windows
+
+   Two ports post an offer at each bell. Show which port put up more operating days in each round
+   and by what margin.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

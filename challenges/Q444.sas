@@ -1,5 +1,8 @@
-/* Q444   4 kyu   Radio bursts · Sliding totals
+/* Q444   4 kyu   A three-tape buffer
    Three-row moving windows · radio bursts
+
+   A recorder retains decoded calls from three consecutive samples. Report the load as each new tape
+   enters the buffer.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

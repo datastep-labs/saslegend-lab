@@ -1,5 +1,8 @@
-/* Q257   6 kyu   Billing boundaries · On the line
+/* Q257   6 kyu   Accounts for a second look
    Filtering a calculated value · billing boundaries
+
+   A bookkeeper reviews accounts that have crossed enough billing dates. One opened on the last day
+   of the month and closed just after a new month began.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

@@ -1,5 +1,8 @@
-/* Q446   6 kyu   Abandoned bins · Previous record
+/* Q446   6 kyu   Moving the dividers
    Previous observations and group boundaries · abandoned bins
+
+   A cart is reset for each new rack. Tell the porter how many slot widths to widen or narrow it
+   between stops.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

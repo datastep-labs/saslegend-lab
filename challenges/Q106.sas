@@ -1,5 +1,8 @@
-/* Q106   7 kyu   Wind tunnel · Raw readings
+/* Q106   7 kyu   A gust between readings
    Row calculation · wind tunnel
+
+   A model airplane shuddered in the wind tunnel. The engineer wants the swing in speed during each
+   run, even when a sensor dropped out.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

@@ -1,5 +1,8 @@
-/* Q506   6 kyu   Night ferry · Previous record
+/* Q506   6 kyu   The sea turns rough
    Previous observations and group boundaries · night ferry
+
+   The skipper suspects crossing times changed on successive trips. Compare complete sailing hours
+   within each vessel’s own log.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

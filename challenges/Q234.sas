@@ -1,5 +1,8 @@
-/* Q234   6 kyu   Mixed counters · Above the floor
+/* Q234   6 kyu   Bus tickets home
    Expanding one observation into many · mixed counters
+
+   A theatre pays for complete shuttle loads after the show. The driver wants a numbered ticket for
+   each full load before taking the keys.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

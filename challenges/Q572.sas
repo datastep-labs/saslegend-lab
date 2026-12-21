@@ -1,5 +1,8 @@
-/* Q572   5 kyu   Judge panel · Count once
+/* Q572   5 kyu   A tie on the scorecards
    Distinct values and duplicates · judge panel
+
+   The producer ordered one prize design per distinct placing. How many different scores were
+   awarded and how often were they repeated?
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

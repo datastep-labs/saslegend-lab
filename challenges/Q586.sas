@@ -1,5 +1,8 @@
-/* Q586   6 kyu   Parcel batches · Spread report
+/* Q586   6 kyu   How flexible must the fleet be?
    Group extremes · parcel batches
+
+   A leasing company wants to see how far truck requirements swing between the smallest and largest
+   batches at each depot.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

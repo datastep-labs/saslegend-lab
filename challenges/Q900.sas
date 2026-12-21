@@ -1,5 +1,8 @@
-/* Q900   3 kyu   Filename tails · Limited capacity
+/* Q900   3 kyu   What fits on the ribbon?
    Greedy allocation within groups · filename tails
+
+   The last roll of lettering is split between two artists. Start with their longest names and see
+   which of the others can still be printed.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

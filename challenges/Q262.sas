@@ -1,5 +1,8 @@
-/* Q262   6 kyu   Member milestones · On the line
+/* Q262   6 kyu   The veterans’ race
    Filtering a calculated value · member milestones
+
+   A club opens its annual veterans’ race to members with enough completed years. Check the entries
+   before the starting gun sounds.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

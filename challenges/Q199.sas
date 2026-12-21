@@ -1,5 +1,8 @@
-/* Q199   6 kyu   Street signs · Above the floor
+/* Q199   6 kyu   Letter sheets at the depot
    Expanding one observation into many · street signs
+
+   The printer delivers letters in complete sheets. Show how many sheets the painter can fill for
+   each sign before switching to loose letters.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

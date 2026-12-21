@@ -1,5 +1,8 @@
-/* Q918   4 kyu   Badge suffixes · Paired rounds
+/* Q918   4 kyu   The lunch bell sounds twice
    Pairing by position · badge suffixes
+
+   At every bell a guest from each line hands in a badge. Which line sends the kitchen more work and
+   by how many meals?
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

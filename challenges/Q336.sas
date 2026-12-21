@@ -1,5 +1,8 @@
-/* Q336   6 kyu   Wind tunnel · Previous record
+/* Q336   6 kyu   After the fan adjustment
    Previous observations and group boundaries · wind tunnel
+
+   A technician turns the fan control after every trial. Track the changes in gust range through
+   each team’s sequence.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

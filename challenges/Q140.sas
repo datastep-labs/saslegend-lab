@@ -1,5 +1,8 @@
-/* Q140   5 kyu   Spare tiles · Nearest mark
+/* Q140   5 kyu   Tiles for the front step
    Group minimum and ties · spare tiles
+
+   A customer wants a small decorative border. The seller is looking for jobs whose leftovers come
+   closest to the requested piece count.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

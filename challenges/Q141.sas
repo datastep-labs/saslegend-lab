@@ -1,5 +1,8 @@
-/* Q141   6 kyu   Clockwise dial · Raw readings
+/* Q141   6 kyu   Past midnight on the dial
    Row calculation · clockwise dial
+
+   A watchmaker tests a dial with twelve positions. The pointer can cross zero in either direction
+   and still has to land on a real mark.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

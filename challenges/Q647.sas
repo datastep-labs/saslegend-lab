@@ -1,5 +1,8 @@
-/* Q647   4 kyu   Echo chamber · Count once
+/* Q647   4 kyu   Preset the sound gate
    Distinct values and duplicates · echo chamber
+
+   A sound gate can reuse a setting when the last reflection lands in the same position. Count how
+   many distinct settings a venue would need.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

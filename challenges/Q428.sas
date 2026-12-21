@@ -1,5 +1,8 @@
-/* Q428   5 kyu   Street signs · New records
+/* Q428   5 kyu   Another record for the high street
    Retained maxima · street signs
+
+   The city archivist photographs the first sign in each district and every one that beats its
+   lettering record.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

@@ -1,5 +1,8 @@
-/* Q801   5 kyu   Judge panel · Local targets
+/* Q801   5 kyu   A score to aim for
    Many-to-one merge · judge panel
+
+   Each class has its own qualifying mark. The coach wants every performer to know how many points
+   still separate them from that mark.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

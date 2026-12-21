@@ -1,5 +1,8 @@
-/* Q162   7 kyu   Return policy · On the line
+/* Q162   7 kyu   Time for a reminder
    Filtering a calculated value · return policy
+
+   The lending desk chases a return only once the unpaid days beyond grace reach its reminder
+   threshold. Avoid bothering anyone earlier.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

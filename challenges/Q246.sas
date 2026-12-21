@@ -1,5 +1,8 @@
-/* Q246   7 kyu   Token stacks · Raw readings
+/* Q246   7 kyu   The ribbon printer
    Row calculation · token stacks
+
+   A festival stall prints a name or symbol several times along a ribbon. A cancelled order has zero
+   copies and should use no ribbon at all.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

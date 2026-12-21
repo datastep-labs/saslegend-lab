@@ -1,5 +1,8 @@
-/* Q591   6 kyu   Bakery trays · Spread report
+/* Q591   6 kyu   An adjustable pastry rack
    Group extremes · bakery trays
+
+   The rack maker wants a minimum and maximum tray count for each oven crew. The distance between
+   them determines the adjustment range.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

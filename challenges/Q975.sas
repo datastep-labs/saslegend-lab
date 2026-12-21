@@ -1,5 +1,8 @@
-/* Q975   2 kyu   Market weeks · Limited capacity
+/* Q975   2 kyu   The coupon book runs out
    Greedy allocation within groups · market weeks
+
+   The market gives away one coupon on Sunday, two on Monday and so on. With few coupons left per
+   stall, honour the largest complete requests that fit.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

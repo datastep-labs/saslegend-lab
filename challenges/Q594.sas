@@ -1,5 +1,8 @@
-/* Q594   4 kyu   Bakery trays · Against the crowd
+/* Q594   4 kyu   Extra hands at the counter
    Comparing a row with its peers · bakery trays
+
+   The bakery sends help when a batch produces more trays than the other bakes typically did.
+   Exclude that batch from its own comparison.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

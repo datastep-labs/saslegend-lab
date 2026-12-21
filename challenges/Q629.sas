@@ -1,5 +1,8 @@
-/* Q629   4 kyu   Battery limits · Against the crowd
+/* Q629   4 kyu   A battery ahead of the others
    Comparing a row with its peers · battery limits
+
+   The technician wants to see whether each pack beats the average charge of the other packs tested
+   at its station.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

@@ -1,5 +1,8 @@
-/* Q992   3 kyu   Courier overlap · Silent crews
+/* Q992   3 kyu   A depot without a new hire
    Outer joins with zero counts · courier overlap
+
+   Management counts driver pairs that met the local handover requirement. The depot with no new
+   hires is still part of the survey.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

@@ -1,5 +1,8 @@
-/* Q950   2 kyu   Billing boundaries · Limited capacity
+/* Q950   2 kyu   Credits for a billing mistake
    Greedy allocation within groups · billing boundaries
+
+   Each branch can refund only a fixed number of monthly fees. Review the largest claims first and
+   pay whole contracts wherever the balance permits.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

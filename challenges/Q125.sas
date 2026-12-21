@@ -1,5 +1,8 @@
-/* Q125   4 kyu   Dispatch delays · Nearest mark
+/* Q125   4 kyu   A drill for the reserve team
    Group minimum and ties · dispatch delays
+
+   The coordinator needs realistic examples of delays near a target standby time. Choose the closest
+   examples available in each district.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

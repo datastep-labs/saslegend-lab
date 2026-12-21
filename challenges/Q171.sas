@@ -1,5 +1,8 @@
-/* Q171   7 kyu   Solar panels · Raw readings
+/* Q171   7 kyu   A morning of patchy sun
    Row calculation · solar panels
+
+   A rooftop logger missed some samples when clouds rolled in. The electrician wants a reading for
+   each panel using the samples that actually arrived.
 
    Set value to the average of the available morning and evening readings. Round to the nearest
    integer, with exact halves rounded up.

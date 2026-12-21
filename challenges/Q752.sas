@@ -1,5 +1,8 @@
-/* Q752   4 kyu   Year tracker · Count once
+/* Q752   4 kyu   What goes on the same page?
    Distinct values and duplicates · year tracker
+
+   An archive files entries by day of year, regardless of edition. Count the distinct pages needed
+   and how many entries will share a page already used.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

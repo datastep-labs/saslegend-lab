@@ -1,5 +1,8 @@
-/* Q723   4 kyu   Member milestones · Dense ladder
+/* Q723   4 kyu   Place of honour
    Dense ranking within groups · member milestones
+
+   The first parade rows go to the longest-serving members. People with the same completed years of
+   service will walk together.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

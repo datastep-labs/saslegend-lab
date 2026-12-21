@@ -1,5 +1,8 @@
-/* Q427   6 kyu   Street signs · Running line
+/* Q427   6 kyu   The painter’s tally
    Running totals by group · street signs
+
+   Each district pays for lettering from a separate account. Update the number of letters owed after
+   every completed street sign.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

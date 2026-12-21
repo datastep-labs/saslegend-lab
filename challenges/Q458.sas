@@ -1,5 +1,8 @@
-/* Q458   5 kyu   Badge suffixes · New records
+/* Q458   5 kyu   A new party size
    Retained maxima · badge suffixes
+
+   A host calls the kitchen whenever a group larger than any seen earlier at that entrance arrives.
+   Reconstruct the calls from the badge scans.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

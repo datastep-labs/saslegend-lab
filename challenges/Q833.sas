@@ -1,5 +1,8 @@
-/* Q833   3 kyu   Clockwise dial · Paired rounds
+/* Q833   3 kyu   Spin for spin
    Pairing by position · clockwise dial
+
+   Two teams take turns at different wheels. Pair the results by turn and show how far apart the two
+   printed scores were.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

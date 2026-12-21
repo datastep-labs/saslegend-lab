@@ -1,5 +1,8 @@
-/* Q743   4 kyu   Market weeks · Dense ladder
+/* Q743   4 kyu   Priority for the weekend cart
    Dense ranking within groups · market weeks
+
+   Orders collected later in the market week get earlier access to a shared cart. Shoppers
+   collecting on the same weekday get equal priority.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

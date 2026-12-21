@@ -1,5 +1,8 @@
-/* Q639   3 kyu   Crate tariffs · Against the crowd
+/* Q639   3 kyu   A charge that stands out
    Comparing a row with its peers · crate tariffs
+
+   A customer suspects one crate cost unusually much to ship. Check each amount against the other
+   bills from the same crew.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

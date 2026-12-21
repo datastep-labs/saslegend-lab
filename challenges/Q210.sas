@@ -1,5 +1,8 @@
-/* Q210   5 kyu   Filename tails · Nearest mark
+/* Q210   5 kyu   A name for the mockup
    Group minimum and ties · filename tails
+
+   An editor wants names close to a particular width for a magazine proof. Keep all equally useful
+   examples on the shortlist.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

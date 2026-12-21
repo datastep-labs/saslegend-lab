@@ -1,5 +1,8 @@
-/* Q251   7 kyu   Calendar nights · Raw readings
+/* Q251   7 kyu   A leap day at the inn
    Row calculation · calendar nights
+
+   The owners disagree about what to bill a guest who checked in and out on leap day. They need a
+   reliable night count before closing the ledger.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Keep each id and its value, one row per input record.

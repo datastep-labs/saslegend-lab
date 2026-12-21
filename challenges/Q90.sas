@@ -1,5 +1,8 @@
-/* Q90   5 kyu   Ticket booth · Nearest mark
+/* Q90   5 kyu   The mystery shopper’s receipt
    Group minimum and ties · ticket booth
+
+   A trainer wants receipts close to a given till amount for a change-making exercise. Each booth
+   has nominated several real purchases.
 
    Calculate value as the charge for all seats in a purchase. Apply one voucher to the whole
    purchase and never charge less than zero.

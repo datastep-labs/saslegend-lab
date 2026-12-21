@@ -1,5 +1,8 @@
-/* Q168   7 kyu   Battery limits · Three bands
+/* Q168   7 kyu   Three lights on the charger
    Character length and categories · battery limits
+
+   A charging rack shows different lights for a battery below, at or above the target. Missing
+   reports need a safe default.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

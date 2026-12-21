@@ -1,5 +1,8 @@
-/* Q528   4 kyu   Port windows · New records
+/* Q528   4 kyu   A record opening in the dock
    Retained maxima · port windows
+
+   A tug company saves the first offer and replaces it only with a strictly longer window at that
+   port. Find the offers it saved along the way.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

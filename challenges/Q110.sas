@@ -1,5 +1,8 @@
-/* Q110   5 kyu   Wind tunnel · Nearest mark
+/* Q110   5 kyu   A rehearsal for the glider
    Group minimum and ties · wind tunnel
+
+   A pilot wants a trial close to a particular gust range. Runs just below and just above it are
+   equally useful.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

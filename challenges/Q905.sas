@@ -1,5 +1,8 @@
-/* Q905   3 kyu   Radio bursts · Limited capacity
+/* Q905   3 kyu   The last minutes of airtime
    Greedy allocation within groups · radio bursts
+
+   A station pays to replay each complete call in a tape. Favour the fullest tapes and spend the
+   remaining credits on any smaller ones that fit.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

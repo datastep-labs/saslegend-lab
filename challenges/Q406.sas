@@ -1,5 +1,8 @@
-/* Q406   6 kyu   Crate tariffs · Previous record
+/* Q406   6 kyu   A jump in the freight bill
    Previous observations and group boundaries · crate tariffs
+
+   The exporter wants to see how much each successive crate changed the quoted price. The answer
+   depends on the tariff, not just weight.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

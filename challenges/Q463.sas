@@ -1,5 +1,8 @@
-/* Q463   5 kyu   Mixed counters · New records
+/* Q463   5 kyu   The loudest round of applause
    Retained maxima · mixed counters
+
+   A doorman recorded the first group through his door, then each new record crowd. Can the old
+   counter slips recreate his notebook?
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

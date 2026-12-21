@@ -1,5 +1,8 @@
-/* Q94   6 kyu   Rain gauges · Above the floor
+/* Q94   6 kyu   Fill the watering cans
    Expanding one observation into many · rain gauges
+
+   The nursery credits each garden with a can of water for every complete block of rain collected.
+   Partial credits stay in the barrel.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

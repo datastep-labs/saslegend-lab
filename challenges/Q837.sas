@@ -1,5 +1,8 @@
-/* Q837   3 kyu   Loaded pallets · Silent crews
+/* Q837   3 kyu   The empty packing station
    Outer joins with zero counts · loaded pallets
+
+   An idle packing station has no measurements today. Keep it on the report showing how often each
+   crew reached its fill target.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

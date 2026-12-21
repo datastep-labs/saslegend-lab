@@ -1,5 +1,8 @@
-/* Q84   6 kyu   Freight desk · Above the floor
+/* Q84   6 kyu   Seal the cartons
    Expanding one observation into many · freight desk
+
+   Only complete cartons can travel on the overnight truck. The loader needs a separate seal number
+   for each one.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

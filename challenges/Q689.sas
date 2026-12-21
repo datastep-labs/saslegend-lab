@@ -1,5 +1,8 @@
-/* Q689   4 kyu   Badge suffixes · Against the crowd
+/* Q689   4 kyu   One guest brings a crowd
    Comparing a row with its peers · badge suffixes
+
+   A badge might call for more lunches than the other three at its gate average. Work out which
+   guest orders stand out.
 
    Set value to the integer represented by the last hyphen-separated part of badge. Ignore leading
    zeros in that part.

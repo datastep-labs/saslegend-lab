@@ -1,5 +1,8 @@
-/* Q101   7 kyu   Empty berths · Raw readings
+/* Q101   7 kyu   The tiny car in bay zero
    Row calculation · empty berths
+
+   A parking attendant mistook a vehicle code of zero for an open space. Drivers are circling while
+   the sign promises an empty bay.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

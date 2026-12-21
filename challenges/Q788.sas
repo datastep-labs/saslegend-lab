@@ -1,5 +1,8 @@
-/* Q788   4 kyu   Radio towers · Paired rounds
+/* Q788   4 kyu   Same call, different hill
    Pairing by position · radio towers
+
+   Two crews make test calls in matching rounds. Find the side with better coverage and how many
+   extra receivers responded.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

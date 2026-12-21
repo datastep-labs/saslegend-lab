@@ -1,5 +1,8 @@
-/* Q256   6 kyu   Billing boundaries · Raw readings
+/* Q256   6 kyu   Midnight on the last day
    Row calculation · billing boundaries
+
+   A studio bills a storage fee every time the calendar rolls into a new month. A box left overnight
+   can cost more than one kept for three weeks.
 
    Set value to the number of first-of-month boundaries crossed between the ISO dates opened and
    closed. A full month need not have elapsed.

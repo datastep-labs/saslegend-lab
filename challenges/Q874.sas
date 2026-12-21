@@ -1,5 +1,8 @@
-/* Q874   3 kyu   Laser gates · All close pairs
+/* Q874   3 kyu   Calibrate the lane sensors
    Self-joins without duplicates · laser gates
+
+   The technician wants comparable trials with nearby first-break positions. Pair the recorded
+   scores within each lane.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

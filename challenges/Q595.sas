@@ -1,5 +1,8 @@
-/* Q595   4 kyu   Bakery trays · Winner and reserve
+/* Q595   4 kyu   A delivery and a backup
    Stable tie-breaking and selection · bakery trays
+
+   A hotel has room for one large batch and needs a second choice. Pick two different baking runs
+   from each kitchen.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

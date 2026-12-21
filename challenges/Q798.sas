@@ -1,5 +1,8 @@
-/* Q798   4 kyu   Wind tunnel · Paired rounds
+/* Q798   4 kyu   Twin fan trials
    Pairing by position · wind tunnel
+
+   The engineers ran two fans through the same series of settings. Which fan produced the wider
+   speed range in each round?
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

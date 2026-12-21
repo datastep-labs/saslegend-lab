@@ -1,5 +1,8 @@
-/* Q514   3 kyu   Market weeks · Sliding totals
+/* Q514   3 kyu   The last three market visits
    Three-row moving windows · market weeks
+
+   Reward points match the day’s position in the market week. Work out what each stall owes for its
+   latest three sales whenever a customer leaves.
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

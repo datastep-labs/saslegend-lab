@@ -1,5 +1,8 @@
-/* Q155   5 kyu   Score recovery · Nearest mark
+/* Q155   5 kyu   The closest comeback
    Group minimum and ties · score recovery
+
+   A coach wants examples of corrected scores near a training target. Include players whose results
+   miss it by the same amount.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

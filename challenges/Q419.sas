@@ -1,5 +1,8 @@
-/* Q419   3 kyu   Echo chamber · Sliding totals
+/* Q419   3 kyu   Three recent sound checks
    Three-row moving windows · echo chamber
+
+   The producer uses the combined echo lengths from the latest three recordings as a warning sign.
+   New venues start a fresh test.
 
    Find the last R in signal, ignoring case. Store its position counted from the left as value. Use
    zero when absent.

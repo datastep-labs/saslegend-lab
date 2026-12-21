@@ -1,5 +1,8 @@
-/* Q747   5 kyu   Harvest seasons · Count once
+/* Q747   5 kyu   A crate label for every season
    Distinct values and duplicates · harvest seasons
+
+   A depot buys one label design per harvest quarter it sees. How many designs have to be printed
+   and how many batches use one again?
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

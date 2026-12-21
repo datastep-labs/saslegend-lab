@@ -1,5 +1,8 @@
-/* Q535   2 kyu   Courier overlap · Longest stretch
+/* Q535   2 kyu   The run of smooth handovers
    Consecutive qualifying rows · courier overlap
+
+   The depot considers a handover adequately staffed when the pair has enough days together. Where
+   did the longest run of adequate plans start?
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

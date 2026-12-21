@@ -1,5 +1,8 @@
-/* Q184   6 kyu   Laser gates · Above the floor
+/* Q184   6 kyu   Markers on the approach
    Expanding one observation into many · laser gates
+
+   The groundskeeper lays down a marker for each whole block of distance credited on a run. Provide
+   the marker list for each lane.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

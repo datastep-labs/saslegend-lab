@@ -1,5 +1,8 @@
-/* Q658   5 kyu   Street signs · Dense ladder
+/* Q658   5 kyu   Priority on the scaffold
    Dense ranking within groups · street signs
+
+   The most lettering earns first use of the scaffold. Signs needing equal numbers of letters should
+   have the same standing.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

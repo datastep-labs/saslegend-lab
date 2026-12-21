@@ -1,5 +1,8 @@
-/* Q991   4 kyu   Courier overlap · Local targets
+/* Q991   4 kyu   Another day with a mentor
    Many-to-one merge · courier overlap
+
+   Each depot promises a different minimum number of days riding together. How many extra training
+   days would honour each promise?
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

@@ -1,5 +1,8 @@
-/* Q859   3 kyu   Battery limits · All close pairs
+/* Q859   3 kyu   Packs that can travel together
    Self-joins without duplicates · battery limits
+
+   The workshop pairs battery packs of similar charge for a demonstration. Find all acceptable pairs
+   within each rack.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

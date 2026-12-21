@@ -1,5 +1,8 @@
-/* Q408   4 kyu   Crate tariffs · New records
+/* Q408   4 kyu   A new high for freight costs
    Retained maxima · crate tariffs
+
+   The accountant flags each charge that sets a new record in its account. A second crate with the
+   same bill needs no new flag.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

@@ -1,5 +1,8 @@
-/* Q538   4 kyu   Signal quorum · New records
+/* Q538   4 kyu   A record for the antenna crew
    Retained maxima · signal quorum
+
+   A technician pins the first test on a board. Each time more receivers hear a burst clearly than
+   ever before, the board gets a new card.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

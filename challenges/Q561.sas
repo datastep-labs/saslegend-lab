@@ -1,5 +1,8 @@
-/* Q561   6 kyu   Empty berths · Spread report
+/* Q561   6 kyu   A lot that fills and empties
    Group extremes · empty berths
+
+   A manager suspects one garage swings between full and half-empty. Measure the variation in
+   vacancies at each location.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

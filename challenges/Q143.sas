@@ -1,5 +1,8 @@
-/* Q143   6 kyu   Clockwise dial · Three bands
+/* Q143   6 kyu   Set the tuner
    Character length and categories · clockwise dial
+
+   The engineer compares the final dial label with a marked setting. The display needs to say below,
+   on or above that number.
 
    Starting at origin, move by the signed steps around a ring numbered 0 through 11. Record the
    final slot as value.

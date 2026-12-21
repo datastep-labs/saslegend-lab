@@ -1,5 +1,8 @@
-/* Q851   5 kyu   Return policy · Local targets
+/* Q851   5 kyu   Days left before a notice
    Many-to-one merge · return policy
+
+   Each branch sends a notice at its own threshold. Tell the clerk how many more chargeable days
+   each return would need to reach it.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

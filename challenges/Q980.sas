@@ -1,5 +1,8 @@
-/* Q980   3 kyu   Harvest seasons · Limited capacity
+/* Q980   3 kyu   Spend the crate allowance
    Greedy allocation within groups · harvest seasons
+
+   A packing shed charges one credit per quarter number on a crate. Each farm wants to send its
+   later crops first, while its allowance lasts.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

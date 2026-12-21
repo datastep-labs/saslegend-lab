@@ -1,5 +1,8 @@
-/* Q541   6 kyu   Freight desk · Spread report
+/* Q541   6 kyu   How far should the ramp stretch?
    Group extremes · freight desk
+
+   The dock is buying adjustable ramps. Each crew needs enough flexibility to handle its lightest
+   and heaviest usable loads.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

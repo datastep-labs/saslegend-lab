@@ -1,5 +1,8 @@
-/* Q156   8 kyu   Tide changes · Raw readings
+/* Q156   8 kyu   The mooring rope
    Row calculation · tide changes
+
+   A boat owner needs enough slack in the rope for a tide that rises or falls. How far did the water
+   move during each watch?
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

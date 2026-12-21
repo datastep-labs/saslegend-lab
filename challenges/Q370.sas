@@ -1,5 +1,8 @@
-/* Q370   3 kyu   Spare tiles · Longest stretch
+/* Q370   3 kyu   Too much left over
    Consecutive qualifying rows · spare tiles
+
+   A builder wants to see when excess pieces persisted across several jobs. Find the longest run
+   before the waste figure dropped.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

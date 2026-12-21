@@ -1,5 +1,8 @@
-/* Q492   6 kyu   Member milestones · Running line
+/* Q492   6 kyu   Years on the water
    Running totals by group · member milestones
+
+   A skipper totals the completed years of club service aboard each boat. Rebuild her count as
+   members step on board.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

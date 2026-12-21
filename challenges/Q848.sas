@@ -1,5 +1,8 @@
-/* Q848   4 kyu   Tide changes · Paired rounds
+/* Q848   4 kyu   Moving water on two shores
    Pairing by position · tide changes
+
+   Observers across the bay made their readings in matching rounds. Which side saw the larger
+   movement on each watch?
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

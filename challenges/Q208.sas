@@ -1,5 +1,8 @@
-/* Q208   7 kyu   Filename tails · Three bands
+/* Q208   7 kyu   The caption strip
    Character length and categories · filename tails
+
+   A fixed strip below each photograph holds its filename. Separate the names with room to spare
+   from exact fits and those needing a trim.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

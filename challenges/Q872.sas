@@ -1,5 +1,8 @@
-/* Q872   4 kyu   Laser gates · Silent crews
+/* Q872   4 kyu   An empty training lane
    Outer joins with zero counts · laser gates
+
+   One training group missed the session. The director still needs the count of qualifying starts
+   for every group on the roster.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

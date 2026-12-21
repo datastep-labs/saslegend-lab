@@ -1,5 +1,8 @@
-/* Q842   4 kyu   Score recovery · Silent crews
+/* Q842   4 kyu   Count the valid qualifications
    Outer joins with zero counts · score recovery
+
+   The organizer wants to know how many official scores reached each group’s target. An absent team
+   still gets a row.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

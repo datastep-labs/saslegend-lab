@@ -1,5 +1,8 @@
-/* Q787   4 kyu   Radio towers · Silent crews
+/* Q787   4 kyu   Account for the quiet district
    Outer joins with zero counts · radio towers
+
+   The broadcast chief wants a count of successful tests by district. A district without any calls
+   must still appear in the report.
 
    Set value to the number of receivers reporting a measurement. A numeric zero counts as a report
    and a dot means no report.

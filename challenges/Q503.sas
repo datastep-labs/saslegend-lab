@@ -1,5 +1,8 @@
-/* Q503   4 kyu   Watch changes · New records
+/* Q503   4 kyu   The longest wait for daylight
    Retained maxima · watch changes
+
+   A lighthouse journal marks the first relief time and every new record for the latest handover
+   hour. Recover those entries for each post.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    In increasing id order within each crew, keep its first record and any later record strictly

@@ -1,5 +1,8 @@
-/* Q325   3 kyu   Rain gauges · Longest stretch
+/* Q325   3 kyu   Days under canvas
    Consecutive qualifying rows · rain gauges
+
+   A grower covers the beds during runs of wet days. The longest spell will determine how long the
+   protective sheets must last.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

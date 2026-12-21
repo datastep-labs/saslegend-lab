@@ -1,5 +1,8 @@
-/* Q728   4 kyu   Days left · Dense ladder
+/* Q728   4 kyu   The longest pass for the money
    Dense ranking within groups · days left
+
+   The travel desk advertises dates that give buyers the most days after purchase. Rank the offers,
+   keeping equivalent passes together.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

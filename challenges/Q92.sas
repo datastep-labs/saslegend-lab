@@ -1,5 +1,8 @@
-/* Q92   7 kyu   Rain gauges · On the line
+/* Q92   7 kyu   Save a watering round
    Filtering a calculated value · rain gauges
+
+   After a wet day the parks crew can leave a watering truck in the garage. Which gardens recorded
+   enough rain to skip a visit?
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

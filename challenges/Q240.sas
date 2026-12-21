@@ -1,5 +1,8 @@
-/* Q240   5 kyu   Padded codes · Nearest mark
+/* Q240   5 kyu   The exhibit behind glass
    Group minimum and ties · padded codes
+
+   The museum needs ticket numbers close to the width of an old punch. Two equally good examples can
+   share the glass case.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

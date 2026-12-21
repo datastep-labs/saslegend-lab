@@ -1,5 +1,8 @@
-/* Q305   4 kyu   Courier overlap · Nearest mark
+/* Q305   4 kyu   A route for the inspector
    Group minimum and ties · courier overlap
+
+   An inspector wants to observe a handover close to the usual number of shared days. Find every
+   equally close rota at each depot.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

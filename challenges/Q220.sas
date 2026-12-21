@@ -1,5 +1,8 @@
-/* Q220   4 kyu   Abandoned bins · Nearest mark
+/* Q220   4 kyu   A rack for the showroom
    Group minimum and ties · abandoned bins
+
+   A depot wants a display close to a given number of slots. A vacant position at either end still
+   takes up floor space.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

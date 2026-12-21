@@ -1,5 +1,8 @@
-/* Q93   7 kyu   Rain gauges · Three bands
+/* Q93   7 kyu   Paint marks on the barrel
    Character length and categories · rain gauges
+
+   A caretaker has marked a target level on each collection barrel. The garden club needs to know
+   which totals reached the paint exactly.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

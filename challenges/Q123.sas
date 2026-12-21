@@ -1,5 +1,8 @@
-/* Q123   6 kyu   Dispatch delays · Three bands
+/* Q123   6 kyu   Lights in the control room
    Character length and categories · dispatch delays
+
+   Three warning lights distinguish backup delays below the promise, exactly on it and too long. A
+   missing driver estimate should never win the race.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

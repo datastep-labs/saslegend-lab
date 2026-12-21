@@ -1,5 +1,8 @@
-/* Q452   6 kyu   First anomaly · Running line
+/* Q452   6 kyu   The rewind meter
    Running totals by group · first anomaly
+
+   Each rejected card adds its stopping position to a machine’s rewind meter. Good cards go straight
+   through without using the motor.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

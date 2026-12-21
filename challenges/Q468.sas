@@ -1,5 +1,8 @@
-/* Q468   5 kyu   Padded codes · New records
+/* Q468   5 kyu   A number that needs another wheel
    Retained maxima · padded codes
+
+   An apprentice fits the printer to its first ticket. After that she adds a wheel only when the old
+   setup cannot hold the next number.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

@@ -1,5 +1,8 @@
-/* Q607   4 kyu   Loaded pallets · Count once
+/* Q607   4 kyu   Test the dashboard labels
    Distinct values and duplicates · loaded pallets
+
+   Every different percentage on the driver screen needs a display check. The technician can skip
+   repeated labels after testing the first.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

@@ -1,5 +1,8 @@
-/* Q414   4 kyu   Laser gates · Sliding totals
+/* Q414   4 kyu   A quick form check
    Three-row moving windows · laser gates
+
+   The coach uses a combined score from the latest three starts. The first runner of another team
+   must not inherit the previous team’s points.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

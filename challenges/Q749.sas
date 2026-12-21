@@ -1,5 +1,8 @@
-/* Q749   4 kyu   Harvest seasons · Against the crowd
+/* Q749   4 kyu   A late crop in an early barn
    Comparing a row with its peers · harvest seasons
+
+   A buyer wants crops whose quarter number is higher than the average of the other three
+   deliveries. Check every crate in its own barn.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

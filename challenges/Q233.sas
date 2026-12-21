@@ -1,5 +1,8 @@
-/* Q233   7 kyu   Mixed counters · Three bands
+/* Q233   7 kyu   One row in the stalls
    Character length and categories · mixed counters
+
+   School groups share a fixed row of seats. A small party leaves seats empty and a large one needs
+   to split across the aisle.
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

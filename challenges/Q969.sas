@@ -1,5 +1,8 @@
-/* Q969   2 kyu   Night ferry · All close pairs
+/* Q969   2 kyu   A two-leg sightseeing ticket
    Self-joins without duplicates · night ferry
+
+   A tour agent wants to combine sailings of similar duration on each route. Find every pair worth
+   checking against the timetable.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

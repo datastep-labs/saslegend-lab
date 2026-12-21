@@ -1,5 +1,8 @@
-/* Q664   4 kyu   Route depth · Against the crowd
+/* Q664   4 kyu   The odd route on a map
    Comparing a row with its peers · route depth
+
+   A menu editor suspects one exhibit takes more steps to find than its three companions normally
+   need. Test each exhibit in turn.
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

@@ -1,5 +1,8 @@
-/* Q640   3 kyu   Crate tariffs · Winner and reserve
+/* Q640   3 kyu   Two invoices to investigate
    Stable tie-breaking and selection · crate tariffs
+
+   An auditor can reopen two shipments per account. Pick the two highest charges and favor the
+   earlier record on a tie.
 
    Set value to the total shipping charge. Each of the first five kilograms costs one credit. Each
    kilogram above five costs three credits.

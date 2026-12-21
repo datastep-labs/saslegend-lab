@@ -1,5 +1,8 @@
-/* Q908   3 kyu   Abandoned bins · Paired rounds
+/* Q908   3 kyu   Two crews on a clearance job
    Pairing by position · abandoned bins
+
+   Crews dismantle racks in parallel. Compare how many slot positions each cleared at the first
+   stop, the second and every stop afterwards.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

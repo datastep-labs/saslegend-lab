@@ -1,5 +1,8 @@
-/* Q362   6 kyu   Bakery trays · Running line
+/* Q362   6 kyu   Count as they cool
    Running totals by group · bakery trays
+
+   Two kitchens share a bakery ledger. Keep a separate running count of the full trays each has
+   taken from its oven.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

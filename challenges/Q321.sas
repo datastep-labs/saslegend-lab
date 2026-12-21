@@ -1,5 +1,8 @@
-/* Q321   6 kyu   Rain gauges · Previous record
+/* Q321   6 kyu   A shower after the dry spell
    Previous observations and group boundaries · rain gauges
+
+   Two field teams kept separate weather diaries. Find the changes from one daily total to the next
+   without comparing unrelated plots.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

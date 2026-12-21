@@ -1,5 +1,8 @@
-/* Q447   6 kyu   Abandoned bins · Running line
+/* Q447   6 kyu   The inspector’s chalk marks
    Running totals by group · abandoned bins
+
+   An inspector marks every bin position that has been checked, including the empty ones. Report the
+   running total for each aisle.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

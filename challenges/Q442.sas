@@ -1,5 +1,8 @@
-/* Q442   6 kyu   Radio bursts · Running line
+/* Q442   6 kyu   How many calls got through?
    Running totals by group · radio bursts
+
+   Each watch keeps a count of received calls from the moment it takes over. Rebuild that tally from
+   the recordings.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

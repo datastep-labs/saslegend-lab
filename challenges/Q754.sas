@@ -1,5 +1,8 @@
-/* Q754   3 kyu   Year tracker · Against the crowd
+/* Q754   3 kyu   An unusually late arrival
    Comparing a row with its peers · year tracker
+
+   Researchers suspect one annual sighting happened much later in its year than others. Compare each
+   day number against the other three observations.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

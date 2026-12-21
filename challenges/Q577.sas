@@ -1,5 +1,8 @@
-/* Q577   4 kyu   Backup bids · Count once
+/* Q577   4 kyu   How many price cards?
    Distinct values and duplicates · backup bids
+
+   The clerk wants a printed card for each distinct second price. Repeated prices can reuse a card
+   at the next lot.
 
    Set value to the second largest known bid. Ignore missing bids. Two equal bids still take two
    positions.

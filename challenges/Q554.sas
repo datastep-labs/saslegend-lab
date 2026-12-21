@@ -1,5 +1,8 @@
-/* Q554   4 kyu   Rain gauges · Against the crowd
+/* Q554   4 kyu   An unusually wet plot
    Comparing a row with its peers · rain gauges
+
+   A gardener is checking a possible sprinkler leak. Compare each gauge with its neighbors without
+   letting the suspect reading influence the comparison.
 
    Set value to the day’s total rainfall across dawn, noon and dusk. Treat each missing reading as
    zero, even when all three are absent.

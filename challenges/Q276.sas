@@ -1,5 +1,8 @@
-/* Q276   6 kyu   Night ferry · Raw readings
+/* Q276   6 kyu   A crossing that ends tomorrow
    Row calculation · night ferry
+
+   A night ferry sails before midnight and ties up at dawn. The captain pays the crew for whole
+   hours at sea and wants to check the timesheet.
 
    Set value to the number of whole hours from depart to dock. A smaller arrival time means the next
    day. Identical times mean zero elapsed hours.

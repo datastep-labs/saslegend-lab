@@ -1,5 +1,8 @@
-/* Q598   5 kyu   Spare tiles · Dense ladder
+/* Q598   5 kyu   A list for the salvage shop
    Dense ranking within groups · spare tiles
+
+   The salvage shop calls projects with the most leftover tiles first. Equal surplus quantities
+   should share the same call priority.
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

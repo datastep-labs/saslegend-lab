@@ -1,5 +1,8 @@
-/* Q682   4 kyu   First anomaly · Count once
+/* Q682   4 kyu   How many positions to mark?
    Distinct values and duplicates · first anomaly
+
+   A trouble board has one lamp per stop reading, including zero. How many different lamps did the
+   cards light and how often were they reused?
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

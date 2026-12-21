@@ -1,5 +1,8 @@
-/* Q497   6 kyu   Days left · Running line
+/* Q497   6 kyu   A fleet of rental bicycles
    Running totals by group · days left
+
+   Rentals start the morning after signup and end with the month. The owner wants a running count of
+   bicycle days promised at each shop.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

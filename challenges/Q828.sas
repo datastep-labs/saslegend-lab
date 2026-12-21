@@ -1,5 +1,8 @@
-/* Q828   4 kyu   Spare tiles · Paired rounds
+/* Q828   4 kyu   The two tiling crews
    Pairing by position · spare tiles
+
+   Two teams laid floors in matching rooms. In each round, which team had more tiles left after the
+   last complete row?
 
    Set value to the number of tiles left after laying as many complete rows of the given width as
    possible.

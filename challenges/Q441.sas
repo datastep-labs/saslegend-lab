@@ -1,5 +1,8 @@
-/* Q441   6 kyu   Radio bursts · Previous record
+/* Q441   6 kyu   Static on the next channel
    Previous observations and group boundaries · radio bursts
+
+   One sample sounds much clearer than the last. Measure the gain or loss in recognisable calls from
+   one recording to the next.
 
    Set value to the number of nonoverlapping AB pairs in pulse, ignoring case. Count only adjacent A
    and B characters in that order.

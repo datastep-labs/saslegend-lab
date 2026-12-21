@@ -1,5 +1,8 @@
-/* Q909   2 kyu   Abandoned bins · All close pairs
+/* Q909   2 kyu   A pair for the moving dolly
    Self-joins without duplicates · abandoned bins
+
+   A dolly balances two racks only if their widths are close. List every pair the porter can carry
+   together in each aisle.
 
    Set value to the number of comma-separated positions in bins. Empty positions count, including
    those at the edges. No field is quoted.

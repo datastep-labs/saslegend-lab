@@ -1,5 +1,8 @@
-/* Q684   3 kyu   First anomaly · Against the crowd
+/* Q684   3 kyu   One card strains the motor
    Comparing a row with its peers · first anomaly
+
+   An engineer suspects a rewind took more travel than the other three cards on its feed typically
+   required. Check every card separately.
 
    Set value to the one-based position of the first character in tag that is neither an uppercase
    English letter nor a digit. Use zero for a valid tag.

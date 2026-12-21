@@ -1,5 +1,8 @@
-/* Q361   6 kyu   Bakery trays · Previous record
+/* Q361   6 kyu   More pastries after lunch?
    Previous observations and group boundaries · bakery trays
+
+   A café wants to see whether successive batches delivered more or fewer complete trays. A tray
+   still filling has to wait.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

@@ -1,5 +1,8 @@
-/* Q996   4 kyu   Signal quorum · Local targets
+/* Q996   4 kyu   Antenna crews on call
    Many-to-one merge · signal quorum
+
+   Each ridge has its own minimum number of receivers that must hear a signal. Count how many more
+   clear readings each test would need.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

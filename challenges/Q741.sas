@@ -1,5 +1,8 @@
-/* Q741   6 kyu   Market weeks · Spread report
+/* Q741   6 kyu   The mobile seller’s route
    Group extremes · market weeks
+
+   A trader’s spot is numbered by weekday, starting with Sunday. How many stall positions separate
+   the furthest points each seller used?
 
    Read the ISO date stamp. Set value to the weekday number, with Sunday equal to 1 and Saturday
    equal to 7.

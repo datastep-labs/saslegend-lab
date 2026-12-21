@@ -1,5 +1,8 @@
-/* Q615   4 kyu   Score recovery · Winner and reserve
+/* Q615   4 kyu   A finalist and a reserve
    Stable tie-breaking and selection · score recovery
+
+   The final lineup needs two names from each qualifying heat. Use the official result even when a
+   better preliminary result still appears.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.

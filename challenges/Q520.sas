@@ -1,5 +1,8 @@
-/* Q520   3 kyu   Harvest seasons · Longest stretch
+/* Q520   3 kyu   A run of late harvests
    Consecutive qualifying rows · harvest seasons
+
+   Late-season deliveries must use the covered yard. Find the longest sequence that needed the
+   covered space in each depot’s log.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

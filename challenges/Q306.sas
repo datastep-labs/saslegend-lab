@@ -1,5 +1,8 @@
-/* Q306   6 kyu   Signal quorum · Raw readings
+/* Q306   6 kyu   Three receivers on the ridge
    Row calculation · signal quorum
+
+   A weather balloon sends a test burst. Each station reports three readings, but one antenna
+   sometimes goes silent and the required strength varies by test.
 
    Set value to the number of readings among r1, r2 and r3 that meet or exceed the row’s positive
    limit. Ignore missing readings.

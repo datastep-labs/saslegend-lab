@@ -1,5 +1,8 @@
-/* Q122   6 kyu   Dispatch delays · On the line
+/* Q122   6 kyu   Warn the customer early
    Filtering a calculated value · dispatch delays
+
+   If even the second-fastest driver faces a long delay, the shop owes its customer a warning. A
+   wait exactly at the limit counts.
 
    Set value to the second smallest recorded delay. Skip missing delays and count repeated delays
    separately.

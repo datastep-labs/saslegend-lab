@@ -1,5 +1,8 @@
-/* Q392   6 kyu   Return policy · Running line
+/* Q392   6 kyu   A ledger of overdue days
    Running totals by group · return policy
+
+   The board tracks the total chargeable days that have passed through each branch. Update the
+   number whenever another tool comes back.
 
    Set value to the number of late days beyond the grace period. A return on time or early has zero
    late days.

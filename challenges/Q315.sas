@@ -1,5 +1,8 @@
-/* Q315   3 kyu   Freight desk · Longest stretch
+/* Q315   3 kyu   An uninterrupted run
    Consecutive qualifying rows · freight desk
+
+   The courier pays a reliability bonus for consecutive qualifying loads. A broken streak matters
+   even if the next delivery is enormous.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

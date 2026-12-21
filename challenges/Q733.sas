@@ -1,5 +1,8 @@
-/* Q733   4 kyu   Watch changes · Dense ladder
+/* Q733   4 kyu   Last off the night shift
    Dense ranking within groups · watch changes
+
+   The union reviews handovers in order of lateness. A boat arriving a minute before the next hour
+   stays with the others in its hour.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Rank the values separately within each crew. Highest gets place 1. Equal values share a place,

@@ -1,5 +1,8 @@
-/* Q610   3 kyu   Loaded pallets · Winner and reserve
+/* Q610   3 kyu   Two loads for the photographer
    Stable tie-breaking and selection · loaded pallets
+
+   The brochure needs two tightly loaded pallets from each team. Use the higher fill percentage and
+   resolve a tie by the earlier record.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

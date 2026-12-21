@@ -1,5 +1,8 @@
-/* Q667   5 kyu   Filename tails · Count once
+/* Q667   5 kyu   Reusable caption plates
    Distinct values and duplicates · filename tails
+
+   Once the print room has cut a plate to a given width, any filename of that length can use it.
+   Count the cuts and the reuses.
 
    Set value to the length of the last nonempty slash-separated part of path. If there are no parts,
    use zero.

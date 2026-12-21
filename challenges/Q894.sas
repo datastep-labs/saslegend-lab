@@ -1,5 +1,8 @@
-/* Q894   3 kyu   Route depth · All close pairs
+/* Q894   3 kyu   A split screen for two routes
    Self-joins without duplicates · route depth
+
+   A comparison screen has little room for unequal breadcrumb trails. Which pairs on the same site
+   are close enough to display side by side?
 
    Set value to the number of nonempty components of route. Slashes separate components. Ignore
    leading, trailing and repeated slashes.

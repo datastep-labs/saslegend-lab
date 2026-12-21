@@ -1,5 +1,8 @@
-/* Q496   6 kyu   Days left · Previous record
+/* Q496   6 kyu   The clock on a funding bid
    Previous observations and group boundaries · days left
+
+   Each application arrives with a different number of days to spend the grant. Track the gain or
+   loss in time between files at each desk.
 
    Set value to the number of days still to come in the month of the ISO date stamp. Exclude stamp
    itself.

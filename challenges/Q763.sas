@@ -1,5 +1,8 @@
-/* Q763   4 kyu   Courier overlap · Dense ladder
+/* Q763   4 kyu   The routes with most backup
    Dense ranking within groups · courier overlap
+
+   The manager offers complex delivery routes to the pairs with the most time together. Equal
+   amounts of training time earn the same priority.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

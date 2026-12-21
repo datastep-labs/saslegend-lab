@@ -1,5 +1,8 @@
-/* Q303   5 kyu   Courier overlap · Three bands
+/* Q303   5 kyu   The handover promise
    Character length and categories · courier overlap
+
+   A depot promises a fixed number of training days. Sort the schedules by whether they fall short,
+   meet the promise or give the drivers more time.
 
    Set value to the number of whole days shared by intervals a1 through a2 and b1 through b2. Both
    endpoints count. Disjoint intervals share zero days.

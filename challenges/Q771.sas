@@ -1,4 +1,4 @@
-/* Q771   5 kyu   Freight desk · Local targets
+/* Q771   5 kyu   One more parcel
    Many-to-one merge · freight desk
 
    A dispatcher is deciding which shipments need more parcels before the drivers leave. Damaged

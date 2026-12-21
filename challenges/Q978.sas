@@ -1,5 +1,8 @@
-/* Q978   4 kyu   Harvest seasons · Paired rounds
+/* Q978   4 kyu   The two orchards compete
    Pairing by position · harvest seasons
+
+   Two orchards send entries in matching rounds. Compare where the fruit fell on the calendar and
+   give the later quarter the lead.
 
    For each ISO harvest date, set value to its calendar quarter. January through March is quarter 1
    and October through December is quarter 4.

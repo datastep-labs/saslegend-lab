@@ -1,5 +1,8 @@
-/* Q160   5 kyu   Tide changes · Nearest mark
+/* Q160   5 kyu   A rehearsal for the floating stage
    Group minimum and ties · tide changes
+
+   The stage builder wants tide movements close to a given size. A fall and a rise of equal size are
+   equally useful.
 
    Measure the size of the change from before to after. Store its absolute magnitude as value,
    regardless of direction.

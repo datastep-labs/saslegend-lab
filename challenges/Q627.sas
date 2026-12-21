@@ -1,5 +1,8 @@
-/* Q627   5 kyu   Battery limits · Count once
+/* Q627   5 kyu   Nine lights to test
    Distinct values and duplicates · battery limits
+
+   The electrician needs to know which display levels appeared during the test run. Count the number
+   of different levels and repeat appearances.
 
    Set value to the charge constrained to the inclusive range 0 through 8. Replace a missing or
    negative charge with 0 and cap larger readings at 8.

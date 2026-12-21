@@ -1,5 +1,8 @@
-/* Q295   4 kyu   Year tracker · Nearest mark
+/* Q295   4 kyu   The spring photograph
    Group minimum and ties · year tracker
+
+   A gardener wants photographs taken close to a given day number for an annual display. Leap years
+   can put the closest shots in different months.
 
    Set value to the one-based day number of the year for the ISO date stamp. January 1 is day 1.
    Include leap days.

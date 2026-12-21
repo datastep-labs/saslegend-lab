@@ -1,5 +1,8 @@
-/* Q338   5 kyu   Wind tunnel · New records
+/* Q338   5 kyu   A tougher test for the wings
    Retained maxima · wind tunnel
+
+   The wing designer wants the first run in each series and the moments when the plane faced a wider
+   range of speeds.
 
    Calculate value as the difference between the highest and lowest known speeds in the row. A lone
    speed has a range of zero.

@@ -1,5 +1,8 @@
-/* Q694   4 kyu   Mixed counters · Against the crowd
+/* Q694   4 kyu   A surprise coach party
    Comparing a row with its peers · mixed counters
+
+   A manager suspects a coach pulled up during one of four entrance slots. Which counts exceed the
+   average for the other three?
 
    Extract every digit from label in its original order, then read the result as one integer named
    value. Every label contains a digit.

@@ -1,5 +1,8 @@
-/* Q700   4 kyu   Padded codes · Winner and reserve
+/* Q700   4 kyu   The star of the ticket cabinet
    Stable tie-breaking and selection · padded codes
+
+   A curator wants two tickets with the most significant digits from each drawer. One goes in the
+   window and the other waits in reserve.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

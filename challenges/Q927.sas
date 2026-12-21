@@ -1,5 +1,8 @@
-/* Q927   4 kyu   Padded codes · Silent crews
+/* Q927   4 kyu   A ticket desk from the old line
    Outer joins with zero counts · padded codes
+
+   The museum counts tickets big enough for a special display. Its list of desks includes one that
+   closed before any tickets were saved.
 
    Set value to the number of digits remaining after removing only the leading zeros from code. An
    all-zero code has length zero.

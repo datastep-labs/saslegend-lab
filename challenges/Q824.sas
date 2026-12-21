@@ -1,5 +1,8 @@
-/* Q824   3 kyu   Bakery trays · All close pairs
+/* Q824   3 kyu   Pastries for twin dining rooms
    Self-joins without duplicates · bakery trays
+
+   The hotel wants two pastry deliveries of similar size for neighboring buffets. Find possible
+   partners among batches from the same kitchen.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

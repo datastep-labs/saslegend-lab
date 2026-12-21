@@ -1,5 +1,8 @@
-/* Q642   5 kyu   Laser gates · Count once
+/* Q642   5 kyu   Which sensors get the action?
    Distinct values and duplicates · laser gates
+
+   A technician needs to know how many different first-break codes appeared, including the code for
+   no break. Count the repeats too.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

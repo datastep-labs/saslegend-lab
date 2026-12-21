@@ -1,5 +1,8 @@
-/* Q133   7 kyu   Bakery trays · Three bands
+/* Q133   7 kyu   The cooling rack limit
    Character length and categories · bakery trays
+
+   The bakery has a standard cooling rack. A smaller bake leaves room, an exact fit is ready to roll
+   and a larger one needs a spare.
 
    Set value to the number of full trays that pieces can fill at the specified tray size. Ignore a
    final partial tray.

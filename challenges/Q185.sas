@@ -1,5 +1,8 @@
-/* Q185   5 kyu   Laser gates · Nearest mark
+/* Q185   5 kyu   The closest practice start
    Group minimum and ties · laser gates
+
+   A coach wants a video of the athlete whose first break came closest to the target marker. Save
+   every equally close run.
 
    Find the first X in signal, ignoring case. Store its one-based position as value, or zero when
    absent.

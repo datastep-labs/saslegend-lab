@@ -1,5 +1,8 @@
-/* Q426   6 kyu   Street signs · Previous record
+/* Q426   6 kyu   Reset the light box
    Previous observations and group boundaries · street signs
+
+   After finishing one sign, a shop fitter slides letter slots in or out for the next. The first job
+   starts with an empty bench.
 
    Set value to the number of English letters in sign, in either case. All signs use ASCII. Ignore
    punctuation and digits.

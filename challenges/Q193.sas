@@ -1,5 +1,8 @@
-/* Q193   7 kyu   Printed serials · Three bands
+/* Q193   7 kyu   A window in the carton
    Character length and categories · printed serials
+
+   A carton has a standard window for the number on a radio. Tell packaging which numbers leave
+   space, fit exactly or spill over.
 
    Set value to the number of decimal digits in serial. Include leading zeros and ignore all
    nondigits.

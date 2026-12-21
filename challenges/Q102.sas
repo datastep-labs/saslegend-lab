@@ -1,5 +1,8 @@
-/* Q102   7 kyu   Empty berths · On the line
+/* Q102   7 kyu   Room for the convoy
    Filtering a calculated value · empty berths
+
+   A tour group refuses to split its cars across different garages. Dispatch needs a shortlist with
+   enough free bays for everyone.
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

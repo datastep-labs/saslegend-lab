@@ -1,5 +1,8 @@
-/* Q965   2 kyu   Watch changes · Limited capacity
+/* Q965   2 kyu   The overtime fund
    Greedy allocation within groups · watch changes
+
+   An officer can reimburse a limited number of full hours on duty since midnight at each post.
+   Review long watches first and pay only complete claims.
 
    Read stamp as a SAS datetime string. Set value to its hour on a 24-hour clock, from 0 to 23.
    Give each crew a budget of twice its target from work.sl_rules. Try records by decreasing value,

@@ -1,5 +1,8 @@
-/* Q943   4 kyu   Calendar nights · Paired rounds
+/* Q943   4 kyu   A pair of reservation books
    Pairing by position · calendar nights
+
+   A chain compares its branches by booking number within each register. Who booked more nights on
+   the first enquiry, the second and so on?
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Number records within each crew by increasing id, starting at 1. Pair the two first records, the

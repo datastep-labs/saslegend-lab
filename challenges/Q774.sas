@@ -1,4 +1,4 @@
-/* Q774   3 kyu   Freight desk · All close pairs
+/* Q774   3 kyu   Balance the lift
    Self-joins without duplicates · freight desk
 
    Two pallets ride on each lift. To keep the load balanced, the dispatcher needs to know which

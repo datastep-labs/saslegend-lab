@@ -1,5 +1,8 @@
-/* Q263   6 kyu   Member milestones · Three bands
+/* Q263   6 kyu   Three tables at the reunion
    Character length and categories · member milestones
+
+   Members in their anniversary year sit at the centre table. The steward needs to send newer and
+   longer-serving members to the right sides.
 
    Set value to the number of whole membership years completed between the ISO dates joined and
    today_iso. Count an anniversary on the day it occurs.

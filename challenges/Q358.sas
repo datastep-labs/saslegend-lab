@@ -1,5 +1,8 @@
-/* Q358   5 kyu   Parcel batches · New records
+/* Q358   5 kyu   The busiest departure so far
    Retained maxima · parcel batches
+
+   The loading foreman records a new high whenever a batch needs more vehicles than any previous
+   batch in its yard.
 
    Set value to the fewest trucks needed to carry boxes, given each truck’s capacity. A partial load
    needs a truck. An empty shipment needs none.

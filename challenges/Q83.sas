@@ -1,5 +1,8 @@
-/* Q83   7 kyu   Freight desk · Three bands
+/* Q83   7 kyu   Which loading bay?
    Character length and categories · freight desk
+
+   Three bays handle light, standard and heavy loads. The painted arrows on the floor say nothing
+   about damaged parcels.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

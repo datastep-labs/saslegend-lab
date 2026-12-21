@@ -1,5 +1,8 @@
-/* Q791   5 kyu   Empty berths · Local targets
+/* Q791   5 kyu   Clear the reserved bays
    Many-to-one merge · empty berths
+
+   The film crew has asked for different numbers of empty spaces in different lots. Which lots still
+   need cars moved?
 
    Set value to the number of empty bays. A dot means vacant. Every recorded number, including zero,
    means occupied.

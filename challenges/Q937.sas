@@ -1,5 +1,8 @@
-/* Q937   4 kyu   Token stacks · Silent crews
+/* Q937   4 kyu   A press that never started
    Outer joins with zero counts · token stacks
+
+   A vendor counts the banners long enough for an outdoor display. The rented press that sat idle
+   must still appear on the bill.
 
    Repeat token the number of times specified by copies. Use no separators. Set value to the total
    character count. Zero copies give zero characters.

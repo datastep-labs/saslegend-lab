@@ -1,5 +1,8 @@
-/* Q942   4 kyu   Calendar nights · Silent crews
+/* Q942   4 kyu   The lodge by the frozen lake
    Outer joins with zero counts · calendar nights
+
+   An agency counts bookings long enough for a group discount. The lodge closed for winter still has
+   a contract and needs a line in the report.
 
    Set value to the nights between the ISO dates arrive and leave. A same-day stay has zero nights.
    Start with all crews in work.sl_rules. For each crew, count the records meeting or exceeding its

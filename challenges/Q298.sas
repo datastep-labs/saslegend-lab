@@ -1,5 +1,8 @@
-/* Q298   6 kyu   Port windows · Three bands
+/* Q298   6 kyu   A standard refit
    Character length and categories · port windows
+
+   The shipwright quotes one duration for a routine refit. Mark the berth offers that cut it short,
+   match it exactly or allow extra days.
 
    Set value to the number of operating days from lo through hi, including both endpoints. A
    reversed interval covers zero days.

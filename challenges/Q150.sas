@@ -1,5 +1,8 @@
-/* Q150   4 kyu   Loaded pallets · Nearest mark
+/* Q150   4 kyu   A reference pallet
    Group minimum and ties · loaded pallets
+
+   The packing instructor wants a demonstration load close to the agreed fill percentage. Include
+   both sides when rounded readings are equally close.
 
    Set value to the percentage of capacity used. Capacity is positive. Round to the nearest whole
    percent, with exact halves rounded up.

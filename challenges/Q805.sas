@@ -1,5 +1,8 @@
-/* Q805   3 kyu   Judge panel · Limited capacity
+/* Q805   3 kyu   Encore time is running out
    Greedy allocation within groups · judge panel
+
+   The producer grants an encore lasting one minute per point. Schedule complete encores in score
+   order within each stage’s time allowance.
 
    Set value to the middle of the three integer scores after sorting them numerically. Repeated
    scores occupy separate positions.

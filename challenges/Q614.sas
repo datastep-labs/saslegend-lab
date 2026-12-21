@@ -1,5 +1,8 @@
-/* Q614   4 kyu   Score recovery · Against the crowd
+/* Q614   4 kyu   A standout on the final card
    Comparing a row with its peers · score recovery
+
+   A coach suspects the team’s average is being lifted by a single player. Compare every player with
+   the others after score recovery.
 
    Set value to the first known score in this order, final, retry, original. A zero is known. Use
    zero only as the last fallback.
