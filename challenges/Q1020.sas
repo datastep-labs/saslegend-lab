@@ -1,6 +1,9 @@
 /* Q1020   1 kyu   The station reliability audit
    Longitudinal macro capstone with revisions and gaps
 
+   The station manager has to defend a reliability award. A corrected reading and a gap in the
+   calendar may have split the winning streak.
+
    Write one audit macro for both metrics. For each station id and day, use only the highest rev,
    including revisions with a missing reading.
    Find the longest run of consecutive calendar days on which the selected metric meets or exceeds

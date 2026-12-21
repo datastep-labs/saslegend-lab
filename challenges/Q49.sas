@@ -1,6 +1,9 @@
 /* Q49   3 kyu   Live inventory
    Hash aggregation
 
+   The shop stays open during stocktake. Sales and returns for the same part can arrive hours apart,
+   with dozens of other parts moving in between.
+
    Inventory movements for different SKUs are interleaved. Start each sku at zero and add its signed
    qty on every occurrence.
    Return one final balance per sku, including balances that end at zero.

@@ -1,6 +1,9 @@
 /* Q37   6 kyu   Rotate the timetable
    PROC TRANSPOSE
 
+   Passengers ask for morning and afternoon availability at a glance. The timetable feed gives the
+   clerk a separate line for every service that runs.
+
    Reshape the timetable to one row per route. Put the seat count for each slot in the corresponding
    am or pm column.
    Leave the other column missing if that trip is absent.

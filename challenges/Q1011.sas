@@ -1,6 +1,9 @@
 /* Q1011   5 kyu   Partial pallets
    Decimal arithmetic with SYSEVALF
 
+   The truck is packed except for a handful of cartons. The dispatcher has to decide whether that
+   last fraction needs a whole pallet position.
+
    Write one pallets macro for both calls. Divide volume by capacity and round up to a whole pallet
    count. Partial pallets cost as much as full ones.
    For each depot, multiply its fee by that count. Save id and numeric answer in the table named by

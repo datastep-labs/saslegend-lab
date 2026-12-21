@@ -1,6 +1,9 @@
 /* Q44   4 kyu   A dictionary that grows
    CNTLIN formats
 
+   A new booking channel opened overnight. The visits arrived before anyone updated the dictionary,
+   and the report still has to go out this morning.
+
    Build a character format from the dictionary table. Use it to turn each visit code into a channel
    name.
    If a code has no dictionary entry, keep the original code as channel.

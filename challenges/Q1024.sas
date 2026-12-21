@@ -1,6 +1,9 @@
 /* Q1024   4 kyu   Two kinds of meter
    %SYSFUNC with VARTYPE and conditional generation
 
+   One meter sends a number while an older one sends padded digits. The supervisor needs both
+   readings on a common scale, even when the meter changes.
+
    Use the descriptor in meter to determine the selected field’s type. For character data, convert
    padded digits to a number and map NA to −1.
    For numeric data, keep recorded values and map missing to −1. Avoid implicit conversions. Return

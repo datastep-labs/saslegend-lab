@@ -1,6 +1,9 @@
 /* Q30   4 kyu   The disappearing parameter
    Nested macro scope
 
+   The editor clicked Preview, then published the cover. To her horror, the word Draft followed it
+   to the printer.
+
    Make publish call preview before writing its own table. For every document, preview must write
    Draft in work.sl_preview.
    Keep the outer phase parameter unchanged. Use it for label_text in work.sl_result, where the

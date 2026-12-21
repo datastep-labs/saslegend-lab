@@ -1,6 +1,9 @@
 /* Q05   6 kyu   The last day
    SAS dates and INTNX
 
+   The studio rents rehearsal rooms one calendar month at a time. A leap year has the booking clerk
+   wondering which date to stamp on the last page.
+
    Read booked as an ISO date in YYYY-MM-DD form.
    Set closes to the last day of that same month. Store a numeric SAS date and display it with
    DATE9.

@@ -1,6 +1,9 @@
 /* Q58   4 kyu   The uptime illusion
    Counts and denominators
 
+   A contractor claims that every bike station checked in. The dispatcher points out that some
+   messages were empty and one station may have sent nothing at all.
+
    Report every station on the roster. Count received rows as sent, including rows with no bike
    count.
    Count measured bike values as known and average only those values as avg_bikes. With no

@@ -1,6 +1,9 @@
 /* Q72   5 kyu   A slice of the bill
    Group summaries on detail rows
 
+   Four friends are checking a shared bill. They want to see the share of each line, including the
+   awkward case of a bill that adds to zero.
+
    For each invoice line, return its bill’s total and that line’s share as pct. Round the percentage
    to the nearest whole number.
    If the entire bill is zero, leave pct missing. A zero line on a positive bill gets 0 percent.

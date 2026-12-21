@@ -1,6 +1,9 @@
 /* Q68   5 kyu   Patchwork profiles
    Sparse transactions with UPDATE
 
+   The kiosk technician sends only the settings that changed. An empty field can mean leave it
+   alone, while a genuine zero can turn a feature off.
+
    Apply edits in sequence within each kiosk. A missing value leaves that field unchanged. A
    supplied zero replaces the previous capacity.
    Report the latest zone and capacity for every kiosk, including one with no supplied values.

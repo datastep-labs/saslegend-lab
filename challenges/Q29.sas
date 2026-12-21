@@ -1,6 +1,9 @@
 /* Q29   6 kyu   Dispatch by region
    Macro parameters and filtering
 
+   The dispatch office is splitting orders between regional desks. The coordinator wants one
+   reusable instruction that can send each desk its own list.
+
    Complete dispatch once for both calls. Copy each matching order’s id and region to the table
    named by out.
    Use North and the default destination when no arguments are supplied. The second call requests

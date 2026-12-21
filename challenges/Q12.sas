@@ -1,6 +1,9 @@
 /* Q12   5 kyu   Closing balances
    RETAIN and LAST.
 
+   A night bus loses its network connection in the tunnel. The wallet reader reports blanks just
+   before closing, and the conductor needs the last reliable figures.
+
    The rows are ordered by wallet and tick. Report one closing balance per wallet using its last
    known reading.
    Leave closing missing for wallets with no known reading. Zero is a known balance.

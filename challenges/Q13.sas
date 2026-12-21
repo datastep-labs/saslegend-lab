@@ -1,6 +1,9 @@
 /* Q13   5 kyu   A dozen months
    Arrays and indexing
 
+   A bookshop’s annual ledger has a column for every month. The owner remembers a month with no
+   sales and another when nobody filled in the book.
+
    Turn each shop’s monthly columns into rows. For each recorded month, return its number from 1 to
    12 and its units.
    Skip missing months and keep months with zero sales.

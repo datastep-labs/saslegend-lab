@@ -1,6 +1,9 @@
 /* Q66   6 kyu   The returning color
    Consecutive groups with NOTSORTED
 
+   The paint line must be washed every time the color changes. Red appears again after blue, and the
+   supervisor needs to count both red runs separately.
+
    Read paint cans in arrival order. Return each uninterrupted run with its starting seq as
    start_seq, its color and the number of cans.
    When a color returns after a different color, start a new run.

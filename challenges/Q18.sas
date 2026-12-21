@@ -1,6 +1,9 @@
 /* Q18   5 kyu   The empty shelf
    PROC SUMMARY and merging
 
+   A shopkeeper is deciding what to reorder. The sales ledger looks convincing until she points to a
+   shelf where nothing sold all week.
+
    Report total units sold for every sku in the catalog. Sum all matching transactions, show zero
    for an unsold item and ignore sales outside the catalog.
 

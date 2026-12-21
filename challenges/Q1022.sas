@@ -1,6 +1,9 @@
 /* Q1022   5 kyu   Choose the ledger rule
    Generating statements with %SYSFUNC and IFC
 
+   The cash desk prints one list for payments and another for credits. The clerk wants a switch that
+   keeps the right side of the ledger on each run.
+
    Complete ledger by using %SYSFUNC with IFC to generate one conditional SAS statement per call.
    Start answer at the signed balance.
    With positive equal to 1, replace negative balances with zero. Otherwise replace positive

@@ -1,6 +1,9 @@
 /* Q59   3 kyu   Time until empty
    Looking ahead across gaps
 
+   The bike team has enough drivers for one early delivery. They want to learn how much warning they
+   usually get before the last bike disappears.
+
    For each positive bike count, find the next strictly later zero at the same station. The input is
    unsorted. Skip missing counts and intervening positive readings.
    Return the original day and the number of calendar days until that zero as wait_days. Keep a

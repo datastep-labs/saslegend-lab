@@ -1,6 +1,9 @@
 /* Q1005   5 kyu   Two stops one ticket
    Macro quoting and comma-delimited parameters
 
+   A ferry ticket lists two stops separated by a comma. The printer has mistaken that comma for the
+   start of another instruction.
+
    Complete the stop_tag macro body. The route argument holds two comma-separated stops. Slot 1
    selects the first stop and slot 2 the second.
    Generate an assignment to answer that joins the selected stop, a hyphen and the row’s ticket

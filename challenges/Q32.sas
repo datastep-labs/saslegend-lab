@@ -1,6 +1,9 @@
 /* Q32   4 kyu   From rows to names
    CALL SYMPUTX and indirection
 
+   A station announcer calls the boarding zones in slot order. The order changes each morning, and
+   the script still has yesterday’s names penciled in.
+
    Complete arrange by loading each zone into a local macro variable named for its slot. Slots are
    consecutive from 1.
    Generate one row per slot in ascending order, regardless of the order in the input.

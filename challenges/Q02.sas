@@ -1,6 +1,9 @@
 /* Q02   8 kyu   Postcodes in transit
    Character length and conversion
 
+   A parcel for the old lighthouse has come back twice. Each time the label printer quietly drops
+   the zeros at the front of the postcode.
+
    Turn each numeric code into a five-character postcode named zip_text. Pad on the left with zeros
    and keep the original id.
 

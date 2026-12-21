@@ -1,6 +1,9 @@
 /* Q06   7 kyu   Parcel bands
    IF and ELSE boundaries
 
+   A parcel is sitting exactly on a price boundary. Two clerks have quoted different rates, and the
+   customer is still at the counter.
+
    Assign a band to each parcel. Use Unknown for missing kg and Small below 2 kg.
    Use Medium from 2 through 5 kg, including both endpoints. Use Large above 5 kg.
 

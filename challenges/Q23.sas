@@ -1,6 +1,9 @@
 /* Q23   4 kyu   The multiplying receipt
    Inline views
 
+   A café refunded two items on one receipt. When the owner matched the till files, the bill somehow
+   grew instead of shrinking.
+
    Return one row per receipt in the lines table. Sum its charges as billed and its refunds as
    returned.
    Both inputs can contain several rows per receipt. Use zero if there is no refund.

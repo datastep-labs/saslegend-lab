@@ -1,6 +1,9 @@
 /* Q51   7 kyu   Mirror cabinet
    Character functions
 
+   A lock maker designed a cabinet whose key is read in a mirror. The metal letters face backward,
+   but a tiny digital display shows the digits normally.
+
    Each entry has four letters followed by two digits. Reverse the letters only. Return the new key
    as reflected, keeping the digits in their original order.
 

@@ -1,6 +1,9 @@
 /* Q28   5 kyu   Stuck on repeat
    Macro loops and SCAN
 
+   The community radio host has lost her running order. The titles are still in the database, and
+   the same announcement needs to work for tomorrow’s playlist too.
+
    Complete the playlist macro. Read the one-word titles in ascending slot order into a
    space-separated macro variable.
    Use a macro loop to write one row per position, starting at 1. Keep repeated titles.

@@ -1,6 +1,9 @@
 /* Q07   7 kyu   Weekend orders
    Stacking tables with SET
 
+   Two stallholders used the same roll of numbered tickets on different days. The bookkeeper needs
+   to reconcile the weekend without losing a real sale.
+
    Stack Saturday and Sunday orders. Keep every transaction, even if an order_id appears on both
    days.
    Set day to Sat or Sun according to the source table.

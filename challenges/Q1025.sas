@@ -1,6 +1,9 @@
 /* Q1025   3 kyu   Read the tariff book
    %SYSFUNC cursor loop with FETCH and GETVAR
 
+   A courier wrote a new zone rate in the tariff book and left a later line blank. The driver needs
+   the last genuine quote before the van leaves.
+
    In tariff, open work.sl_input and use a macro loop to read zone and rate in the original order.
    Remember the last known rate for the requested zone. Ignore later missing rates.
    Close the handle before writing the output. Multiply every row’s units by the one selected rate,

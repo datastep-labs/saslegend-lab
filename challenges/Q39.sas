@@ -1,6 +1,9 @@
 /* Q39   6 kyu   Five fastest times
    Ordering and ranking
 
+   Only five names will fit on the race board. A dead heat and a runner with no official time leave
+   the announcer waiting for the final list.
+
    Rank runners by the lowest recorded time in seconds. Exclude missing times and break equal times
    by smaller runner number.
    Return the first five runners, with place numbered 1 through 5.

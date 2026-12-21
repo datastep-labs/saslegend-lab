@@ -1,6 +1,9 @@
 /* Q1014   3 kyu   Weighted repeats
    Parallel parameter lists and local loops
 
+   The mixing desk has two handwritten lists. One names the dials, the other gives signed
+   adjustments, and a dial can appear more than once.
+
    Write one mix macro for two equal-length lists of field names and signed weights, separated by
    spaces. Pair terms by position and keep repeated fields.
    For every id, sum each reading times its paired weight. Treat missing readings as zero. Store the

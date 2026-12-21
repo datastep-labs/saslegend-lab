@@ -1,6 +1,9 @@
 /* Q63   5 kyu   A comma in the cargo
    Delimited records and quoted fields
 
+   The harbor ledger split one city across two columns. A comma in the place name has shifted the
+   dock and cargo count out of position.
+
    Split raw into city, dock and numeric units. Commas inside a quoted city are part of the name.
    Remove the surrounding double quotes.
    Keep id. A missing dock stays blank, a missing unit count stays missing and zero is a valid

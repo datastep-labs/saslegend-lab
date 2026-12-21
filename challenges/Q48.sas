@@ -1,6 +1,9 @@
 /* Q48   4 kyu   One lap per crew
    DOW loop
 
+   A rowing club wants to read out each crew’s result as soon as its final lap arrives. The timer
+   sends a separate record for every lap.
+
    The input is sorted by crew. Read a whole crew in each outer DATA step iteration.
    Return one row per crew with its lap count in laps and total seconds in elapsed.
 

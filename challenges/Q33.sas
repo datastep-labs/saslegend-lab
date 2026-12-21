@@ -1,6 +1,9 @@
 /* Q33   6 kyu   Half a point
    Conditional macro logic
 
+   Two contests share a scoring service. One welcomes a contestant exactly on the mark, while the
+   other requires a score above it.
+
    Complete rate for the two supplied calls. Keep the id when rating exceeds mark. Include equality
    only when inclusive is Y.
    Write each set of ids to its requested output. The pass mark can be fractional.

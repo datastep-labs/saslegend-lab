@@ -1,6 +1,9 @@
 /* Q45   4 kyu   The invitation list
    Numbered macro variables
 
+   The organizers merged several guest lists. They want one invitation per eligible guest and an
+   orderly line at the name-badge table.
+
    In the invitations macro, select people with enabled equal to 1. Keep each eligible name once and
    sort alphabetically.
    Generate one invitation per name. Number ticket from 1 without gaps.

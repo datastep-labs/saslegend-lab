@@ -1,6 +1,9 @@
 /* Q79   3 kyu   Keep the winning packet
    Duplicate detection by record position
 
+   A remote sensor resends a packet after losing its connection. Two copies have the same revision
+   number, leaving the collector to decide which physical record to keep.
+
    For each sensor and tick, retain the highest revision. If two rows share that revision, take the
    earliest physical input row.
    Return the winning fields and the original one-based row number as rid. Preserve the source

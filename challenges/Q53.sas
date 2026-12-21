@@ -1,6 +1,9 @@
 /* Q53   5 kyu   Combo breaker
    State across rows
 
+   The game awards a badge for the longest chain of hits. The score counter remembers total hits,
+   but nobody wrote down where a miss broke the chain.
+
    In turn order within each player, a hit of 1 extends a combo and a miss of 0 ends it.
    Report each player’s longest uninterrupted sequence of hits. Use zero for a player who never
    hits.

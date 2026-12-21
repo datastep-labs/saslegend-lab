@@ -1,6 +1,9 @@
 /* Q1015   3 kyu   Select the instrument bank
    Generating column lists from DICTIONARY.COLUMNS
 
+   A new bank of instruments came with extra text labels that start like sensor names. The collector
+   needs the measurements without the labels.
+
    Use the input metadata to find numeric columns whose names begin with prefix, ignoring case. Skip
    text fields with similar names.
    In one reusable bank macro, sum the selected readings per id as answer. Return zero when none are

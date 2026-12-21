@@ -1,6 +1,9 @@
 /* Q1007   4 kyu   A code called OR
    Macro lists and quoted tokens
 
+   The railway gave a station the perfectly ordinary code OR. A new routing program keeps trying to
+   read the name as a logical choice.
+
    Complete the station macro body. Select the one-based slot from the supplied comma-separated
    codes. Treat OR as a literal station code.
    Generate an assignment to answer that negates load only for OR. For every other station leave

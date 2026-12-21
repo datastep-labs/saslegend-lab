@@ -1,6 +1,9 @@
 /* Q61   7 kyu   The split signal
    Searching across fields
 
+   Three radio labels sit side by side on an inspection screen. The operator swears she saw the
+   signal, but the two letters may belong to different labels.
+
    Return an id once if any one of its three labels contains the uppercase characters AB next to
    each other.
    A match cannot span two labels. Skip blank labels.

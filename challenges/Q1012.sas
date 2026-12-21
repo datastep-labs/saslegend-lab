@@ -1,6 +1,9 @@
 /* Q1012   4 kyu   The missing benchmark
    SQL INTO and an empty selection
 
+   A judge withdrew the benchmark entry minutes before scoring. The second score sheet must use the
+   agreed fallback instead of borrowing the first sheet’s benchmark.
+
    Complete delta for both calls. Find the score at the requested benchmark id. When the id is
    absent use fallback instead.
    Return every id and its own score minus the selected reference as answer. Keep each call’s result

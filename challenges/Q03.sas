@@ -1,6 +1,9 @@
 /* Q03   7 kyu   One order per line
    Character functions
 
+   The warehouse scanner reads one line per order. An assistant has been copying two fields by hand,
+   and yesterday the missing zeros sent an art kit to the wrong aisle.
+
    Build one tag per id. Use the department in uppercase, a hyphen and the part of item after the
    slash. Preserve any leading zeros.
 

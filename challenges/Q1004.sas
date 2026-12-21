@@ -1,6 +1,9 @@
 /* Q1004   6 kyu   Last van out
    Macro branching and integer arithmetic
 
+   The afternoon van is about to leave. A last-minute rush booking has the dispatcher wondering if
+   the parcel can arrive today.
+
    Complete the arrival macro body. Generate an assignment to answer by adding days to the row’s
    dispatch day.
    When rush is 1, reduce the added days by one. Use the default when rush is omitted. Same-day

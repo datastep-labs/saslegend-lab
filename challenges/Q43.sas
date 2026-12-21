@@ -1,6 +1,9 @@
 /* Q43   6 kyu   The strict gate
    PRXMATCH
 
+   One extra character on a pass sent an entire group to the help desk. The venue wants the ticket
+   printer to catch malformed codes before the next show.
+
    Keep only tokens made of two uppercase English letters, one hyphen and four digits, in that
    order. Ignore storage padding. Reject extra characters at either end.
 

@@ -1,6 +1,9 @@
 /* Q34   4 kyu   Weekly scoreboard
    Macro dates and SQL
 
+   A match finished just before midnight on Sunday. The coach needs it on the correct weekly board
+   when the next report runs on Monday.
+
    Complete board for an ISO Monday and an output table. Sum points by team for that Monday through
    the following Sunday.
    Run the same logic for both supplied weeks. Include only teams with games inside each week.

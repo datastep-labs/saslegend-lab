@@ -1,6 +1,9 @@
 /* Q1002   7 kyu   Initials on the crate
    Macro text functions and token boundaries
 
+   The dock’s stamp has space for two port letters and a crate number. A clerk keeps inventing new
+   abbreviations when the manifest arrives in lowercase.
+
    Complete the crate_code macro body. Generate an assignment to answer for the current row.
    Take the first two letters of the supplied port, uppercase them and append the crate number with
    no spaces.

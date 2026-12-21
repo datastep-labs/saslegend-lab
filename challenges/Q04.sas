@@ -1,6 +1,9 @@
 /* Q04   8 kyu   Every point counts
    Functions and missing values
 
+   A storm cut the school tournament short. The children want their points counted, including the
+   teams still waiting to play their first round.
+
    Add the three rounds for each id to get points. Ignore missing rounds. Give zero points when all
    three rounds are missing.
 

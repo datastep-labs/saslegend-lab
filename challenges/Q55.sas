@@ -1,6 +1,9 @@
 /* Q55   3 kyu   One second to midnight
    Final tournament
 
+   The midnight tournament is down to its last rounds. Some brilliant scores took too long, and a
+   single lucky run cannot win the cup.
+
    Keep rounds completed in 60 seconds or less. A player needs at least two qualifying rounds.
    Add each player’s two highest qualifying scores. Equal scores from separate rounds both count.
    Return every player tied for the largest total.

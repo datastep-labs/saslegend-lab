@@ -1,6 +1,9 @@
 /* Q31   5 kyu   Above the cutoff
    SQL INTO and scope
 
+   The judges have issued several revisions to the qualifying score. An assistant sorted the sheet
+   by score and accidentally brought back an obsolete rule.
+
    In the qualify macro, read the cutoff from the row with the highest version number.
    Keep attempts whose score meets or exceeds that cutoff. Derive the limit from the input table.
 

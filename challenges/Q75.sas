@@ -1,6 +1,9 @@
 /* Q75   3 kyu   Two channels per tower
    Mixed-type transposition
 
+   A tower engineer has a clipboard with room for one line per tower. The radio sends a power
+   reading and a mode separately for each channel.
+
    Create one row per tower. Put each channel’s numeric power and character mode into the columns
    numbered 1 or 2 for that channel.
    Towers are grouped, but channel order can vary. Leave absent powers missing and absent modes

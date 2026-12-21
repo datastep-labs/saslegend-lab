@@ -1,6 +1,9 @@
 /* Q46   3 kyu   Read the schema first
    Descriptor functions
 
+   Two branches sent payroll files built in different years. The newer file includes bonuses, and
+   the old one has no column for them at all.
+
    Write one pay macro for both input tables. Where the bonus column exists, add it to base_pay.
    Otherwise use base_pay alone.
    Create the requested output for each call with id and total. Avoid referring to a column the

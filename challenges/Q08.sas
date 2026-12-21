@@ -1,6 +1,9 @@
 /* Q08   6 kyu   The last order wins
    Sorting and FIRST.
 
+   A print shop accepts a replacement order right up to closing time. The press can take just one
+   version per customer, and several arrived on the same day.
+
    Choose one order per account. Take the highest day_no first. When orders share that day, choose
    the highest order_id.
 

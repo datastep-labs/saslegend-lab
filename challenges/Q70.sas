@@ -1,6 +1,9 @@
 /* Q70   3 kyu   Festival passes
    Counting the union of intervals
 
+   A festival fan bought two passes for overlapping weekends. The organizer wants to count how many
+   different days that fan can enter.
+
    Count distinct covered days for each fan across all their passes. Both lo and hi count. Passes
    can overlap, repeat or sit inside one another.
    Report the number of covered days and the number of uninterrupted runs. Adjacent covered days

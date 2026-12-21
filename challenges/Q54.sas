@@ -1,6 +1,9 @@
 /* Q54   4 kyu   Ghost on the leaderboard
    Summaries and ties
 
+   A player tapped Submit twice when the arcade went offline. After the network returned, a
+   suspiciously high score appeared at the top of the board.
+
    For each player and game, keep just that player’s best score. An exact repeated submission adds
    nothing.
    Sum the game bests into total for each player. Equal bests in different games both count.

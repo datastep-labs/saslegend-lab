@@ -1,6 +1,9 @@
 /* Q25   7 kyu   Vanished subscribers
    SQL set operators
 
+   The magazine has one envelope per departing subscriber. Its April mailing list contains repeats,
+   and several readers have since renewed.
+
    Find subscribers listed in April who are absent in May. Return each qualifying id once, even if
    it appeared several times in April.
 

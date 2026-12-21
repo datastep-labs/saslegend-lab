@@ -1,6 +1,9 @@
 /* Q1021   6 kyu   The formatted ceiling
    %SYSFUNC and INPUTN
 
+   Two suppliers express the same kind of limit in different numeric conventions. The receiving desk
+   wants a single rule for how much it can accept.
+
    Complete ceiling by reading the limit argument with its supplied numeric informat. The first call
    uses the default informat.
    For each id, cap known units at the converted limit and use zero for an unknown shipment. Write

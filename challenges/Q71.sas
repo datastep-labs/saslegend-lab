@@ -1,6 +1,9 @@
 /* Q71   6 kyu   No gaps on the podium
    Dense ranking
 
+   The chess club ordered engraved place cards. Tied players get the same inscription, and the next
+   distinct place must still have a card.
+
    Rank scores from highest to lowest within each league. Equal scores share a place and the next
    distinct score takes the next integer.
    Keep ids with missing scores and leave their place missing.

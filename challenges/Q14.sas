@@ -1,6 +1,9 @@
 /* Q14   7 kyu   The queue report
    PROC FREQ
 
+   The switchboard shows more incoming calls than the team reports explain. Where did the calls go
+   before anyone assigned them a queue?
+
    Count the calls in each queue. Treat an unassigned queue as a separate category. Return queue and
    count.
 

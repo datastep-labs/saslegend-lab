@@ -1,6 +1,9 @@
 /* Q60   1 kyu   The last bike
    Corrections and uninterrupted runs
 
+   A station sent a late correction after the evening report went out. The city is about to publish
+   a list of long shortages, and one corrected day could break a streak.
+
    For each station and day, keep the highest revision, even if its bike count is missing. The input
    is unsorted and revision keys are unique.
    Find the longest stretch of consecutive calendar days with zero bikes. A gap, positive count or

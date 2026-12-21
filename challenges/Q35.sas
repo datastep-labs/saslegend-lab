@@ -1,6 +1,9 @@
 /* Q35   5 kyu   Yesterday at the station
    LAG queues
 
+   A technician sees a sudden temperature jump at every station change. The instruments may be fine.
+   The report might be comparing two different places.
+
    The readings are ordered by station and tick. For each row, subtract the previous temperature at
    that station from the current temperature.
    Return missing delta for the first reading at every station.

@@ -1,6 +1,9 @@
 /* Q27   6 kyu   Schema audit
    DICTIONARY.COLUMNS
 
+   A route planner mistakes a bus code for a measurement. Before it recalculates the entire
+   timetable, the engineer wants a list of the fields it can treat as numbers.
+
    Inspect the metadata of work.sl_routes. List only numeric columns, with each lowercase name in
    field and its original one-based position in slot.
 

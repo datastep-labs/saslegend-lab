@@ -1,6 +1,9 @@
 /* Q1003   6 kyu   Whose column is it
    Macro code generation and MPRINT
 
+   Two engineers share a calibration sheet. Both need the same adjustment, but each points to a
+   different instrument column.
+
    Complete the double_reading macro body. Its field parameter names a numeric input column.
    Generate a statement that assigns twice that column’s value to answer. Consecutive calls can
    request the same column.

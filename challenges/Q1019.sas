@@ -1,6 +1,9 @@
 /* Q1019   2 kyu   Reserve the remaining seats
    Generated allocation order and row state
 
+   Two venues book from the same waiting lists in different priority orders. A large group could use
+   the seats that would otherwise go to several smaller groups.
+
    Complete seats for each priority list. Start each venue with its own capacity. Serve each named
    group in order, giving at most its demand and the seats left. Missing demand is zero.
    Return id and only the number of seats given to the final named group as answer. The calls use

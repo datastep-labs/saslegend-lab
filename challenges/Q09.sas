@@ -1,6 +1,9 @@
 /* Q09   6 kyu   A new store, an old total
    Retained totals and BY groups
 
+   The new cashier carries yesterday’s till sheet from one shop to the next. At closing, the second
+   manager spots another store’s money in her running total.
+
    Keep every sale in the supplied order. Calculate total as the running sum of amount within each
    store.
    Start over at each new store. A return reduces that store’s total.

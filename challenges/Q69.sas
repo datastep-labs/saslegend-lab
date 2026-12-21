@@ -1,6 +1,9 @@
 /* Q69   4 kyu   Three beats behind
    Bounded rolling windows
 
+   A sensor panel shows the last three beats of activity. When a reading drops out, the clock keeps
+   moving and the panel must move with it.
+
    Within each sensor, sum the current reading and up to two preceding rows. Input is ordered by
    sensor and beat.
    A missing reading uses a slot but contributes nothing. Return missing if all active slots are

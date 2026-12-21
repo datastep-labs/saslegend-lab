@@ -1,6 +1,9 @@
 /* Q76   5 kyu   The print queue
    Ordered SQL macro lists
 
+   A printer dropped a repeated item from a packing list. The warehouse manager points out that two
+   identical labels may belong on two different boxes.
+
    Keep manifest rows with active equal to 1. Order them by increasing seq, preserving repeated
    items.
    Return one row with a character variable named queue. Separate adjacent item codes with a single

@@ -1,6 +1,9 @@
 /* Q11   7 kyu   One row per delivery
    DO loops and OUTPUT
 
+   Each box on the loading dock needs its own label. The driver has handed you a list of deliveries
+   and a printer that prints once per row.
+
    Write one row per box in each delivery. Number box_no from 1 through boxes within each id. Omit
    deliveries with zero boxes.
 

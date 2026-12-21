@@ -1,6 +1,9 @@
 /* Q20   5 kyu   Weekend box office
    Base capstone
 
+   Both theaters in town have closed for the weekend. Their owners want to settle accounts tonight,
+   but the ticket machines counted canceled orders too.
+
    Combine both days of sales. Exclude every order with voided equal to 1.
    For each venue, sum ticket quantities as sold. Compute net by charging the unit price for each
    ticket and subtracting the fee once per order. Omit venues with no valid sales.

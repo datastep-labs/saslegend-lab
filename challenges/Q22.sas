@@ -1,6 +1,9 @@
 /* Q22   5 kyu   Quiet branches
    Left joins
 
+   The service desk is choosing where to send its relief operator. A branch with nothing waiting
+   should still have a line on the morning report.
+
    Report one row for every listed branch. Count only tickets in the Open state as pending.
    Show zero for a branch with only closed tickets or no tickets at all.
 

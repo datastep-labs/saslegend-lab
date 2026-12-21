@@ -1,6 +1,9 @@
 /* Q19   7 kyu   Dispatch list
    Subsetting and PROC PRINT
 
+   The last courier is pulling up outside. The driver needs a clean list of urgent parcels that are
+   still in the building.
+
    Keep parcels where urgent is 1 and state is anything except Sent. Save id and city.
    Print those columns with the labels Parcel and Destination and no observation numbers. Check the
    printed layout in SAS Output.

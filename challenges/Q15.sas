@@ -1,6 +1,9 @@
 /* Q15   6 kyu   Average turnaround
    PROC MEANS
 
+   Two repair teams are comparing turnaround times. One job took no time at all, while another left
+   the workshop without a time stamp.
+
    Report one row per team. Count jobs with recorded hours as measured and average those hours as
    avg_hours.
    Include zero-hour jobs. Leave out jobs with missing times and omit the overall summary.

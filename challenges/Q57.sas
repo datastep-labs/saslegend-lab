@@ -1,6 +1,9 @@
 /* Q57   5 kyu   One day apart
    Adjacent observations
 
+   The dispatcher spots what looks like a huge overnight jump in bikes. A weekend gap in the feed
+   could turn two days of movement into one.
+
    For each station, compare a known bike count with the known count from exactly one calendar day
    earlier. The input is sorted by station and day.
    Return the later day and its count minus the earlier count as delta. Omit pairs with a gap or a

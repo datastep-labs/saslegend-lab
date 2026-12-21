@@ -1,6 +1,9 @@
 /* Q40   4 kyu   Monthly champions
    Advanced capstone
 
+   The arcade gives every monthly champion a free game. Two players are claiming a tie, and the
+   owner needs the same rule to work next month.
+
    Complete champs for the two supplied months. Within the requested period, sum all rounds for each
    player.
    Write every player tied for the largest monthly total to that call’s destination.

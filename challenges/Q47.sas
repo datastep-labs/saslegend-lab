@@ -1,6 +1,9 @@
 /* Q47   4 kyu   Two keys to the depot
    Composite hash keys
 
+   The depot quoted two prices for the same route. A clerk remembers seeing a service tier on the
+   box that never made it onto the invoice.
+
    Find a fee for every box using both route and tier. Each combination occurs at most once in the
    rates table.
    Keep boxes with no matching combination and leave their fee missing.

@@ -1,6 +1,9 @@
 /* Q56   6 kyu   The silent dock
    Carry a reading forward
 
+   At dawn the bike dispatcher finds a silent dock on the city map. Sending a van to every silent
+   station would leave no vans for the ones that are actually empty.
+
    The bike counts are sorted by station and day. Fill a missing count from that station’s most
    recent known reading.
    Keep a leading gap missing and treat zero as a real reading. Return one row per supplied

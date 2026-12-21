@@ -1,6 +1,9 @@
 /* Q1018   2 kyu   Sensor pairs without a partner
    Metadata joins and generated comparisons
 
+   A replacement sensor arrived before its limit column did. The alert service needs to compare
+   complete pairs without borrowing a limit from a neighbor.
+
    In crossings, discover numeric column pairs named vN and limN with the same digit suffix N.
    Ignore unpaired columns and pairs missing either reading.
    For each id count pairs where vN exceeds limN. Include equality when inclusive is 1. Save the

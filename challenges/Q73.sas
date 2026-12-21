@@ -1,6 +1,9 @@
 /* Q73   4 kyu   The invisible shift
    Completing category grids
 
+   The night shift is missing from the port report. Did no ships leave, or did the report quietly
+   skip a quiet shift?
+
    Count departures for every combination of an observed port and one of the shifts D, E or N. Each
    input row is one departure.
    Include combinations with no departures, even if a shift never appears in the input. Store

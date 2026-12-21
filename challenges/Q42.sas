@@ -1,6 +1,9 @@
 /* Q42   8 kyu   Last stop
    Reverse SCAN
 
+   The sound engineer has a folder full of recordings and a cue sheet that shows only file names.
+   Some paths came from a machine that doubled the separators.
+
    Extract the final nonempty component of each slash-separated path into leaf. Treat repeated
    slashes as one separator. A filename by itself is already a leaf.
 

@@ -1,6 +1,9 @@
 /* Q1010   3 kyu   Read to the right edge
    Macro loops over column metadata
 
+   An extra measurement appeared at the right edge of yesterday’s export. The analyst suspects the
+   total still ends at last month’s final column.
+
    Complete the tail_sum macro body. Count id as column 1. Starting at first, sum all numeric
    columns through the last input column. Derive the last position from metadata.
    Generate the statements that assign answer. Skip missing readings and use zero when none of the

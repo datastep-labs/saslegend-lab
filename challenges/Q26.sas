@@ -1,6 +1,9 @@
 /* Q26   5 kyu   Beat the local average
    Correlated subqueries
 
+   The local leagues play against very different opponents. Scouts want to see who stands out at
+   home before scheduling a regional trial.
+
    Keep players whose score is strictly above the mean of their own league. Include the player’s
    score in that mean. Exclude anyone exactly at the mean.
 

@@ -1,6 +1,9 @@
 /* Q50   2 kyu   Last train home
    Multidata hash capstone
 
+   The concert ends late and the last trains are leaving. Every rider has a different station and a
+   different time they can stay out until.
+
    For every rider, choose the latest departure at their own station at or before cutoff. Times are
    minutes after midnight and departures are unsorted.
    Keep all riders. Leave chosen missing if no departure qualifies.

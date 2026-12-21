@@ -1,6 +1,9 @@
 /* Q38   4 kyu   Unlisted parts
    Hash lookups
 
+   An old bicycle needs a part that may have left the catalog. The mechanic wants the whole shopping
+   list back, including anything that still needs a quote.
+
    Look up cost by sku for every request. Keep the request id and sku even when the part is unknown.
    Leave cost missing when there is no match. A repeated request still needs its own row.
 

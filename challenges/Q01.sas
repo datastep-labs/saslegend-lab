@@ -1,6 +1,9 @@
 /* Q01   8 kyu   The phantom discount
    Filtering and missing values
 
+   The shop opens in ten minutes. A free mug belongs on the sale shelf, but a box with a missing
+   price could cost the owner a customer dispute.
+
    Keep items with a known price below 20. Include free items. Exclude unknown prices and prices of
    exactly 20.
 

@@ -1,6 +1,9 @@
 /* Q1023   4 kyu   Count from the right
    %SYSFUNC with ATTRN and VARNAME
 
+   The supplier keeps adding columns on the left of the export. The analyst can still find the
+   requested number by counting back from the right.
+
    Complete from_right by inspecting the table descriptor. Count physical columns from the right,
    with back equal to 1 selecting the last column.
    For every id, copy the selected numeric column into answer. Resolve the name at run time for each

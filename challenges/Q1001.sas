@@ -1,6 +1,9 @@
 /* Q1001   8 kyu   Label the loading bays
    Macro keyword parameters and defaults
 
+   A new driver has parked at the wrong bay again. The sign printer needs a zone on every label,
+   even when the dispatcher leaves it out.
+
    Complete the bay_sign macro body. Generate a statement that assigns answer inside the supplied
    DATA step.
    Join the zone, a hyphen and the row’s bay number. If the call omits zone, use the default in the

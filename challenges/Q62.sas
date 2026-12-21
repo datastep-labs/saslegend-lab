@@ -1,6 +1,9 @@
 /* Q62   7 kyu   The last echo
    Directional character searches
 
+   A rescue game hides a repeated call sign in a wall of letters. The final echo can start before
+   the previous one finishes.
+
    Find the last occurrence of ANA in each signal, ignoring case. Matches may overlap.
    Return its one-based starting position from the left as pos. Use 0 when there is no match.
 

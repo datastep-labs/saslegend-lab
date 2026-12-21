@@ -1,6 +1,9 @@
 /* Q64   6 kyu   Ticket typography
    PICTURE digit selectors
 
+   The theater replaced its ticket printer. The old stubs have two blocks of digits, and the ushers
+   need the new ones to line up with them.
+
    Format each whole ticket number from 0 to 999999 as six digits, including leading zeros. Put a
    hyphen between the two groups of three.
    Return the result in a character column named label. A missing ticket gets VOID.

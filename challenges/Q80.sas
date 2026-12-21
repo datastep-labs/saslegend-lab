@@ -1,6 +1,9 @@
 /* Q80   2 kyu   One seat per night
    Stateful allocation across competing groups
 
+   Festival organizers share a list of volunteers across competing events. Once someone takes a
+   seat, another organizer may have to go down the list.
+
    Process nights in ascending order, then events in ascending order within each night. Each event
    has at least one candidate.
    Try the lowest preference number first, breaking ties alphabetically. Choose the first person who

@@ -1,6 +1,9 @@
 /* Q16   6 kyu   The baggage desk
    User-defined formats
 
+   Passengers keep moving books between bags at the airport scales. Every desk needs to print the
+   same fee label for the same weight.
+
    Define a numeric SAS format for weight in kg. Use Free below 10, Basic from 10 through 20
    inclusive, and Extra above 20.
    Store the formatted label as the character variable fare.

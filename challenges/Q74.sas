@@ -1,6 +1,9 @@
 /* Q74   4 kyu   A sale in two seasons
    Overlapping reporting periods
 
+   A shop ran two promotions that shared a launch day. Both campaign managers can claim that day,
+   but the finance team must count the sale only once overall.
+
    Report three inclusive revenue totals. Early covers days 1 through 3, Late covers 3 through 5,
    and All covers 1 through 5.
    Count each sale once in every period it belongs to.

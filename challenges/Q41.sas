@@ -1,6 +1,9 @@
 /* Q41   8 kyu   Badges from a noisy scanner
    COMPRESS modifiers
 
+   A scratched badge scanner mixes letters and punctuation into the numbers. The gatekeeper
+   remembers that some genuine passes start with two zeros.
+
    Extract every digit from raw in its original order. Store the result as character text in token,
    keeping leading zeros. Use a blank when no digit is present.
 

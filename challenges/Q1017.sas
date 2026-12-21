@@ -1,6 +1,9 @@
 /* Q1017   3 kyu   The last open window
    Parameterized snapshot dates and ties
 
+   A venue asks what was still available when booking closed. Later withdrawals and conflicting
+   revisions make today’s list a poor answer.
+
    In the snapshot macro, consider only rows from work.sl_input on or before cutoff for each id.
    Take the latest eligible day and then the highest revision on that day.
    A missing amount on that winning row withdraws the id. Otherwise return id and the amount as

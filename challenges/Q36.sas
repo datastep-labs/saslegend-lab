@@ -1,6 +1,9 @@
 /* Q36   5 kyu   Warehouse grid
    Two-dimensional arrays
 
+   Two identical warehouse shelves face the packing table. A picker has asked for a count that
+   depends on where a bin sits, even when two bins have the same stock.
+
    Each warehouse has two shelves with three bins each. Shelf 1 uses a1 through a3 and shelf 2 uses
    b1 through b3.
    Sum only the bins on the shelf selected by the shelf column. Return one units total per id.

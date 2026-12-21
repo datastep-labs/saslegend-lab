@@ -1,6 +1,9 @@
 /* Q10   6 kyu   Unmatched tickets
    Match merging
 
+   The curtain goes up in five minutes. Before the ushers offer empty seats to the waiting line,
+   they need to know which ticket holders haven’t checked in.
+
    Return ticket holders whose id never appears in the scan table. Keep their id and seat. Both
    inputs are sorted by id with one row per id.
 

@@ -1,6 +1,9 @@
 /* Q65   4 kyu   The misprinted atlas
    Candidate blocking and edit distance
 
+   A traveler asks for a town using a badly printed map. There’s an almost perfect spelling in
+   another region, a long train ride in the wrong direction.
+
    For each search, consider only places in its region. Convert term and town to uppercase before
    calculating the default SAS COMPGED distance.
    Keep every candidate tied for the smallest distance, provided that distance is at most 100. Omit

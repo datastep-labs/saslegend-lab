@@ -1,6 +1,9 @@
 /* Q1008   4 kyu   Month end on demand
    Macro dates with SYSFUNC and INTNX
 
+   The billing clerk schedules closing notices months in advance. Copying the day number from one
+   month to the next has already produced a date that doesn’t exist.
+
    Complete the close_label macro body. Move the supplied DATE9 anchor by shift calendar months,
    then find the last day of the destination month.
    Generate an assignment to answer containing uppercase DATE9 text, a slash and the row’s batch

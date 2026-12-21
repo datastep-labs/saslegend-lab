@@ -1,5 +1,8 @@
-/* Q775   3 kyu   Freight desk · Limited capacity
+/* Q775   3 kyu   The last truck
    Greedy allocation within groups · freight desk
+
+   A dispatcher has more freight than space. Accepting one big load now could strand two smaller
+   ones later.
 
    For each shipment, calculate value as the number of intact parcels. Subtract damaged parcels from
    the total parcels.

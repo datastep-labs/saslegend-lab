@@ -1,6 +1,9 @@
 /* Q78   5 kyu   The relay draw
    Pair generation with SQL
 
+   Rival clubs are forming mixed relay pairs for a charity meet. The organizer wants close matches,
+   and the same two runners should get only one invitation.
+
    Pair runners from different clubs when their times differ by at most two seconds. Include every
    qualifying pair exactly once.
    Return the smaller id as left_id, the larger as right_id and the absolute time difference as gap.

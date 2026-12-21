@@ -1,6 +1,9 @@
 /* Q67   6 kyu   A year or a day
    Continuous versus discrete intervals
 
+   A member joined the club on New Year’s Eve. On January 1 the loyalty desk congratulated her on a
+   full year of membership.
+
    Read joined and asof as ISO dates. Count the January 1 boundaries crossed as boundaries.
    Count completed membership anniversaries as years. A partial year does not count as a full year.
 

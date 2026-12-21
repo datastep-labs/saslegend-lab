@@ -1,6 +1,9 @@
 /* Q17   6 kyu   Column detective
    PROC CONTENTS and metadata
 
+   An old warehouse terminal has little space for text. Before moving the inventory file, its
+   installer needs the declared size of every text field.
+
    Read the column definitions of the inventory table. Return one row per character column.
    Put its lowercase name in field and its allocated width in bytes. Ignore numeric columns.
 

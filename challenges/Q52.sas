@@ -1,6 +1,9 @@
 /* Q52   7 kyu   One more credit
    Modular arithmetic
 
+   The arcade dial turns in both directions. A player spins backward past zero and asks which prize
+   window should light up.
+
    A dial has 12 slots numbered 0 through 11. Move from slot by the signed number of steps. Negative
    steps turn backwards.
    Return landing after all turns, even when the movement covers multiple revolutions.

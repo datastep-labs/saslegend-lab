@@ -1,6 +1,9 @@
 /* Q1016   3 kyu   Queue the dispatches
    CALL EXECUTE and the DATA step boundary
 
+   A dispatcher sends one instruction for every enabled delivery. An empty van still needs a
+   dispatch slip so the gate can record its departure.
+
    Complete dispatches with CALL EXECUTE. Queue one row for each enabled dispatch, including one
    with zero units.
    Calculate answer as units times multiplier plus fee. Write id and answer to a fresh destination

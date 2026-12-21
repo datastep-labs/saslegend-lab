@@ -1,6 +1,9 @@
 /* Q1009   4 kyu   The spare sensor
    Macro metadata and VARNUM
 
+   A newer instrument rack has an extra sensor. The engineer needs the spare only on racks that lack
+   the primary column, even if a particular reading is blank.
+
    Complete the read_sensor macro body. Inspect the input table named by data. Use the requested
    field if the column exists, otherwise use backup.
    Generate an assignment to answer for the current row. Keep zero or missing when that is the value

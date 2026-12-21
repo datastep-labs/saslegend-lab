@@ -1,6 +1,9 @@
 /* Q21   7 kyu   Shipping threshold
    SQL and CALCULATED
 
+   A book buyer adds a coupon at checkout. The price drops, and now the shop must decide whether the
+   order still earns the shipping offer.
+
    Calculate subtotal for each order by multiplying qty by price and subtracting one coupon.
    Return id and subtotal for orders worth at least 50 after the coupon.
 

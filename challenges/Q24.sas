@@ -1,6 +1,9 @@
 /* Q24   6 kyu   The returning crowd
    HAVING and DISTINCT
 
+   The festival is choosing which events to bring back. A visitor kept stepping outside for phone
+   calls, triggering the turnstile on every return.
+
    For each event, count different visitors as people. Keep only events with at least two people,
    even when a visitor scans in repeatedly.
 

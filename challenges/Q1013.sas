@@ -1,6 +1,9 @@
 /* Q1013   4 kyu   Night shift switch
    Macro switches and parameter validation
 
+   The night supervisor wants a complete audit file. Operators want a live display of working
+   instruments, and both requests arrive at the same program.
+
    Write one shift macro that accepts either mode in any letter case. In the default LIVE mode keep
    only enabled rows with a known reading.
    In AUDIT mode keep all rows and replace missing readings with substitute. Return id and the

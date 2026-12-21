@@ -1,6 +1,9 @@
 /* Q1006   5 kyu   Keep the ampersand
    Macro quoting with SUPERQ
 
+   A family business wants its shop name printed exactly as it appears above the door. The ampersand
+   keeps disappearing when the labels are generated.
+
    Complete the brand_tag macro body. Preserve the brand exactly as passed, including ampersands and
    periods.
    Generate an assignment to answer that adds a slash and the row’s edition. Do not define extra

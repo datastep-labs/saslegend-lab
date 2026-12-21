@@ -1,6 +1,9 @@
 /* Q77   4 kyu   Rules on demand
    Data-driven execution
 
+   A loading dock changes its alert thresholds every week. The inspector wants to add a rule at the
+   bottom of a table without rewriting the report.
+
    For each rule, count measured loads at or above its cutoff as hits. Ignore missing loads.
    Keep every rule code, even when two rules share a cutoff or no load qualifies.
 
